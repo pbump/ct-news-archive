@@ -1,12 +1,54 @@
 # CT News
 
-Last 30 days · 3321 items · updated Dec 5, 2026 11:02 PM EST
+Last 30 days · 3341 items · updated Dec 6, 2026 8:04 AM EST
   
 **[Open the searchable viewer →](https://pbump.github.io/ct-news-archive/)**
 
 
+## Sunday, December 6
+
+- **[The New Face of Naples: The Gulf Shore’s Shift From Retirement to High Finance](https://www.realtor.com/news/trends/naples-florida-retirement-finance-luxury-buyers/)** <sub>Anna D'Amico · 7:24 AM</sub>
+  <br>Like many Florida cities, Naples has long catered to retirees looking to spend their days in the sun following a grueling career. In recent years, real estate agents have noticed an interesting shift: Successful executives and entrepreneurs aren’t waiting until their golden years to enjoy coastal…
+- **[The U.S. Attorney’s office served a subpoena on New Britain in June for a variety of spending records. courant.com/2026/12/06/erin-… — Hartford Courant (@hartfordcourant) Dec 6, 2026](https://x.com/hartfordcourant/status/2129548999497584735)** <sub>@hartfordcourant · 7:10 AM</sub>
+- **[The spa, built around a hydrotherapy experience that features hot and cold pools, saunas and relaxation areas, will be welcoming customers to its new location beginning this month.](https://x.com/hartfordcourant/status/2129547114803859941)** <sub>@hartfordcourant · 7:02 AM</sub>
+  <br>The spa, built around a hydrotherapy experience that features hot and cold pools, saunas and relaxation areas, will be welcoming customers to its new location beginning this month. courant.com/2026/12/06/the-l… — Hartford Courant (@hartfordcourant) Dec 6, 2026
+- **[It would be one thing if USAID had sent all these emails straight to the trash. courant.com/2026/12/06/rache… — Hartford Courant (@hartfordcourant) Dec 6, 2026](https://x.com/hartfordcourant/status/2129544142623547734)** <sub>@hartfordcourant · 6:51 AM</sub>
+- **[The legendary ballet will be featured on stages throughout the state this month. Here’s a list of some of the can’t-miss performances.](https://x.com/hartfordcourant/status/2129542136899027220)** <sub>@hartfordcourant · 6:43 AM</sub>
+  <br>The legendary ballet will be featured on stages throughout the state this month. Here’s a list of some of the can’t-miss performances. courant.com/2026/12/06/the-n… — Hartford Courant (@hartfordcourant) Dec 6, 2026
+- **[Through the 18 years he has been in the state legislature, Sen. Gary Winfield has become known for his passion and empathy, winning the respect of even those who disagree with him. When he returns to…](https://x.com/hartfordcourant/status/2129538864347816177)** <sub>@hartfordcourant · 6:30 AM</sub>
+  <br>Through the 18 years he has been in the state legislature, Sen. Gary Winfield has become known for his passion and empathy, winning the respect of even those who disagree with him. When he returns to the Capitol Jan. 6 for the opening of… courant.com/2026/12/06/sen-g… — Hartford Courant…
+- **[Caleb Porter, UConn’s new soccer coach, is known to be demanding, combative, but his methods get results that fit CT. … Baseball alternatives, in defense of Jim Mora . Your Sunday Read](https://x.com/hartfordcourant/status/2129536351351546165)** <sub>@hartfordcourant · 6:20 AM</sub>
+  <br>Caleb Porter, UConn’s new soccer coach, is known to be demanding, combative, but his methods get results that fit CT. … Baseball alternatives, in defense of Jim Mora . Your Sunday Read courant.com/2026/12/06/dom-a… — Hartford Courant (@hartfordcourant) Dec 6, 2026
+- **[LAPÊCHE, with vocalist Krista Diem, released its third full-length album and is playing at New Haven’s Cafe Nine with another Brooklyn-rooted indie band, Endearments.](https://x.com/hartfordcourant/status/2129534872075018665)** <sub>@hartfordcourant · 6:14 AM</sub>
+  <br>LAPÊCHE, with vocalist Krista Diem, released its third full-length album and is playing at New Haven’s Cafe Nine with another Brooklyn-rooted indie band, Endearments. courant.com/2026/12/06/indie… — Hartford Courant (@hartfordcourant) Dec 6, 2026
+- **[He may not remember he was full-MAGA but we do. courant.com/2026/12/06/reade… — Hartford Courant (@hartfordcourant) Dec 6, 2026](https://x.com/hartfordcourant/status/2129531882471649490)** <sub>@hartfordcourant · 6:02 AM</sub>
+- **[The silhouette of 20-time Grammy Award-winning cellist Yo-Yo Ma burst through the fog that very moment. courant.com/2026/12/06/sprea… — Hartford Courant (@hartfordcourant) Dec 6, 2026](https://x.com/hartfordcourant/status/2129529789316845747)** <sub>@hartfordcourant · 5:54 AM</sub>
+- **[Often students take on the job to save money on their undergraduate college expenses. courant.com/2026/12/06/resid… — Hartford Courant (@hartfordcourant) Dec 6, 2026](https://x.com/hartfordcourant/status/2129527024737718562)** <sub>@hartfordcourant · 5:43 AM</sub>
+- **[Gov. Ned Lamont has accepted the resignations or retirements of at least three commissioners and has started national searches for two vacancies.](https://x.com/hartfordcourant/status/2129523789142573497)** <sub>@hartfordcourant · 5:30 AM</sub>
+  <br>Gov. Ned Lamont has accepted the resignations or retirements of at least three commissioners and has started national searches for two vacancies. courant.com/2026/12/06/ct-ag… — Hartford Courant (@hartfordcourant) Dec 6, 2026
+- **[Flores has extensive experience in the restaurant business. courant.com/2026/12/06/resta… — Hartford Courant (@hartfordcourant) Dec 6, 2026](https://x.com/hartfordcourant/status/2129521739952533987)** <sub>@hartfordcourant · 5:22 AM</sub>
+- **[For the first time, a Nativity will be displayed at the state Capitol this year during the Christmas season. courant.com/2026/12/06/nativ… — Hartford Courant (@hartfordcourant) Dec 6, 2026](https://x.com/hartfordcourant/status/2129519759330861255)** <sub>@hartfordcourant · 5:14 AM</sub>
+- **[ATM Theft Suspects Flee in Burgundy Honda Pilot - West Hartford 📍 BJ's Wholesale Club, 507 New Park Avenue, West Hartf...](https://www.facebook.com/reel/1020705033799706/)** <sub>CTPOLICELIVE · 5:13 AM</sub>
+  <br>ATM Theft Suspects Flee in Burgundy Honda Pilot - West Hartford 📍 BJ's Wholesale Club, 507 New Park Avenue, West Hartford, CT 📅 Sunday, December 6, 2026 - 3:30 a.m. 📻 Key Details -- West Hartford Police issued a BOLO to State Police and surrounding departments following the theft of an ATM from…
+- **[ATM Theft Suspects Flee in Burgundy Honda Pilot - West Hartford 📍 BJ's Wholesale Club, 507 New Park Avenue, West Hartf...](https://m.facebook.com/CTPOLICELIVE/posts/pfbid0LrCASpLCMyUY4K8hmmGEfhkCMGj7MpixjahXHJWxb8AcJbQ3BPppWHkevWjhf6fcl)** <sub>CTPOLICELIVE · 5:10 AM</sub>
+  <br>ATM Theft Suspects Flee in Burgundy Honda Pilot - West Hartford 📍 BJ's Wholesale Club, 507 New Park Avenue, West Hartford, CT 📅 Sunday, December 6, 2026 - 3:30 a.m. 📻 Key Details -- West Hartford Police issued a BOLO to State Police and surrounding departments following the theft of an ATM from…
+- **[A free concert by The Rolling Stones at Altamont Speedway in Alameda County, California, was marred by four deaths, including that of a concertgoer stabbed by a member of the Hells Angels Motorcycle…](https://x.com/hartfordcourant/status/2129517009574490286)** <sub>@hartfordcourant · 5:03 AM</sub>
+  <br>A free concert by The Rolling Stones at Altamont Speedway in Alameda County, California, was marred by four deaths, including that of a concertgoer stabbed by a member of the Hells Angels Motorcycle Club, which was providing security. courant.com/2026/12/06/today… — Hartford Courant…
+- **[Multiple People Shot at Mystique Nightclub, CPR in Progress - Stamford 📍 Mystique Stamford, 44 Poplar Street, Stamford...](https://www.facebook.com/reel/3654111091422299/)** <sub>CTPOLICELIVE · 2:13 AM</sub>
+  <br>Multiple People Shot at Mystique Nightclub, CPR in Progress - Stamford 📍 Mystique Stamford, 44 Poplar Street, Stamford, CT 📅 Sunday, December 6, 2026 - 2:00 a.m. 📻 Key Details -- Stamford Police responded to a large fight involving multiple gunshot victims at Mystique -- CPR was reported in…
+- **[Multiple People Shot at Mystique Nightclub, CPR in Progress - Stamford 📍 Mystique Stamford, 44 Poplar Street, Stamford,...](https://m.facebook.com/CTPOLICELIVE/posts/pfbid0diiUNikrZ54cgdjC21rBbD8LJpeoYmoaqTgN9WVRDKpRFzhbHuAHFj1DoPAnshnol)** <sub>CTPOLICELIVE · 2:01 AM</sub>
+  <br>Multiple People Shot at Mystique Nightclub, CPR in Progress - Stamford 📍 Mystique Stamford, 44 Poplar Street, Stamford, CT 📅 Sunday, December 6, 2026 - 2:00 a.m. 📻 Key Details -- Stamford Police responded to a large fight involving multiple gunshot victims at Mystique -- CPR was reported in…
+- **[📡 24/7 Connecticut Incident Operations Livestream This livestream provides a real-time situational awareness dashboard...](https://m.facebook.com/CTPOLICELIVE/videos/1771086620653120/)** <sub>CTPOLICELIVE · 1:01 AM</sub>
+  <br>📡 24/7 Connecticut Incident Operations Livestream This livestream provides a real-time situational awareness dashboard built from live public data sources. 🚓 Police and fire scanner audio from multiple jurisdictions 🌧️ Weather radar and storm monitoring ✈️ Aircraft tracking and aviation activity 🚗…
+- **[Man Allegedly Attempts to Set a Home on Fire - Hamden 📍 Fenway Drive, Hamden, CT 📅 Sunday, December 6, 2026](https://www.facebook.com/reel/2049655059755136/)** <sub>CTPOLICELIVE · 12:56 AM</sub>
+  <br>Man Allegedly Attempts to Set a Home on Fire - Hamden 📍 Fenway Drive, Hamden, CT 📅 Sunday, December 6, 2026 - 12:07 a.m. 📻 Key Details -- Police responded to assist the fire department with a reported structure fire on Fenway Drive -- Dispatch advised that police had responded to the same location…
+- **[Man Allegedly Attempts to Set a Home on Fire - Hamden 📍 Fenway Drive, Hamden, CT 📅 Sunday, December 6, 2026](https://m.facebook.com/CTPOLICELIVE/posts/pfbid0JCCxh49yMywujaSZwBRVdtskiq4LwaZnSA8icsvNaAmjxHid9DCqssgNizbhQwSAl)** <sub>CTPOLICELIVE · 12:53 AM</sub>
+  <br>Man Allegedly Attempts to Set a Home on Fire - Hamden 📍 Fenway Drive, Hamden, CT 📅 Sunday, December 6, 2026 - 12:07 a.m. 📻 Key Details -- Police responded to assist the fire department with a reported structure fire on Fenway Drive -- Dispatch advised that police had responded to the same location…
+
 ## Saturday, December 5
 
+- **[Man Fatally Shot in Hunting-Related Incident - North Branford 📍 Northford Section, North Branford, CT 📅 Saturday, Dec...](https://m.facebook.com/CTPOLICELIVE/posts/pfbid0c1fLjfaAgd2A4qxjEimSZASHStRU8q364tR5WPLVxuDdob5LpfzEsDTKt68kSXoDl)** <sub>CTPOLICELIVE · 11:04 PM</sub>
+  <br>Man Fatally Shot in Hunting-Related Incident - North Branford 📍 Northford Section, North Branford, CT 📅 Saturday, December 5, 2026 - 3:19 p.m. 📻 Key Details -- North Branford emergency dispatch received a 911 call reporting a hunting accident in the Northford section of town -- Despite a…
 - **[Head-On Motor Vehicle Accident with Entrapment in Preston](https://www.facebook.com/groups/BreakingNow/posts/2466346514104516/)** <sub>Tom McCarthy · 10:08 PM</sub>
 - **[When shopping recently for a new car, I was shocked to learn that cars do not have CD players in them and haven’t for several years.](https://m.facebook.com/hartfordcourant/posts/pfbid035jTCMMXAYmcb8ufL9Ff66dA6vSGaH1gpbgpq7iPMe6iagpZP64EBtujPnQxQRw5sl)** <sub>Hartford Courant · 10:01 PM</sub>
 - **[🚨New South Windsor Scoop!🚨 🎉A popular NYC bakery is coming to South Windsor! 🧁Magnolia Bakery is coming soon to The...](https://m.facebook.com/theconnecticutscoop/posts/pfbid026NUYbHGvhUqxmA3vmEnm9dMN3Yt9LgiiJwkeHX3TCysxX33t1dQ4f7yCNCo2BRjMl)** <sub>The Connecticut Scoop · 9:22 PM</sub>
@@ -4967,10 +5009,3 @@ Last 30 days · 3321 items · updated Dec 5, 2026 11:02 PM EST
 - **[Rocky Neck State Park (East Lyme)](https://www.reddit.com/r/Connecticut/comments/1xpcqmj/rocky_neck_state_park_east_lyme_oct_2017/)** <sub>TylerFortier\_Photo · 8:25 AM</sub>
   <br>Captured : 31 Oct 2017 Camera : Canon 7D Lens : 18-250mm Sigma Editing : Adobe Lightroom
 - **[Is propane safe to use indoors? Learn more in this deep-dive article on the topic. {og:title} {article:title} courant.com/2026/11/06/can-y… — Hartford Courant (@hartfordcourant) Nov 6, 2026](https://x.com/hartfordcourant/status/2118695683922284968)** <sub>@hartfordcourant · 8:23 AM</sub>
-- **[📡 24/7 Connecticut Incident Operations Livestream This livestream provides a real-time situational awareness dashboard...](https://m.facebook.com/CTPOLICELIVE/videos/1663255125474726/)** <sub>CTPOLICELIVE · 12:43 AM</sub>
-  <br>📡 24/7 Connecticut Incident Operations Livestream This livestream provides a real-time situational awareness dashboard built from live public data sources. 🚓 Police and fire scanner audio from multiple jurisdictions 🌧️ Weather radar and storm monitoring ✈️ Aircraft tracking and aviation activity 🚗…
-
-## Thursday, November 5
-
-- **[How is it living in Connecticut, USA ?](https://www.reddit.com/r/Connecticut/comments/1xp48fb/how_is_it_living_in_connecticut_usa/)** <sub>explainthis\_clarissa · 11:54 PM</sub>
-- **[Weird boom sounds near Windsor Ave, Meriden.](https://www.reddit.com/r/Connecticut/comments/1xp3hy2/weird_boom_sounds_near_windsor_ave_meriden/)** <sub>Charming-Assistant64 · 11:13 PM</sub>
