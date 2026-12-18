@@ -1,9 +1,207 @@
 {
  "feed_title": "CT News",
  "feed_link": "https://rss.app",
- "updated": "2026-12-18T01:39:34.693248+00:00",
+ "updated": "2026-12-18T07:10:00.002404+00:00",
  "retention_days": 30,
  "items": [
+  {
+   "id": "https://www.facebook.com/groups/BreakingNow/posts/2480243452714822/",
+   "title": "Armed Robbery at Gas Station on Main St in East Hartford",
+   "link": "https://www.facebook.com/groups/BreakingNow/posts/2480243452714822/",
+   "summary": "",
+   "author": "Marcus Anthony Rice",
+   "image": null,
+   "published": "2026-12-18T04:00:20+00:00",
+   "first_seen": "2026-12-18T07:10:00.002404+00:00",
+   "date": "2026-12-18T04:00:20+00:00"
+  },
+  {
+   "id": "https://x.com/hartfordcourant/status/2133772050976088327",
+   "title": "DETROIT — The box office is ready to be rocked this weekend by the one-two punch of “Avengers: Doomsday” and “Dune: Part Three,” but don’t call this colossal collision “Barbenheimer: The…",
+   "link": "https://x.com/hartfordcourant/status/2133772050976088327",
+   "summary": "DETROIT — The box office is ready to be rocked this weekend by the one-two punch of “Avengers: Doomsday” and “Dune: Part Three,” but don’t call this colossal collision “Barbenheimer: The… courant.com/2026/12/17/dunes… — Hartford Courant (@hartfordcourant) Dec 18, 2026",
+   "author": "@hartfordcourant",
+   "image": "https://pbs.twimg.com/card_img/2133772062061670400/IUV7vPmo?format=jpg&name=800x419",
+   "published": "2026-12-18T03:51:00+00:00",
+   "first_seen": "2026-12-18T07:10:00.002404+00:00",
+   "date": "2026-12-18T03:51:00+00:00"
+  },
+  {
+   "id": "https://x.com/hartfordcourant/status/2133770055741555108",
+   "title": "The shortage continues to worsen as vets retire and fewer graduates enter the field. courant.com/2026/12/17/veter… — Hartford Courant (@hartfordcourant) Dec 18, 2026",
+   "link": "https://x.com/hartfordcourant/status/2133770055741555108",
+   "summary": "",
+   "author": "@hartfordcourant",
+   "image": "https://pbs.twimg.com/card_img/2133770064247619584/-3ML6qIU?format=jpg&name=800x419",
+   "published": "2026-12-18T03:43:00+00:00",
+   "first_seen": "2026-12-18T07:10:00.002404+00:00",
+   "date": "2026-12-18T03:43:00+00:00"
+  },
+  {
+   "id": "https://x.com/hartfordcourant/status/2133766887217520923",
+   "title": "The European Commission said the company must make changes to mitigate “serious” risks to users. courant.com/2026/12/17/tikto… — Hartford Courant (@hartfordcourant) Dec 18, 2026",
+   "link": "https://x.com/hartfordcourant/status/2133766887217520923",
+   "summary": "",
+   "author": "@hartfordcourant",
+   "image": "https://pbs.twimg.com/card_img/2133766962937229314/ccl6LaLz?format=jpg&name=800x419",
+   "published": "2026-12-18T03:30:00+00:00",
+   "first_seen": "2026-12-18T07:10:00.002404+00:00",
+   "date": "2026-12-18T03:30:00+00:00"
+  },
+  {
+   "id": "https://x.com/hartfordcourant/status/2133764262963065157",
+   "title": "LOS ANGELES — As drivers across California and the country get used to sharing the road with robotaxis, Waymo says its vehicles continue to have much better driving records than the average human.…",
+   "link": "https://x.com/hartfordcourant/status/2133764262963065157",
+   "summary": "LOS ANGELES — As drivers across California and the country get used to sharing the road with robotaxis, Waymo says its vehicles continue to have much better driving records than the average human. The leading driverless vehicle… courant.com/2026/12/17/waymo… — Hartford Courant (@hartfordcourant)…",
+   "author": "@hartfordcourant",
+   "image": "https://pbs.twimg.com/card_img/2133764269988524032/i--qA5T7?format=jpg&name=800x419",
+   "published": "2026-12-18T03:20:00+00:00",
+   "first_seen": "2026-12-18T07:10:00.002404+00:00",
+   "date": "2026-12-18T03:20:00+00:00"
+  },
+  {
+   "id": "https://x.com/hartfordcourant/status/2133762883490083230",
+   "title": "The blaze was the state’s deadliest in more than 40 years. courant.com/2026/12/17/owner… — Hartford Courant (@hartfordcourant) Dec 18, 2026",
+   "link": "https://x.com/hartfordcourant/status/2133762883490083230",
+   "summary": "",
+   "author": "@hartfordcourant",
+   "image": "https://pbs.twimg.com/card_img/2133576024147304448/ZvThR13_?format=jpg&name=800x419",
+   "published": "2026-12-18T03:14:00+00:00",
+   "first_seen": "2026-12-18T07:10:00.002404+00:00",
+   "date": "2026-12-18T03:14:00+00:00"
+  },
+  {
+   "id": "https://m.facebook.com/story.php?id=100064435524102&story_fbid=pfbid0us6A4vT1zM9JnCa5zJ9iprfMDEgHCVjLAooLkneyk8xfauo9nbX7dXXRuXBi9c91l",
+   "title": "President Lyndon B. Johnson signed the Clean Air Act, expanding the federal government’s role in combating air pollution.",
+   "link": "https://m.facebook.com/story.php?id=100064435524102&story_fbid=pfbid0us6A4vT1zM9JnCa5zJ9iprfMDEgHCVjLAooLkneyk8xfauo9nbX7dXXRuXBi9c91l",
+   "summary": "",
+   "author": "Hartford Courant",
+   "image": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/935472160_1600757048748797_3214631755259856126_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=J-UmNr3R2EsQ7kNvwEx1Ouz&_nc_oc=Adpeog09yC5ZF2c4qrF6E90E_bTPXbx3I8lxvzV8tyJeCqGjADTtJ-cAqHGcUdsAOQfvIwDgXI2vtk1pbKUHscwi&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=yp3L43bfmZ_plfUgm3bRcg&_nc_ss=7c389&oh=00_AQXbrrZ5oImWZmLVPFkgnFFpvXb4XZCw01CyusFaRh5zAw&oe=6B2AB9B8",
+   "published": "2026-12-18T03:01:44+00:00",
+   "first_seen": "2026-12-18T07:10:00.002404+00:00",
+   "date": "2026-12-18T03:01:44+00:00"
+  },
+  {
+   "id": "https://x.com/hartfordcourant/status/2133759426464993786",
+   "title": "If you still have gifts to buy this year, don’t skip the steps that lead to savings. {og:title} {article:title} courant.com/2026/12/17/holid… — Hartford Courant (@hartfordcourant) Dec 18, 2026",
+   "link": "https://x.com/hartfordcourant/status/2133759426464993786",
+   "summary": "",
+   "author": "@hartfordcourant",
+   "image": "https://pbs.twimg.com/card_img/2133759438364332033/AfE6ZOTz?format=jpg&name=800x419",
+   "published": "2026-12-18T03:01:00+00:00",
+   "first_seen": "2026-12-18T07:10:00.002404+00:00",
+   "date": "2026-12-18T03:01:00+00:00"
+  },
+  {
+   "id": "https://x.com/hartfordcourant/status/2133757161704419739",
+   "title": "The bipartisan action was a stunning rebuke. courant.com/2026/12/17/epste… — Hartford Courant (@hartfordcourant) Dec 18, 2026",
+   "link": "https://x.com/hartfordcourant/status/2133757161704419739",
+   "summary": "",
+   "author": "@hartfordcourant",
+   "image": "https://pbs.twimg.com/card_img/2133592169357189120/BIC8PhNM?format=jpg&name=800x419",
+   "published": "2026-12-18T02:52:00+00:00",
+   "first_seen": "2026-12-18T07:10:00.002404+00:00",
+   "date": "2026-12-18T02:52:00+00:00"
+  },
+  {
+   "id": "https://x.com/hartfordcourant/status/2133754949670506604",
+   "title": "He pleaded guilty last month to a lesser accessory charge over the killing of his boss. courant.com/2026/12/17/oklah… — Hartford Courant (@hartfordcourant) Dec 18, 2026",
+   "link": "https://x.com/hartfordcourant/status/2133754949670506604",
+   "summary": "",
+   "author": "@hartfordcourant",
+   "image": "https://pbs.twimg.com/card_img/2133754956280745985/PVNgI6rN?format=jpg&name=800x419",
+   "published": "2026-12-18T02:43:00+00:00",
+   "first_seen": "2026-12-18T07:10:00.002404+00:00",
+   "date": "2026-12-18T02:43:00+00:00"
+  },
+  {
+   "id": "https://x.com/hartfordcourant/status/2133752541695385873",
+   "title": "It’s about the time of year when many households start preheating their ovens, dusting up their aprons and icing up a storm. That is to say, it’s Christmas cookie season.",
+   "link": "https://x.com/hartfordcourant/status/2133752541695385873",
+   "summary": "It’s about the time of year when many households start preheating their ovens, dusting up their aprons and icing up a storm. That is to say, it’s Christmas cookie season. courant.com/2026/12/17/the-s… — Hartford Courant (@hartfordcourant) Dec 18, 2026",
+   "author": "@hartfordcourant",
+   "image": "https://pbs.twimg.com/card_img/2133752549643579392/5keFnAe9?format=jpg&name=800x419",
+   "published": "2026-12-18T02:33:00+00:00",
+   "first_seen": "2026-12-18T07:10:00.002404+00:00",
+   "date": "2026-12-18T02:33:00+00:00"
+  },
+  {
+   "id": "https://x.com/hartfordcourant/status/2133749636603023742",
+   "title": "The warrants were originally issued under seal in October 2025. {og:title} {article:title} courant.com/2026/12/17/icc-a… — Hartford Courant (@hartfordcourant) Dec 18, 2026",
+   "link": "https://x.com/hartfordcourant/status/2133749636603023742",
+   "summary": "",
+   "author": "@hartfordcourant",
+   "image": "https://pbs.twimg.com/card_img/2133749653879263233/p5XorBsN?format=jpg&name=800x419",
+   "published": "2026-12-18T02:22:00+00:00",
+   "first_seen": "2026-12-18T07:10:00.002404+00:00",
+   "date": "2026-12-18T02:22:00+00:00"
+  },
+  {
+   "id": "https://x.com/hartfordcourant/status/2133747790861791432",
+   "title": "Hackers targeted the company twice this month, exposing customers’ data. courant.com/2026/12/17/woolw… — Hartford Courant (@hartfordcourant) Dec 18, 2026",
+   "link": "https://x.com/hartfordcourant/status/2133747790861791432",
+   "summary": "",
+   "author": "@hartfordcourant",
+   "image": "https://pbs.twimg.com/card_img/2133747797224525824/IJyq2WFg?format=jpg&name=800x419",
+   "published": "2026-12-18T02:14:00+00:00",
+   "first_seen": "2026-12-18T07:10:00.002404+00:00",
+   "date": "2026-12-18T02:14:00+00:00"
+  },
+  {
+   "id": "https://x.com/hartfordcourant/status/2133744953658335363",
+   "title": "All along, officials worried that public reaction could harm the agriculture industry. courant.com/2026/12/17/forev… — Hartford Courant (@hartfordcourant) Dec 18, 2026",
+   "link": "https://x.com/hartfordcourant/status/2133744953658335363",
+   "summary": "",
+   "author": "@hartfordcourant",
+   "image": "https://pbs.twimg.com/card_img/2133744961833115648/tmDE5Ks1?format=jpg&name=800x419",
+   "published": "2026-12-18T02:03:00+00:00",
+   "first_seen": "2026-12-18T07:10:00.002404+00:00",
+   "date": "2026-12-18T02:03:00+00:00"
+  },
+  {
+   "id": "https://x.com/hartfordcourant/status/2133742555351158922",
+   "title": "The goal is to create a system that’s cheaper and easier to produce than U.S.-made Patriots. {og:title} {article:title} courant.com/2026/12/17/europ… — Hartford Courant (@hartfordcourant) Dec 18, 2026",
+   "link": "https://x.com/hartfordcourant/status/2133742555351158922",
+   "summary": "",
+   "author": "@hartfordcourant",
+   "image": "https://pbs.twimg.com/card_img/2133742564167532546/kaVJJXA7?format=jpg&name=800x419",
+   "published": "2026-12-18T01:54:00+00:00",
+   "first_seen": "2026-12-18T07:10:00.002404+00:00",
+   "date": "2026-12-18T01:54:00+00:00"
+  },
+  {
+   "id": "https://m.facebook.com/CTPOLICELIVE/videos/2382800312578848/",
+   "title": "🔴 CTPOLICELIVE - Connecticut Live 24/7 CTPOLICELIVE is an independent news source covering breaking news, police, fire...",
+   "link": "https://m.facebook.com/CTPOLICELIVE/videos/2382800312578848/",
+   "summary": "🔴 CTPOLICELIVE - Connecticut Live 24/7 CTPOLICELIVE is an independent news source covering breaking news, police, fire and emergency incidents across Connecticut. 📡 Our 24/7 livestream features live scanner audio, traffic cameras, weather radar, aircraft tracking and regional camera feeds. ℹ️ Radio…",
+   "author": "CTPOLICELIVE",
+   "image": "https://scontent-atl3-1.xx.fbcdn.net/v/t15.5256-10/906243900_1515069287214388_4069277483017053726_n.jpg?stp=dst-jpg_p565x565_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=1a6f08&_nc_ohc=MD-KJnwnIYgQ7kNvwGtusds&_nc_oc=AdoGyta6U2xRh_QuRiedhgbZYFyEro0S4JreHH2lg-jRjZosqTOWU47iKQGuQbXe1i70ZUJJ8Osv4U4pYTLsNLDa&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&_nc_gid=k7q6c9J66JHUPdbD0uFlzQ&_nc_ss=7c389&oh=00_AQWRCVJrmmt_f4RsVGoBMK30uD0xSZGU2UndkRbkhaqorQ&oe=6B2AA0FC",
+   "published": "2026-12-18T01:40:43+00:00",
+   "first_seen": "2026-12-18T07:10:00.002404+00:00",
+   "date": "2026-12-18T01:40:43+00:00"
+  },
+  {
+   "id": "https://x.com/hartfordcourant/status/2133739234766852463",
+   "title": "The dollar touched the highest level since April 2, 2025, when President Donald Trump unveiled tariffs. The Bloomberg Dollar Spot Index jumped 0.6% on Wednesday, extending its rally into an eighth…",
+   "link": "https://x.com/hartfordcourant/status/2133739234766852463",
+   "summary": "The dollar touched the highest level since April 2, 2025, when President Donald Trump unveiled tariffs. The Bloomberg Dollar Spot Index jumped 0.6% on Wednesday, extending its rally into an eighth week, as U.S. data continues to make a case… courant.com/2026/12/17/dolla… — Hartford Courant…",
+   "author": "@hartfordcourant",
+   "image": "https://pbs.twimg.com/card_img/2133739244371705856/CNsFXC32?format=jpg&name=800x419",
+   "published": "2026-12-18T01:40:00+00:00",
+   "first_seen": "2026-12-18T07:10:00.002404+00:00",
+   "date": "2026-12-18T01:40:00+00:00"
+  },
+  {
+   "id": "https://x.com/hartfordcourant/status/2133737682215805168",
+   "title": "The winning bid was valued between $3.75 billion and $4 billion. courant.com/2026/12/17/wcup-… — Hartford Courant (@hartfordcourant) Dec 18, 2026",
+   "link": "https://x.com/hartfordcourant/status/2133737682215805168",
+   "summary": "",
+   "author": "@hartfordcourant",
+   "image": "https://pbs.twimg.com/card_img/2133736995440484352/5DXoTCFr?format=jpg&name=800x419",
+   "published": "2026-12-18T01:34:00+00:00",
+   "first_seen": "2026-12-18T07:10:00.002404+00:00",
+   "date": "2026-12-18T01:34:00+00:00"
+  },
   {
    "id": "https://x.com/hartfordcourant/status/2133734147252174953",
    "title": "Among market-goers, the reaction was mixed. courant.com/2026/12/17/germa… — Hartford Courant (@hartfordcourant) Dec 18, 2026",
@@ -36,6 +234,17 @@
    "published": "2026-12-18T01:03:00+00:00",
    "first_seen": "2026-12-18T01:39:34.693248+00:00",
    "date": "2026-12-18T01:03:00+00:00"
+  },
+  {
+   "id": "https://m.facebook.com/hartfordcourant/posts/pfbid021dP6qHh9jEfktKTvQp4w1C5VMueJYtSUKfcedyGGiGvSUmX6eWnNGiPwy9fqPUvWl",
+   "title": "We've added four more breweries to the list. Cheers!",
+   "link": "https://m.facebook.com/hartfordcourant/posts/pfbid021dP6qHh9jEfktKTvQp4w1C5VMueJYtSUKfcedyGGiGvSUmX6eWnNGiPwy9fqPUvWl",
+   "summary": "",
+   "author": "Hartford Courant",
+   "image": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/938746229_1600679998756502_2657289727464671833_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=af4Ki5z-OzQQ7kNvwEl_oow&_nc_oc=AdostUBJBHdlACZhzNqS3Ik0LzSqyliaBOtd75SM2hNyM1zhLbLMSA700KQFnVakhCThOfpyUTqMq4BAx3BK2n3J&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=yp3L43bfmZ_plfUgm3bRcg&_nc_ss=7c389&oh=00_AQWLteTgRipzC5Q6pL6-ZcWrAaw8fSD3XdPEDW2u2Y5cnw&oe=6B2A9F85",
+   "published": "2026-12-18T01:01:38+00:00",
+   "first_seen": "2026-12-18T07:10:00.002404+00:00",
+   "date": "2026-12-18T01:01:38+00:00"
   },
   {
    "id": "https://x.com/hartfordcourant/status/2133726498045440258",
@@ -98,7 +307,7 @@
    "link": "https://m.facebook.com/theconnecticutscoop/posts/pfbid02uUowwbDw1WpnCowtcWNY3pi6x2mLkA524V57ioR1z2aYVwHMGKNXiMwfAtmqNRF1l",
    "summary": "🚨New Meriden Scoop!🚨 🎉A new plant shop has opened in Meriden! 🪴Talk Dirt To Me is NOW OPEN at 612 East Main Street in Meriden, next door to Paradise Frappe. The store officially opened its doors last weekend. 🪴The new shop features a curated selection of house plants including rare and unique…",
    "author": "The Connecticut Scoop",
-   "image": "https://scontent-hou1-1.xx.fbcdn.net/v/t39.30808-6/941192300_1242922068310909_8217258483943721523_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e21142&_nc_ohc=6usoJvRMJt0Q7kNvwELGYd4&_nc_oc=AdraCYbPpk-shnElrOPEcQ1mmnjvpfBpYX7sJBHmvSZ7Zkb21H_q0OKfkxrl6j7DINxbmRhPGy3RM1SvRPlExc13&_nc_zt=23&_nc_ht=scontent-hou1-1.xx&_nc_gid=lqBaZtYhtMcGxCW3p8U8PA&_nc_ss=7c389&oh=00_AQXIHfd684ejkS-4EKBVRBINqRNvS0X8wTXs-TeHXBrYbQ&oe=6B2A5BA2",
+   "image": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/941192300_1242922068310909_8217258483943721523_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e21142&_nc_ohc=6usoJvRMJt0Q7kNvwHsrbNE&_nc_oc=AdrrHBAQJrofnoogNbM_6junBZOIyXmbL5bse8UYWMYdfQ309WxH7IzZIdSqRjGEEUnXuUJ1lXCbfmoOgehlViHO&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&_nc_gid=dnWLQnX6yz8wPlg5uLsZGQ&_nc_ss=7c389&oh=00_AQVsBe7QGsTgWwNI0YUQ7GmvBm3iKepY7dz2wD2wG99Szw&oe=6B2A93E2",
    "published": "2026-12-18T00:02:17+00:00",
    "first_seen": "2026-12-18T01:39:34.693248+00:00",
    "date": "2026-12-18T00:02:17+00:00"
@@ -109,7 +318,7 @@
    "link": "https://m.facebook.com/hartfordcourant/posts/pfbid0ehwyvgUNTH897KCk3JfviB1gviyNiU4NHkNnA4GZo35PFiaMtbJQiUBhZm4cQp4gl",
    "summary": "The deaths of two teens killed in a car crash at the beginning of the year were preventable if they had received higher level mental health treatment in a timely manner, the state’s Child Advocate Christina Ghio said in a report released T…",
    "author": "Hartford Courant",
-   "image": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/936859092_1600628112095024_5631866060616997385_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=rb2e_nmJcUIQ7kNvwGD3TZg&_nc_oc=AdoBN3RDN0wKrJvJA7973s1h9-5joG6ZDHF_768B6oczJF6yadPOmsAS9uay2Idzixk&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&_nc_gid=-uYRE5OJVABy2A6_KclR3A&_nc_ss=7c389&oh=00_AQUCe_FrVuw67WEQGaim9YceCjd53eWyvXDqk-vsY6SNKg&oe=6B2A5CE7",
+   "image": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/936859092_1600628112095024_5631866060616997385_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=rb2e_nmJcUIQ7kNvwEp1ayz&_nc_oc=Ado4DI8LnlaSK3_wJf4urFFfC9NbUXnWPq9hKSWgRxLLymTdHdY4deAgsHp6SwZsAiGBp7PYQtoZmuDMyfZGVhsx&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=yp3L43bfmZ_plfUgm3bRcg&_nc_ss=7c389&oh=00_AQVy3i9CFhEIbc6WQBR9gAVmnCPtdxPZLNVvQav2rIdzNg&oe=6B2A9527",
    "published": "2026-12-18T00:02:09+00:00",
    "first_seen": "2026-12-18T01:39:34.693248+00:00",
    "date": "2026-12-18T00:02:09+00:00"
@@ -142,7 +351,7 @@
    "link": "https://m.facebook.com/hartfordcourant/posts/pfbid02yuZbUpxymN6exJocKQEEjDr8dqymApD59aZKYV2S6wdzacZr2VmnDy8yyAaXvoPYl",
    "summary": "",
    "author": "Hartford Courant",
-   "image": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/937151585_1600621352095700_463089097367506961_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=EgO1xZcS6BcQ7kNvwE3UVTU&_nc_oc=AdrrE0_qiQJtmGPwtVxy8n7GuxNqyTmJDZL9uPQyuqoCOkFWOZWuUu6Kf6IsvN2rYB4&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&_nc_gid=-uYRE5OJVABy2A6_KclR3A&_nc_ss=7c389&oh=00_AQUkuCdvb6CpiZzD1WWoDWaly1F_71Edpb2aZ5A76ISZTw&oe=6B2A461E",
+   "image": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/937151585_1600621352095700_463089097367506961_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=EgO1xZcS6BcQ7kNvwEyfA7s&_nc_oc=Adoe-a1M8C5MlsQvM95x8rjTV942ZSrvdt31Gj4NOm199jGdJdNVP9RqG-twVfBsmtmJ_RO1dgoiKpoNJTbvu_CK&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=yp3L43bfmZ_plfUgm3bRcg&_nc_ss=7c389&oh=00_AQWKQQ9UAQB7AvwqmyXFwntWmi8hpE5hi-w2Rfl33Pu8KA&oe=6B2AB69E",
    "published": "2026-12-17T23:51:01+00:00",
    "first_seen": "2026-12-18T01:39:34.693248+00:00",
    "date": "2026-12-17T23:51:01+00:00"
@@ -197,7 +406,7 @@
    "link": "https://m.facebook.com/TheManchesterScoop/posts/pfbid0HcgjhN3fwt7raFg5FBRDz6Ztzh6cribiPS8YY9feKHNGyYvGbqsvY5g6nMCaugx3l",
    "summary": "🚨New Manchester Scoop!🚨 👀Take a peek inside the new ALI Dream Land & Apex Adventure Park complex opening soon at The Shoppes at Buckland Hills. More photos coming soon as they get ready to open! ✨ALI Dream Land and Apex Adventure Park will be opening in early 2027 in the former Dick’s Sporting…",
    "author": "The Manchester Scoop",
-   "image": "https://scontent-hou1-1.xx.fbcdn.net/v/t39.30808-6/937917875_1832760728853811_6916455889219420448_n.jpg?stp=dst-jpg_p320x320_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e21142&_nc_ohc=KTlSUyJSrY4Q7kNvwGG1tdt&_nc_oc=Ado29ZrlmzKI3bnydIhDm5GRxxLvRqLPmWkGldWmiDmZ1y2-Y8gyVKhIgTo_XNm7DW-o9ZOFYEztgEbGnF_H0G-j&_nc_zt=23&_nc_ht=scontent-hou1-1.xx&_nc_gid=lqBaZtYhtMcGxCW3p8U8PA&_nc_ss=7c389&oh=00_AQX94c1U8nb6H_2bE0rcWviOYajOUOh8iRn8jQbEfQiI0A&oe=6B2A4EFE",
+   "image": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/937917875_1832760728853811_6916455889219420448_n.jpg?stp=dst-jpg_p320x320_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e21142&_nc_ohc=GUTZupKuCjUQ7kNvwGHfzFq&_nc_oc=Adq5MHVHzgLmo_5TXi3ho0tRUZBw5UMt_ooKCKNrfNLKvkO-HJH3rnPeLvngCIb6xCkIa_hvyu_kFZU2rINYbqx_&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&_nc_gid=dnWLQnX6yz8wPlg5uLsZGQ&_nc_ss=7c389&oh=00_AQW5rGUjjtit4grXAaMfHdG--nnauRw-2NxM7qPRNZXXwA&oe=6B2A873E",
    "published": "2026-12-17T23:29:24+00:00",
    "first_seen": "2026-12-18T01:39:34.693248+00:00",
    "date": "2026-12-17T23:29:24+00:00"
@@ -208,7 +417,7 @@
    "link": "https://m.facebook.com/hartfordcourant/posts/pfbid04ZeBXhs4KyP62hpGzgYRXDP6WW1ZYjZGcWcpLs6PUgM7VUnus8rhZPboTnZN7MaYl",
    "summary": "",
    "author": "Hartford Courant",
-   "image": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/936806283_1600607555430413_8261079871803870177_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=jlhdqTDPwdUQ7kNvwFyBzOH&_nc_oc=Adp0XPSMmEQEI9u2SqZdl0rLyeRpF8rzCsjXj-6X_IFE0rMAqY0bmBRhMBNMCWFoxTA&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&_nc_gid=-uYRE5OJVABy2A6_KclR3A&_nc_ss=7c389&oh=00_AQXb3aMNqVBo1a0LIdDW1EVQUvIXG_ZGIUJHKxA5zV1RRg&oe=6B2A3AE9",
+   "image": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/936806283_1600607555430413_8261079871803870177_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=jlhdqTDPwdUQ7kNvwFxY_ZC&_nc_oc=AdoHQvU1jSDHFCZtfjUiZ9KRaDRJnb5UQolpxkFLllEAHAu0tUpNm69O7Nx7CfR3W2bfj0o4om2PkUFjx2bBpGGO&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=yp3L43bfmZ_plfUgm3bRcg&_nc_ss=7c389&oh=00_AQU5ZwTYUqoH_vKm5xfmkqAmt1lpfaZkmaW476cn9gxSZg&oe=6B2AAB69",
    "published": "2026-12-17T23:26:53+00:00",
    "first_seen": "2026-12-18T01:39:34.693248+00:00",
    "date": "2026-12-17T23:26:53+00:00"
@@ -241,7 +450,7 @@
    "link": "https://www.facebook.com/groups/BreakingNow/posts/2480051446067356/",
    "summary": "",
    "author": "Marcus Anthony Rice",
-   "image": "https://scontent.fcok8-1.fna.fbcdn.net/v/t15.5256-10/907818821_3754691194695410_583885126822539610_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1476&ctp=s960x960&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=117846&_nc_ohc=xQ7Zh3FtmAcQ7kNvwFk14OZ&_nc_oc=AdrfpXvXt7jyBSxn8a8OvI-OrEWcNbxENqlPYUS9vY6Y-9cuJeAEg50mLOzDHF7c7q4&_nc_zt=23&_nc_ht=scontent.fcok8-1.fna&_nc_gid=SpxnNbzG4tArgz2X9GRSlA&_nc_ss=7b389&oh=00_AQVwd4R6mji-k3ieAok1JDqpHiVue23lSBtksalojtDLpw&oe=6B2A7001",
+   "image": "https://scontent.fbom9-1.fna.fbcdn.net/v/t15.5256-10/907818821_3754691194695410_583885126822539610_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1476&ctp=s960x960&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=117846&_nc_ohc=xQ7Zh3FtmAcQ7kNvwF5ISmi&_nc_oc=AdqyOr5Q-1DYXqJTDJynbkAKcaM13SlN9ofaj78gO_p2UHtdFMuU5g5W6M8Q7fxh9Ao&_nc_zt=23&_nc_ht=scontent.fbom9-1.fna&_nc_gid=Grq52reQvqOfeTHBvRcAAA&_nc_ss=7b389&oh=00_AQViHobnhq0Wzn9cE0CS6DXZ4V0ORAC0db52v9mLWemM4g&oe=6B2AA841",
    "published": "2026-12-17T23:08:50+00:00",
    "first_seen": "2026-12-18T01:39:34.693248+00:00",
    "date": "2026-12-17T23:08:50+00:00"
@@ -263,7 +472,7 @@
    "link": "https://m.facebook.com/hartfordcourant/posts/pfbid022ztPWq95adXKzmrSgBauDcpUnxZ8j8bxFEsrVGo2aq8Duonf2fvcFaaDrwt4GWp1l",
    "summary": "",
    "author": "Hartford Courant",
-   "image": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-6/936059870_1600592742098561_1752882841634654644_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=snUiXWnxbRMQ7kNvwGwF7Z0&_nc_oc=Adq1Egw0SWlGp8ppVm9NzGqgXxfwE4TjVkdHAcEkXY4tGpUD21vqfP7FrLiJKIYOwo0&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&_nc_gid=-uYRE5OJVABy2A6_KclR3A&_nc_ss=7c389&oh=00_AQUKhRIFyjYOeOXseM6K_-lyY3PU2glYQCFVXytOnq-fdQ&oe=6B2A5A79",
+   "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/936059870_1600592742098561_1752882841634654644_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=snUiXWnxbRMQ7kNvwFQ4B2H&_nc_oc=AdpYKkVnQHMTb9BTwvrOUVIXfO9Iwgfl_Exv8JncipSkIrVeYuAG05b3yokqhlLarNdIJjktB9aNgD1A9nFbmvXB&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=-KYbFwnYNB3k-ihNIVbi_w&_nc_ss=7c389&oh=00_AQW06qW3vELCSBKPuo-XZu4SVpYZ8vQoUtCP371jQSSMBA&oe=6B2A5A79",
    "published": "2026-12-17T23:01:40+00:00",
    "first_seen": "2026-12-18T01:39:34.693248+00:00",
    "date": "2026-12-17T23:01:40+00:00"
@@ -274,7 +483,7 @@
    "link": "https://m.facebook.com/CTPOLICELIVE/posts/pfbid02JzWy4Hrm9utGv8byFPJsb4wfySryZVyo4akcoFPgT5xKNQQWftBKD4WnZQh8vqtil",
    "summary": "Man Who Ate Victim's Eye and Brain Remains on Conditional Release - Bridgeport 📍 Brooks Street, Bridgeport, CT 📅 December 15, 2011 - Original Incident 📻 Key Details -- Tyree Lincoln Smith is due to appear before Connecticut's Psychiatric Security Review Board for a mandatory two-year review by…",
    "author": "CTPOLICELIVE",
-   "image": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/937227150_1654960063341806_2932811665342227752_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_ohc=9Dj9o98MbzAQ7kNvwEe78KM&_nc_oc=AdpSTx2YiUjd3aCb-47wLe6BWAZ9wl-Iprh6RZEtZUgwLD0mc_P9dFAXuyhBTOxGvIXaolv4srSKozpvJRl0Ho0o&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=ABP9cE7h9sMoof7uxdlFNA&_nc_ss=7c389&oh=00_AQVN-vHjseJehk1DIIh2Pd9Wx7v7J7g-ICPkJscD1rAWFw&oe=6B2A5239",
+   "image": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/937227150_1654960063341806_2932811665342227752_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_ohc=9Dj9o98MbzAQ7kNvwHATD8l&_nc_oc=AdpbbR87WWvRJb1adc8TCQ8o71u0NR6LJ6B_mrNxJ14E_INFvNVAwjfvTexHLFHYs-_QRgWxjMtkyvr-6Hmpfoik&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&_nc_gid=k7q6c9J66JHUPdbD0uFlzQ&_nc_ss=7c389&oh=00_AQUJXd8HCgWSpEEHepgCYaFNcvQ4dlmDl0ObPKaT9RZFPQ&oe=6B2A8A79",
    "published": "2026-12-17T22:59:31+00:00",
    "first_seen": "2026-12-18T01:39:34.693248+00:00",
    "date": "2026-12-17T22:59:31+00:00"
@@ -296,7 +505,7 @@
    "link": "https://m.facebook.com/CTPOLICELIVE/posts/pfbid02UNvumprNv1opMXXfLzrh5ZhYSLjTnmW6YnQGDkQyB58cMPxvMDkUxN6HQKUofSu5l",
    "summary": "Woman Charged With Animal Cruelty After 63 Cats Removed From Home - Wallingford 📍 East Street, Wallingford, CT 📅 Wednesday, December 16, 2026 - Arrest 📻 Key Details -- On September 29, Wallingford Police and Animal Control responded to the residence for a welfare check -- Officers reportedly…",
    "author": "CTPOLICELIVE",
-   "image": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/938634322_1654954473342365_6550537683040214951_n.jpg?stp=dst-jpg_p565x565_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=w1WE400NupIQ7kNvwFSQ1ME&_nc_oc=Adrcb1vYLejoZwUUXtpDfwWiHXD1CkBmfG2HbR78Zf4EHpGj_j79C88h5_6XJzMWvdM_S4NOYeQ64R88wjSTMiI9&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=ABP9cE7h9sMoof7uxdlFNA&_nc_ss=7c389&oh=00_AQVYwZJjSawmaVb4tqEXjAezzFiI46XmAntNW_32oTcv_w&oe=6B2A4543",
+   "image": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/938634322_1654954473342365_6550537683040214951_n.jpg?stp=dst-jpg_p565x565_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=w1WE400NupIQ7kNvwFHwexd&_nc_oc=AdpXDXLbwgceIp8EE3HCDIX-Cxlk8uCs41BI7hqSX9v-vAAL7E3XPhbDIWhSH_9cwZV8RlWF3TWBfglvFHZFLWT6&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&_nc_gid=k7q6c9J66JHUPdbD0uFlzQ&_nc_ss=7c389&oh=00_AQUF1K0aITh6PVzM-6GtznlVSsf9JEJO_CjsoicXVoLKzg&oe=6B2AB5C3",
    "published": "2026-12-17T22:48:52+00:00",
    "first_seen": "2026-12-18T01:39:34.693248+00:00",
    "date": "2026-12-17T22:48:52+00:00"
@@ -31012,226 +31221,6 @@
    "published": "2026-11-18T12:32:00+00:00",
    "first_seen": "2026-11-18T17:36:07.969667+00:00",
    "date": "2026-11-18T12:32:00+00:00"
-  },
-  {
-   "id": "https://m.facebook.com/CTPOLICELIVE/videos/4121583901479036/",
-   "title": "📡 24/7 Connecticut Incident Operations Livestream This livestream provides a real-time situational awareness dashboard...",
-   "link": "https://m.facebook.com/CTPOLICELIVE/videos/4121583901479036/",
-   "summary": "📡 24/7 Connecticut Incident Operations Livestream This livestream provides a real-time situational awareness dashboard built from live public data sources. 🚓 Police and fire scanner audio from multiple jurisdictions 🌧️ Weather radar and storm monitoring ✈️ Aircraft tracking and aviation activity 🚗…",
-   "author": "CTPOLICELIVE",
-   "image": "https://scontent-ord5-2.xx.fbcdn.net/v/t15.5256-10/899884576_966590769868578_5200267337139894282_n.jpg?stp=dst-jpg_p565x565_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=1a6f08&_nc_ohc=yigy_tXYa44Q7kNvwFKgJeG&_nc_oc=Adqnf4OjQlcZ97c_5UAH0gYPDxi_caBjgwyWhGHzI7WXGQjPVkLDnsyhVuCBOpMUrvbLBKLI7HzeOfPN4tEO8uuf&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=qpS6wfZM3KWdSh67FXkvAg&_nc_ss=7c289&oh=00_AQQdEGsaqaCWf4gzVzADOt9FQTJpIt3PUIvwDt41G8xirQ&oe=6B0337C5",
-   "published": "2026-11-18T06:22:12+00:00",
-   "first_seen": "2026-11-18T08:44:55.204123+00:00",
-   "date": "2026-11-18T06:22:12+00:00"
-  },
-  {
-   "id": "https://www.facebook.com/reel/1160423133585812/",
-   "title": "Gunpoint Robbery Reported at Amazon - Trumbull 📍 Amazon DYO5, 7120 Main Street, Trumbull, CT 📅 Tuesday, November 17,...",
-   "link": "https://www.facebook.com/reel/1160423133585812/",
-   "summary": "Gunpoint Robbery Reported at Amazon - Trumbull 📍 Amazon DYO5, 7120 Main Street, Trumbull, CT 📅 Tuesday, November 17, 2026 - Around 10:43 p.m. 📻 Key Details -- Trumbull Police issued a BOLO following the reported gunpoint robbery at Amazon -- Two Black male suspects were described in connection with…",
-   "author": "CTPOLICELIVE",
-   "image": "https://scontent-ord5-2.xx.fbcdn.net/v/t15.5256-10/901148696_2587095441788960_7968744551742021862_n.jpg?stp=dst-jpg_p565x565_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=1a6f08&_nc_ohc=08ELxdYqY9QQ7kNvwGyQ9ox&_nc_oc=Adq9JgOmgZl_hb4V-px2lCswn3rCV4Pc7DKNhwmKNvK2NeIYKbgXHq88T5nqxGouE1iqch1PTaOBmzD9QXJs8gRF&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=qpS6wfZM3KWdSh67FXkvAg&_nc_ss=7c289&oh=00_AQRpQvlvG3u7L9JF2SayCULeR4zmp9b2CoT57pVBH2OhtA&oe=6B0346AC",
-   "published": "2026-11-18T04:15:51+00:00",
-   "first_seen": "2026-11-18T08:44:55.204123+00:00",
-   "date": "2026-11-18T04:15:51+00:00"
-  },
-  {
-   "id": "https://m.facebook.com/CTPOLICELIVE/posts/pfbid0Z5W7KB8DmosRg9cK37sundWFBbpZaWqf5Vp6q6ZW1P8nwkxhZcJvTS1ed2zTafjol",
-   "title": "Gunpoint Robbery Reported at Amazon - Trumbull 📍 Amazon DYO5, 7120 Main Street, Trumbull, CT 📅 Tuesday, November 17,...",
-   "link": "https://m.facebook.com/CTPOLICELIVE/posts/pfbid0Z5W7KB8DmosRg9cK37sundWFBbpZaWqf5Vp6q6ZW1P8nwkxhZcJvTS1ed2zTafjol",
-   "summary": "Gunpoint Robbery Reported at Amazon - Trumbull 📍 Amazon DYO5, 7120 Main Street, Trumbull, CT 📅 Tuesday, November 17, 2026 - Around 10:43 p.m. 📻 Key Details -- Trumbull Police issued a BOLO following the reported gunpoint robbery at Amazon -- Two Black male suspects were described in connection with…",
-   "author": "CTPOLICELIVE",
-   "image": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/915631311_1618887390282407_2478689474563431177_n.jpg?stp=dst-jpg_p640x640_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=qf_CkXXhkv0Q7kNvwG7FXuc&_nc_oc=AdotoAcncJ6JyhycqO1Qp0jRpUFG_AxjV1SWfC54ZixKgnrERYivBsS9Jn4VFaZyLaIDLU08eYYDaVtXZx4PDiya&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=qpS6wfZM3KWdSh67FXkvAg&_nc_ss=7c289&oh=00_AQSwuFpN418TibQDTm9NT8jm35KIKcKr-sbKx6V-inriDw&oe=6B033BD9",
-   "published": "2026-11-18T04:12:08+00:00",
-   "first_seen": "2026-11-18T08:44:55.204123+00:00",
-   "date": "2026-11-18T04:12:08+00:00"
-  },
-  {
-   "id": "https://x.com/hartfordcourant/status/2122900127513805157",
-   "title": "Robert White Jr.’s priorities include statehood for the nation’s capital city. courant.com/2026/11/17/washi… — Hartford Courant (@hartfordcourant) Nov 18, 2026",
-   "link": "https://x.com/hartfordcourant/status/2122900127513805157",
-   "summary": "",
-   "author": "@hartfordcourant",
-   "image": "https://pbs.twimg.com/card_img/2122900131313774593/6bmH54x-?format=jpg&name=800x419",
-   "published": "2026-11-18T03:50:00+00:00",
-   "first_seen": "2026-11-18T08:44:55.204123+00:00",
-   "date": "2026-11-18T03:50:00+00:00"
-  },
-  {
-   "id": "https://x.com/hartfordcourant/status/2122897627654074787",
-   "title": "The Fed governor says the process unfair and has a predetermined outcome. courant.com/2026/11/17/feder… — Hartford Courant (@hartfordcourant) Nov 18, 2026",
-   "link": "https://x.com/hartfordcourant/status/2122897627654074787",
-   "summary": "",
-   "author": "@hartfordcourant",
-   "image": "https://pbs.twimg.com/card_img/2122897634595680256/YvFOakWA?format=jpg&name=800x419",
-   "published": "2026-11-18T03:40:00+00:00",
-   "first_seen": "2026-11-18T08:44:55.204123+00:00",
-   "date": "2026-11-18T03:40:00+00:00"
-  },
-  {
-   "id": "https://x.com/hartfordcourant/status/2122895888158720495",
-   "title": "The findings raise questions about why schools aren’t seeing bigger academic gains. courant.com/2026/11/17/schoo… — Hartford Courant (@hartfordcourant) Nov 18, 2026",
-   "link": "https://x.com/hartfordcourant/status/2122895888158720495",
-   "summary": "",
-   "author": "@hartfordcourant",
-   "image": "https://pbs.twimg.com/card_img/2122895895012216833/E3LszkGe?format=jpg&name=800x419",
-   "published": "2026-11-18T03:33:00+00:00",
-   "first_seen": "2026-11-18T08:44:55.204123+00:00",
-   "date": "2026-11-18T03:33:00+00:00"
-  },
-  {
-   "id": "https://x.com/hartfordcourant/status/2122892614923923483",
-   "title": "The state’s towns and cities have an estimated 76,000 stormwater ponds. courant.com/2026/11/17/flori… — Hartford Courant (@hartfordcourant) Nov 18, 2026",
-   "link": "https://x.com/hartfordcourant/status/2122892614923923483",
-   "summary": "",
-   "author": "@hartfordcourant",
-   "image": "https://pbs.twimg.com/card_img/2122892617482461184/jncCeWs9?format=jpg&name=800x419",
-   "published": "2026-11-18T03:20:00+00:00",
-   "first_seen": "2026-11-18T08:44:55.204123+00:00",
-   "date": "2026-11-18T03:20:00+00:00"
-  },
-  {
-   "id": "https://x.com/hartfordcourant/status/2122890841559597225",
-   "title": "It was her long-held dream that these “talking circles” continue after she was gone. courant.com/2026/11/17/glori… — Hartford Courant (@hartfordcourant) Nov 18, 2026",
-   "link": "https://x.com/hartfordcourant/status/2122890841559597225",
-   "summary": "",
-   "author": "@hartfordcourant",
-   "image": "https://pbs.twimg.com/card_img/2122890843887411201/8kodwd9D?format=jpg&name=800x419",
-   "published": "2026-11-18T03:13:00+00:00",
-   "first_seen": "2026-11-18T08:44:55.204123+00:00",
-   "date": "2026-11-18T03:13:00+00:00"
-  },
-  {
-   "id": "https://m.facebook.com/hartfordcourant/posts/pfbid02MEgMPNhRpmfGZrLrVpezc2VfgKb74rhwNdDtw5WWs73petpNkQZSiLcG64UpyauPl",
-   "title": "President Richard Nixon told a gathering of Associated Press managing editors at a televised news conference in Orlando,...",
-   "link": "https://m.facebook.com/hartfordcourant/posts/pfbid02MEgMPNhRpmfGZrLrVpezc2VfgKb74rhwNdDtw5WWs73petpNkQZSiLcG64UpyauPl",
-   "summary": "President Richard Nixon told a gathering of Associated Press managing editors at a televised news conference in Orlando, Florida: “People have got to know whether or not their president is a crook. Well, I’m not a crook.”",
-   "author": "Hartford Courant",
-   "image": "https://scontent-hou1-1.xx.fbcdn.net/v/t39.30808-6/906770458_1566887148802454_5524884606808677061_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=76UCMOoAi2wQ7kNvwHLcDMD&_nc_oc=AdoW_3Cp78SAeYsv11GuTAObJIe1MyrSGoSv-UIBbqAbRSCmsnFx_vEVR7MpuLkccOoiluG9TWbAktEqaWUqa4qI&_nc_zt=23&_nc_ht=scontent-hou1-1.xx&_nc_gid=0WuAQ04w4aE_Q-5u2nTYOA&_nc_ss=7c289&oh=00_AQQj9DFri8vE6p7Haz3lgJDuAriy2fMziubU7YCrvWrZ_A&oe=6B032F93",
-   "published": "2026-11-18T03:01:06+00:00",
-   "first_seen": "2026-11-18T08:44:55.204123+00:00",
-   "date": "2026-11-18T03:01:06+00:00"
-  },
-  {
-   "id": "https://x.com/hartfordcourant/status/2122887668195373389",
-   "title": "The loss of status highlights a significant setback in controlling the disease. courant.com/2026/11/17/measl… — Hartford Courant (@hartfordcourant) Nov 18, 2026",
-   "link": "https://x.com/hartfordcourant/status/2122887668195373389",
-   "summary": "",
-   "author": "@hartfordcourant",
-   "image": "https://pbs.twimg.com/card_img/2122887671160725504/sTCYrMHE?format=jpg&name=800x419",
-   "published": "2026-11-18T03:00:00+00:00",
-   "first_seen": "2026-11-18T08:44:55.204123+00:00",
-   "date": "2026-11-18T03:00:00+00:00"
-  },
-  {
-   "id": "https://x.com/hartfordcourant/status/2122886011080348061",
-   "title": "The U.S. has largely left tech companies to police themselves. courant.com/2026/11/17/globa… — Hartford Courant (@hartfordcourant) Nov 18, 2026",
-   "link": "https://x.com/hartfordcourant/status/2122886011080348061",
-   "summary": "",
-   "author": "@hartfordcourant",
-   "image": "https://pbs.twimg.com/card_img/2122886013836034049/lYKSxvTC?format=jpg&name=800x419",
-   "published": "2026-11-18T02:54:00+00:00",
-   "first_seen": "2026-11-18T08:44:55.204123+00:00",
-   "date": "2026-11-18T02:54:00+00:00"
-  },
-  {
-   "id": "https://x.com/hartfordcourant/status/2122882533549342752",
-   "title": "The GAS HUSKY was en route from Egypt to Romania when it sank on Tuesday. courant.com/2026/11/17/merch… — Hartford Courant (@hartfordcourant) Nov 18, 2026",
-   "link": "https://x.com/hartfordcourant/status/2122882533549342752",
-   "summary": "",
-   "author": "@hartfordcourant",
-   "image": "https://pbs.twimg.com/card_img/2122882536338604033/_iu81gb2?format=jpg&name=800x419",
-   "published": "2026-11-18T02:40:00+00:00",
-   "first_seen": "2026-11-18T08:44:55.204123+00:00",
-   "date": "2026-11-18T02:40:00+00:00"
-  },
-  {
-   "id": "https://m.facebook.com/hartfordcourant/posts/pfbid023BgV1AQyhsaTZxfsdhP2zHLRe61RhhJbUEhDLdVUfTsy3GoKiQeHUjCu2ShroVjLl",
-   "title": "An investigation was launched after the owners of a manufacturing business filed a complaint alleging that $32,136 was transferred from the business to a fraudulent account.",
-   "link": "https://m.facebook.com/hartfordcourant/posts/pfbid023BgV1AQyhsaTZxfsdhP2zHLRe61RhhJbUEhDLdVUfTsy3GoKiQeHUjCu2ShroVjLl",
-   "summary": "",
-   "author": "Hartford Courant",
-   "image": "https://scontent-hou1-1.xx.fbcdn.net/v/t39.30808-6/907405939_1566866258804543_6023956552226746298_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=sXERuW98RE0Q7kNvwFHjH5G&_nc_oc=AdqGEDunHMC6E38AZ4-ZpHM5amr9Z49QY-c-EB-CScdb3mHzzZ8wrcL-JcIO-0QSBXg1hLGkNNYAWSrxPAiatuSl&_nc_zt=23&_nc_ht=scontent-hou1-1.xx&_nc_gid=0WuAQ04w4aE_Q-5u2nTYOA&_nc_ss=7c289&oh=00_AQQjs-1TU0JYLU9lS2d6eUMYrUyah_UI8clyKB6et-YMcA&oe=6B032E97",
-   "published": "2026-11-18T02:31:06+00:00",
-   "first_seen": "2026-11-18T08:44:55.204123+00:00",
-   "date": "2026-11-18T02:31:06+00:00"
-  },
-  {
-   "id": "https://x.com/hartfordcourant/status/2122880314129186879",
-   "title": "They’re calling for pause in replacing hundreds of routers across ATC system. courant.com/2026/11/17/senat… — Hartford Courant (@hartfordcourant) Nov 18, 2026",
-   "link": "https://x.com/hartfordcourant/status/2122880314129186879",
-   "summary": "",
-   "author": "@hartfordcourant",
-   "image": "https://pbs.twimg.com/card_img/2122880316683530241/92vhgTqn?format=jpg&name=800x419",
-   "published": "2026-11-18T02:31:00+00:00",
-   "first_seen": "2026-11-18T08:44:55.204123+00:00",
-   "date": "2026-11-18T02:31:00+00:00"
-  },
-  {
-   "id": "https://x.com/hartfordcourant/status/2122877778714390805",
-   "title": "The U.S. has seen more measles cases than any year since 1991. courant.com/2026/11/17/measl… — Hartford Courant (@hartfordcourant) Nov 18, 2026",
-   "link": "https://x.com/hartfordcourant/status/2122877778714390805",
-   "summary": "",
-   "author": "@hartfordcourant",
-   "image": "https://pbs.twimg.com/card_img/2122877781214134273/zNASrT03?format=jpg&name=800x419",
-   "published": "2026-11-18T02:21:00+00:00",
-   "first_seen": "2026-11-18T08:44:55.204123+00:00",
-   "date": "2026-11-18T02:21:00+00:00"
-  },
-  {
-   "id": "https://x.com/hartfordcourant/status/2122876007732391971",
-   "title": "Mullin says he’s required to fly on government planes and personally paid for the trip. courant.com/2026/11/17/mulli… — Hartford Courant (@hartfordcourant) Nov 18, 2026",
-   "link": "https://x.com/hartfordcourant/status/2122876007732391971",
-   "summary": "",
-   "author": "@hartfordcourant",
-   "image": "https://pbs.twimg.com/card_img/2122876010240544769/pRzt_mg8?format=jpg&name=800x419",
-   "published": "2026-11-18T02:14:00+00:00",
-   "first_seen": "2026-11-18T08:44:55.204123+00:00",
-   "date": "2026-11-18T02:14:00+00:00"
-  },
-  {
-   "id": "https://m.facebook.com/hartfordcourant/posts/pfbid02Rq9mRtFX3YDgaGHHyJx9r16RiecDb46htobzqMuAkPwFrMjNgr81U2NYxzKzZZQXl",
-   "title": "A Connecticut college has received a $500,000 grant to help “strengthen suicide prevention, mental health support, and substance misuse prevention for...students,” according to a statement.",
-   "link": "https://m.facebook.com/hartfordcourant/posts/pfbid02Rq9mRtFX3YDgaGHHyJx9r16RiecDb46htobzqMuAkPwFrMjNgr81U2NYxzKzZZQXl",
-   "summary": "",
-   "author": "Hartford Courant",
-   "image": "https://scontent-hou1-1.xx.fbcdn.net/v/t39.30808-6/906733334_1566846632139839_3422289449187097381_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=bWdJ8n1mY9UQ7kNvwEeSLrT&_nc_oc=Adp5qC4RzYRUeIzLGiIgDPj0QekD7M-aMUomJXPGEHLulE9as329b0eHdmcF92yufVuwdIoUtWEpWc03c3lGUWwp&_nc_zt=23&_nc_ht=scontent-hou1-1.xx&_nc_gid=0WuAQ04w4aE_Q-5u2nTYOA&_nc_ss=7c289&oh=00_AQQI3oSuOgcjQVsxgm1hbgr3-AGfygKDC1_LihLlH7kNRA&oe=6B0331CE",
-   "published": "2026-11-18T02:01:07+00:00",
-   "first_seen": "2026-11-18T08:44:55.204123+00:00",
-   "date": "2026-11-18T02:01:07+00:00"
-  },
-  {
-   "id": "https://x.com/hartfordcourant/status/2122872554138280378",
-   "title": "A good idea could get bigger than our actual appetite for it. The Sun in Scorpio squares Jupiter in Leo at 4:38 AM EST, amplifying ambition, generosity, and the temptation to promise more than we can…",
-   "link": "https://x.com/hartfordcourant/status/2122872554138280378",
-   "summary": "A good idea could get bigger than our actual appetite for it. The Sun in Scorpio squares Jupiter in Leo at 4:38 AM EST, amplifying ambition, generosity, and the temptation to promise more than we can comfortably deliver. We can enjoy the… courant.com/2026/11/17/daily… — Hartford Courant…",
-   "author": "@hartfordcourant",
-   "image": "https://pbs.twimg.com/card_img/2121760852420259840/hgXQ5EeF?format=jpg&name=800x419",
-   "published": "2026-11-18T02:00:00+00:00",
-   "first_seen": "2026-11-18T08:44:55.204123+00:00",
-   "date": "2026-11-18T02:00:00+00:00"
-  },
-  {
-   "id": "https://x.com/hartfordcourant/status/2122869962817593736",
-   "title": "By MATTHEW PERRONE WASHINGTON (AP) — The White House said Tuesday it has pulled the nomination of Dr. Heidi Overton to lead the Food and Drug Administration amid growing indications she didn’t have…",
-   "link": "https://x.com/hartfordcourant/status/2122869962817593736",
-   "summary": "By MATTHEW PERRONE WASHINGTON (AP) — The White House said Tuesday it has pulled the nomination of Dr. Heidi Overton to lead the Food and Drug Administration amid growing indications she didn’t have the votes needed to win Senate… courant.com/2026/11/17/white… — Hartford Courant (@hartfordcourant)…",
-   "author": "@hartfordcourant",
-   "image": "https://pbs.twimg.com/card_img/2122869966189797376/5i4uDcZE?format=jpg&name=800x419",
-   "published": "2026-11-18T01:50:00+00:00",
-   "first_seen": "2026-11-18T08:44:55.204123+00:00",
-   "date": "2026-11-18T01:50:00+00:00"
-  },
-  {
-   "id": "https://x.com/hartfordcourant/status/2122867538707050558",
-   "title": "About 350 Silicon Valley executives, investors and officials gathered to discuss the incident. courant.com/2026/11/17/nvidi… — Hartford Courant (@hartfordcourant) Nov 18, 2026",
-   "link": "https://x.com/hartfordcourant/status/2122867538707050558",
-   "summary": "",
-   "author": "@hartfordcourant",
-   "image": "https://pbs.twimg.com/card_img/2122867549612163072/M5vBlDDc?format=jpg&name=800x419",
-   "published": "2026-11-18T01:40:00+00:00",
-   "first_seen": "2026-11-18T08:44:55.204123+00:00",
-   "date": "2026-11-18T01:40:00+00:00"
   }
  ]
 }
