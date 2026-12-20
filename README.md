@@ -1,9 +1,33 @@
 # CT News
 
-Last 30 days · 2811 items · updated Dec 20, 2026 2:08 AM EST
+Last 30 days · 2821 items · updated Dec 20, 2026 8:12 AM EST
   
 **[Open the searchable viewer →](https://pbump.github.io/ct-news-archive/)**
 
+
+## Sunday, December 20
+
+- **[🔴 CTPOLICELIVE - Connecticut Live 24/7 CTPOLICELIVE is an independent news source covering breaking news, police, fire...](https://m.facebook.com/CTPOLICELIVE/videos/1903938844297554/)** <sub>CTPOLICELIVE · 7:43 AM</sub>
+  <br>🔴 CTPOLICELIVE - Connecticut Live 24/7 CTPOLICELIVE is an independent news source covering breaking news, police, fire and emergency incidents across Connecticut. 📡 Our 24/7 livestream features live scanner audio, traffic cameras, weather radar, aircraft tracking and regional camera feeds. ℹ️ Radio…
+- **[Propelled by the hiring bonanza at Electric Boat, a prominent New England real estate developer is proposing the biggest 8-30g housing complex in Connecticut history.](https://m.facebook.com/hartfordcourant/posts/pfbid0yC4jnjz5wJT6CDHqVzwDLshnA11ouUi9hrcDgU3CqyYmBSP3h5JW7DQodLP71E1Fl)** <sub>Hartford Courant · 7:34 AM</sub>
+- **[Trenee McGee is the youngest woman in the Black and Puerto Rican caucus, which has grown to the largest in its history with 46 members.](https://x.com/hartfordcourant/status/2134625742742835339)** <sub>@hartfordcourant · 7:23 AM</sub>
+  <br>Trenee McGee is the youngest woman in the Black and Puerto Rican caucus, which has grown to the largest in its history with 46 members. courant.com/2026/12/20/at-32… — Hartford Courant (@hartfordcourant) Dec 20, 2026
+- **[Winter is a tough season, and not properly preparing can cost the gardener a lot of money. courant.com/2026/12/20/takin… — Hartford Courant (@hartfordcourant) Dec 20, 2026](https://x.com/hartfordcourant/status/2134615549879419157)** <sub>@hartfordcourant · 6:43 AM</sub>
+- **[Expectations created by the exterior are actually exceeded by the interior. {og:title} {article:title} courant.com/2026/12/20/prope… — Hartford Courant (@hartfordcourant) Dec 20, 2026](https://x.com/hartfordcourant/status/2134612924324856309)** <sub>@hartfordcourant · 6:32 AM</sub>
+- **[It’s that time of year when we thumb through all the playbills we collected and highlight the theater shows that stuck with you. Here are some of the unforgettable scenes.](https://x.com/hartfordcourant/status/2134609908884537390)** <sub>@hartfordcourant · 6:20 AM</sub>
+  <br>It’s that time of year when we thumb through all the playbills we collected and highlight the theater shows that stuck with you. Here are some of the unforgettable scenes. courant.com/2026/12/20/most-… — Hartford Courant (@hartfordcourant) Dec 20, 2026
+- **[UConn football’s latest bowl victory is more evidence the program is rising about the “G6,” striving for “P4.” … Protecting college sports? It gets more muddled all the time. The Sunday Read.](https://x.com/hartfordcourant/status/2134608503905853826)** <sub>@hartfordcourant · 6:15 AM</sub>
+  <br>UConn football’s latest bowl victory is more evidence the program is rising about the “G6,” striving for “P4.” … Protecting college sports? It gets more muddled all the time. The Sunday Read. courant.com/2026/12/20/dom-a… — Hartford Courant (@hartfordcourant) Dec 20, 2026
+- **[How many passengers can he kill before arriving in Philadelphia?” courant.com/2026/12/20/reade… — Hartford Courant (@hartfordcourant) Dec 20, 2026](https://x.com/hartfordcourant/status/2134605864925278224)** <sub>@hartfordcourant · 6:04 AM</sub>
+- **[Propelled by the hiring bonanza at Electric Boat, a prominent New England real estate developer is proposing the biggest 8-30g housing complex in Connecticut history. {og:title} {article:title}](https://x.com/hartfordcourant/status/2134602735823552953)** <sub>@hartfordcourant · 5:52 AM</sub>
+  <br>Propelled by the hiring bonanza at Electric Boat, a prominent New England real estate developer is proposing the biggest 8-30g housing complex in Connecticut history. {og:title} {article:title} courant.com/2026/12/20/as-eb… — Hartford Courant (@hartfordcourant) Dec 20, 2026
+- **[Connecticut native Kevin P. Taft based “Save the Date for Christmas” on a friendship he treasured at Rockville High School.](https://x.com/hartfordcourant/status/2134599883814293750)** <sub>@hartfordcourant · 5:40 AM</sub>
+  <br>Connecticut native Kevin P. Taft based “Save the Date for Christmas” on a friendship he treasured at Rockville High School. courant.com/2026/12/20/conne… — Hartford Courant (@hartfordcourant) Dec 20, 2026
+- **[“It should be alarming that even with the Department of Justice overseeing the settlement agreement and the monitor in place that there’s a lack of compliance,” she said.](https://x.com/hartfordcourant/status/2134597423460724835)** <sub>@hartfordcourant · 5:30 AM</sub>
+  <br>“It should be alarming that even with the Department of Justice overseeing the settlement agreement and the monitor in place that there’s a lack of compliance,” she said. courant.com/2026/12/20/repor… — Hartford Courant (@hartfordcourant) Dec 20, 2026
+- **[So much for Bibi’s American foreign legion of TikTok and Instagram brigades. courant.com/2026/12/20/rache… — Hartford Courant (@hartfordcourant) Dec 20, 2026](https://x.com/hartfordcourant/status/2134595277474472157)** <sub>@hartfordcourant · 5:22 AM</sub>
+- **[It’s not the last election the Republicans need to assess. courant.com/2026/12/20/reade… — Hartford Courant (@hartfordcourant) Dec 20, 2026](https://x.com/hartfordcourant/status/2134592557816389812)** <sub>@hartfordcourant · 5:11 AM</sub>
+- **[The classic holiday film “It’s a Wonderful Life” premiered at the Globe Theater in New York City. courant.com/2026/12/20/today… — Hartford Courant (@hartfordcourant) Dec 20, 2026](https://x.com/hartfordcourant/status/2134590556273529205)** <sub>@hartfordcourant · 5:03 AM</sub>
 
 ## Saturday, December 19
 
@@ -4074,11 +4098,3 @@ Last 30 days · 2811 items · updated Dec 20, 2026 2:08 AM EST
 - **[One of the critiques of the AI boom is that it hasn’t benefited most people. courant.com/2026/11/20/tech-… — Hartford Courant (@hartfordcourant) Nov 20, 2026](https://x.com/hartfordcourant/status/2123773969606083018)** <sub>@hartfordcourant · 8:42 AM</sub>
 - **[Older homeless people are nearly always facing challenges beyond normal health issues, Connecticut advocates were stunned to find after conducting a survey recently.](https://m.facebook.com/hartfordcourant/posts/pfbid02jD43e1crVCLzKbR5y5rwcaWQ9BDGVoyk3L3THWRmDY2NjPFExXzg9rkpRJ89cTdnl)** <sub>Hartford Courant · 8:36 AM</sub>
 - **[Huang will appear before congressional committees on Dec. 1. courant.com/2026/11/20/calif… — Hartford Courant (@hartfordcourant) Nov 20, 2026](https://x.com/hartfordcourant/status/2123771311063281837)** <sub>@hartfordcourant · 8:31 AM</sub>
-- **[“It’s a day where we are reminded of the cost of visibility, and for those of us that organize, it is a day that allows us to recommit ourselves to the struggle of protecting our trans siblings, and…](https://x.com/hartfordcourant/status/2123721366658523507)** <sub>@hartfordcourant · 5:13 AM</sub>
-  <br>“It’s a day where we are reminded of the cost of visibility, and for those of us that organize, it is a day that allows us to recommit ourselves to the struggle of protecting our trans siblings, and specifically Black and brown trans fol… courant.com/2026/11/20/trans… — Hartford Courant…
-- **[Native American activists began an occupation of Alcatraz Island that lasted 19 months until the last occupiers were forcibly removed by federal authorities.](https://x.com/hartfordcourant/status/2123718484081123695)** <sub>@hartfordcourant · 5:01 AM</sub>
-  <br>Native American activists began an occupation of Alcatraz Island that lasted 19 months until the last occupiers were forcibly removed by federal authorities. courant.com/2026/11/20/today… — Hartford Courant (@hartfordcourant) Nov 20, 2026
-- **[Boomers Disproportionately Own Homes in Top School Districts—but Aren’t Blocking Young Families, Study Claims](https://www.realtor.com/news/trends/boomer-homeowners-best-school-districts-study-cleveland-fed/)** <sub>Tristan Navera · 5:00 AM</sub>
-  <br>The best-performing school districts often bring stiff competition from families looking to break in, while older neighbors stay put. But helping free up housing in these districts isn't as simple as getting older people to move, a new study argues. The paper from the Federal Reserve Bank of…
-- **[📡 24/7 Connecticut Incident Operations Livestream This livestream provides a real-time situational awareness dashboard...](https://m.facebook.com/CTPOLICELIVE/videos/3011945955818676/)** <sub>CTPOLICELIVE · 4:05 AM</sub>
-  <br>📡 24/7 Connecticut Incident Operations Livestream This livestream provides a real-time situational awareness dashboard built from live public data sources. 🚓 Police and fire scanner audio from multiple jurisdictions 🌧️ Weather radar and storm monitoring ✈️ Aircraft tracking and aviation activity 🚗…
