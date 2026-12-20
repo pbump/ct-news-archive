@@ -1,12 +1,21 @@
 # CT News
 
-Last 30 days · 2821 items · updated Dec 19, 2026 8:49 PM EST
+Last 30 days · 2811 items · updated Dec 20, 2026 2:08 AM EST
   
 **[Open the searchable viewer →](https://pbump.github.io/ct-news-archive/)**
 
 
 ## Saturday, December 19
 
+- **[Car vs Pole Accident in East Hartford](https://www.facebook.com/groups/BreakingNow/posts/2482439525828548/)** <sub>Marcus Anthony Rice · 11:15 PM</sub>
+- **[Road Rage with Shooting at Car East Hartford I84](https://www.facebook.com/groups/BreakingNow/posts/2482431495829351/)** <sub>Doug Oberly · 11:04 PM</sub>
+- **[🔴 CTPOLICELIVE - Connecticut Live 24/7 CTPOLICELIVE is an independent news source covering breaking news, police, fire...](https://m.facebook.com/CTPOLICELIVE/videos/29120458900988408/)** <sub>CTPOLICELIVE · 11:03 PM</sub>
+  <br>🔴 CTPOLICELIVE - Connecticut Live 24/7 CTPOLICELIVE is an independent news source covering breaking news, police, fire and emergency incidents across Connecticut. 📡 Our 24/7 livestream features live scanner audio, traffic cameras, weather radar, aircraft tracking and regional camera feeds. ℹ️ Radio…
+- **[Fire broke out aboard the aircraft carrier USS Constellation while it was under construction at the New York Naval Shipy...](https://m.facebook.com/hartfordcourant/posts/pfbid02e1DKYLLURErLEj6j3n3qRCndBjVCBWxyhCYMC3uVCjda5KTyHKhkz3jV1feBc5X6l)** <sub>Hartford Courant · 11:01 PM</sub>
+  <br>Fire broke out aboard the aircraft carrier USS Constellation while it was under construction at the New York Naval Shipyard, killing 50 civilian workers and delaying its commissioning by several months.
+- **[With the holidays coming, I would like to buy my husband something car-related. He loves cars, but we don’t own anything special.](https://m.facebook.com/hartfordcourant/posts/pfbid0XBSHj65PSYbjH9bVQt7XGMDPNeBHD5QPL1MoQDXsLW4WnQvbgAsB2YquNNzn8irql)** <sub>Hartford Courant · 10:01 PM</sub>
+- **[In Opinion \| Trump says he won’t be profiting from the gathering and is accommodating the crowd “at cost.”](https://m.facebook.com/hartfordcourant/posts/pfbid02C12ESj5yUXnHgrMLtjRzVpvPbxTezQ8LWXaiEW5ZJpAzKhA9ksVc1GqEg7iY31EDl)** <sub>Hartford Courant · 9:01 PM</sub>
+- **[In Opinion \| Cuba has done nothing to us and deserves no interference because it is a peaceful nation.](https://m.facebook.com/hartfordcourant/posts/pfbid0xVDn4BMUZmLUAd4Zjv9Fj934sutLFAN2LFt1B3h1HztPEGA8T8MWba4RVzggPgUgl)** <sub>Hartford Courant · 8:01 PM</sub>
 - **[Fight Inside Victoria’s Secret, One in Custody - Westfarms Mall 📍 Victoria’s Secret, Westfarms Mall, Farmington, CT 📅...](https://www.facebook.com/reel/1202238216090091/)** <sub>CTPOLICELIVE · 7:40 PM</sub>
   <br>Fight Inside Victoria’s Secret, One in Custody - Westfarms Mall 📍 Victoria’s Secret, Westfarms Mall, Farmington, CT 📅 Saturday, December 19, 2026 - 7:16 PM 📻 Key Details -- Farmington Police requested assistance from West Hartford Police for an active fight involving multiple people inside…
 - **[Fight Inside Victoria’s Secret, One in Custody - Westfarms Mall 📍 Victoria’s Secret, Westfarms Mall, Farmington, CT 📅...](https://m.facebook.com/CTPOLICELIVE/posts/pfbid0hc8gKG3VpgAozhZ6wdgy6bKLC5AKc14Fifgw4DLEG8A9uuHkesBzpJJTj2xCbV2fl)** <sub>CTPOLICELIVE · 7:37 PM</sub>
@@ -4073,25 +4082,3 @@ Last 30 days · 2821 items · updated Dec 19, 2026 8:49 PM EST
   <br>The best-performing school districts often bring stiff competition from families looking to break in, while older neighbors stay put. But helping free up housing in these districts isn't as simple as getting older people to move, a new study argues. The paper from the Federal Reserve Bank of…
 - **[📡 24/7 Connecticut Incident Operations Livestream This livestream provides a real-time situational awareness dashboard...](https://m.facebook.com/CTPOLICELIVE/videos/3011945955818676/)** <sub>CTPOLICELIVE · 4:05 AM</sub>
   <br>📡 24/7 Connecticut Incident Operations Livestream This livestream provides a real-time situational awareness dashboard built from live public data sources. 🚓 Police and fire scanner audio from multiple jurisdictions 🌧️ Weather radar and storm monitoring ✈️ Aircraft tracking and aviation activity 🚗…
-
-## Thursday, November 19
-
-- **[COLUMBIA, S.C. — Susan Smith, a convicted killer who drowned her two young children in a South Carolina lake in 1994, goes before the state parole board Thursday morning, seeking to win her freedom.…](https://x.com/hartfordcourant/status/2123625165972025496)** <sub>@hartfordcourant · 10:51 PM</sub>
-  <br>COLUMBIA, S.C. — Susan Smith, a convicted killer who drowned her two young children in a South Carolina lake in 1994, goes before the state parole board Thursday morning, seeking to win her freedom. Smith, 55, was sentenced to life in… courant.com/2026/11/19/murde… — Hartford Courant…
-- **[About 600,000 Venezuelans have received TPS protections. courant.com/2026/11/19/appea… — Hartford Courant (@hartfordcourant) Nov 20, 2026](https://x.com/hartfordcourant/status/2123623144808219061)** <sub>@hartfordcourant · 10:43 PM</sub>
-- **[His measure would request more information about the effects of a diesel deal with Russia. courant.com/2026/11/19/tim-k… — Hartford Courant (@hartfordcourant) Nov 20, 2026](https://x.com/hartfordcourant/status/2123620133956383185)** <sub>@hartfordcourant · 10:31 PM</sub>
-- **[Larry Poindexter, an actor who starred in the 2003 film “S.W.A.T.” and appeared on soap operas like “Days of Our Lives” and “General Hospital,” has died just days after getting hit by a car in Los…](https://m.facebook.com/hartfordcourant/posts/pfbid0pbwXQeCDroV2u9apAb8MadwkLZLGZSeeWgsaaq4WBhWqY7mKs4ZmBAbhH1MG6tRFl)** <sub>Hartford Courant · 10:30 PM</sub>
-- **[Quinnipiac University issued a shelter-in-place alert on Thursday night after reports of a possible gunman on campus. “Police are searching all buildings at this time,” university officials said.](https://m.facebook.com/hartfordcourant/posts/pfbid033mRnZWHaVqRhXJ2mZmyHwD3x4PiLkse67ZA2XQWpCyv38cJ2Fyzr9hi5bobh9xvel)** <sub>Hartford Courant · 10:24 PM</sub>
-- **[University officials sent an alert just before 9 p.m. stating that there was heavy police presence on campus. courant.com/2026/11/19/quinn… — Hartford Courant (@hartfordcourant) Nov 20, 2026](https://x.com/hartfordcourant/status/2123617862883348482)** <sub>@hartfordcourant · 10:22 PM</sub>
-- **[Both have in recent days expressed willingness to attempt to find common ground. courant.com/2026/11/19/vance… — Hartford Courant (@hartfordcourant) Nov 20, 2026](https://x.com/hartfordcourant/status/2123615377665970460)** <sub>@hartfordcourant · 10:12 PM</sub>
-- **[Police said the suspect was taken into custody without incident, and the shelter-in-place was lifted. courant.com/2026/11/19/polic… — Hartford Courant (@hartfordcourant) Nov 20, 2026](https://x.com/hartfordcourant/status/2123612867349893581)** <sub>@hartfordcourant · 10:02 PM</sub>
-- **[Some of the bloc’s digital tools are still offline. courant.com/2026/11/19/eu-ai… — Hartford Courant (@hartfordcourant) Nov 20, 2026](https://x.com/hartfordcourant/status/2123610539137867797)** <sub>@hartfordcourant · 9:53 PM</sub>
-- **[Energy-hungry nations will prioritize the security and affordability of their electricity. courant.com/2026/11/19/iran-… — Hartford Courant (@hartfordcourant) Nov 20, 2026](https://x.com/hartfordcourant/status/2123608053513630115)** <sub>@hartfordcourant · 9:43 PM</sub>
-- **[North Korea has built up capabilities since diplomacy with Trump collapsed in 2019. courant.com/2026/11/19/north… — Hartford Courant (@hartfordcourant) Nov 20, 2026](https://x.com/hartfordcourant/status/2123605580220620885)** <sub>@hartfordcourant · 9:33 PM</sub>
-- **[A series of explosions at a state-owned liquefied natural gas facility north of Mexico City killed at least 500 people and left thousands more with severe burns.](https://m.facebook.com/hartfordcourant/posts/pfbid02QDznCiP4fTwHd6tp6ZTthkTW1AyvGffuyFmJ7yZZnQwDqC2tS2b8A5QjZE1eonF8l)** <sub>Hartford Courant · 9:30 PM</sub>
-- **[Lockdown at Quinnipiac University in Hamden After Report of Possible Armed Person](https://www.facebook.com/groups/BreakingNow/posts/2448052309267270/)** <sub>Marcus Anthony Rice · 9:23 PM</sub>
-- **[The Army is advising some people to vacate the town. courant.com/2026/11/19/iowa-… — Hartford Courant (@hartfordcourant) Nov 20, 2026](https://x.com/hartfordcourant/status/2123603005882692085)** <sub>@hartfordcourant · 9:23 PM</sub>
-- **[He announced in December 2025 that he had been diagnosed with Stage 4 pancreatic cancer. courant.com/2026/11/19/ben-s… — Hartford Courant (@hartfordcourant) Nov 20, 2026](https://x.com/hartfordcourant/status/2123599791175110788)** <sub>@hartfordcourant · 9:10 PM</sub>
-- **[Over two-thirds of Americans say they can’t afford long-term care. Hence, Sister. courant.com/2026/11/19/snl-s… — Hartford Courant (@hartfordcourant) Nov 20, 2026](https://x.com/hartfordcourant/status/2123597754081452241)** <sub>@hartfordcourant · 9:02 PM</sub>
-- **[“Sunrise on the Reaping” is arguably the best book to movie adaptation of the year, and quite possibly the best adaptation of the “Hunger Games” franchise.](https://x.com/hartfordcourant/status/2123595697874166136)** <sub>@hartfordcourant · 8:54 PM</sub>
-  <br>“Sunrise on the Reaping” is arguably the best book to movie adaptation of the year, and quite possibly the best adaptation of the “Hunger Games” franchise. courant.com/2026/11/19/5-thi… — Hartford Courant (@hartfordcourant) Nov 20, 2026
