@@ -1,12 +1,34 @@
 # CT News
 
-Last 30 days · 2808 items · updated Dec 21, 2026 8:58 PM EST
+Last 30 days · 2822 items · updated Dec 22, 2026 3:22 AM EST
   
 **[Open the searchable viewer →](https://pbump.github.io/ct-news-archive/)**
 
 
 ## Monday, December 21
 
+- **[Expedition cruises offer an intimate, immersive and up-close experience. courant.com/2026/12/21/trave… — Hartford Courant (@hartfordcourant) Dec 22, 2026](https://x.com/hartfordcourant/status/2135221622390894932)** <sub>@hartfordcourant · 10:51 PM</sub>
+- **[He broadened his call to include abuses of power and conscience within the church. courant.com/2026/12/21/pope-… — Hartford Courant (@hartfordcourant) Dec 22, 2026](https://x.com/hartfordcourant/status/2135218870096945471)** <sub>@hartfordcourant · 10:40 PM</sub>
+- **[China called off the premiere following remarks by the film’s costume designer. courant.com/2026/12/21/china… — Hartford Courant (@hartfordcourant) Dec 22, 2026](https://x.com/hartfordcourant/status/2135217081289240713)** <sub>@hartfordcourant · 10:33 PM</sub>
+- **[The AI that empowers scammers can also be turned against them. courant.com/2026/12/21/ai-ag… — Hartford Courant (@hartfordcourant) Dec 22, 2026](https://x.com/hartfordcourant/status/2135213905790054485)** <sub>@hartfordcourant · 10:20 PM</sub>
+- **[McEntee’s speech at Turning Point USA’s conference appealed to young conservatives. courant.com/2026/12/21/john-… — Hartford Courant (@hartfordcourant) Dec 22, 2026](https://x.com/hartfordcourant/status/2135211299504066868)** <sub>@hartfordcourant · 10:10 PM</sub>
+- **[The approach is being tested in hard-to-reach infections embedded in knee and hip replacements. courant.com/2026/12/21/super… — Hartford Courant (@hartfordcourant) Dec 22, 2026](https://x.com/hartfordcourant/status/2135209236728549632)** <sub>@hartfordcourant · 10:02 PM</sub>
+- **[President-elect Joe Biden received his first dose of the coronavirus vaccine on live television, bidding to bolster American public confidence in its safety amid the COVID-19 pandemic.](https://m.facebook.com/hartfordcourant/posts/pfbid031Mf4rHx3ee4T8wsterTEAYqAizH1zaHA2rS5oRM1ribefYMWxh4LkJG2nYN7rg1ql)** <sub>Hartford Courant · 10:01 PM</sub>
+- **[🔴 CTPOLICELIVE - Connecticut Live 24/7 CTPOLICELIVE is an independent news source covering breaking news, police, fire...](https://m.facebook.com/CTPOLICELIVE/videos/1313917680939807/)** <sub>CTPOLICELIVE · 10:00 PM</sub>
+  <br>🔴 CTPOLICELIVE - Connecticut Live 24/7 CTPOLICELIVE is an independent news source covering breaking news, police, fire and emergency incidents across Connecticut. 📡 Our 24/7 livestream features live scanner audio, traffic cameras, weather radar, aircraft tracking and regional camera feeds. ℹ️ Radio…
+- **[State Police Troop C Welcomes K9 Tango - Tolland 📍 State Police Troop C, Tolland, CT 📅 Monday, December 21, 2026 🐾 K...](https://m.facebook.com/CTPOLICELIVE/posts/pfbid02fWFjwZn9rHDRqZfwwnKG6qmvXbVuZ9YjZBtFicFea32DyNT3i2HYiUkRyB1BsPWjl)** <sub>CTPOLICELIVE · 9:56 PM</sub>
+  <br>State Police Troop C Welcomes K9 Tango - Tolland 📍 State Police Troop C, Tolland, CT 📅 Monday, December 21, 2026 🐾 Key Details -- Trooper Paradis #452 and K9 Tango graduated from the 266th Patrol K9 Academy after 16 weeks of training with the State Police K9 Unit -- The team will be assigned to…
+- **[The Knicks’ injury list added one big name. courant.com/2026/12/21/jalen… — Hartford Courant (@hartfordcourant) Dec 22, 2026](https://x.com/hartfordcourant/status/2135207209180991889)** <sub>@hartfordcourant · 9:54 PM</sub>
+- **[Houston, we have a problem. Nearly 32 years ago, the defending champion Rockets stood where the Knicks stand now: a title team stuck in the mud, chasing a repeat. Built on Hakeem Olajuwon’s…](https://x.com/hartfordcourant/status/2135204364373332134)** <sub>@hartfordcourant · 9:42 PM</sub>
+  <br>Houston, we have a problem. Nearly 32 years ago, the defending champion Rockets stood where the Knicks stand now: a title team stuck in the mud, chasing a repeat. Built on Hakeem Olajuwon’s shoulders, Houston went 29-17 into the 1995… courant.com/2026/12/21/the-9… — Hartford Courant…
+- **[St. John’s enters Big East play with a massive target on its back as the conference’s back-to-back defending champions. “We know that we are the ones that are getting hunted,” center Ruben Prey said.](https://x.com/hartfordcourant/status/2135202009376505877)** <sub>@hartfordcourant · 9:33 PM</sub>
+  <br>St. John’s enters Big East play with a massive target on its back as the conference’s back-to-back defending champions. “We know that we are the ones that are getting hunted,” center Ruben Prey said. courant.com/2026/12/21/st-jo… — Hartford Courant (@hartfordcourant) Dec 22, 2026
+- **[Mounir’s songs often explored themes of identity, love, and freedom.](https://m.facebook.com/hartfordcourant/posts/pfbid0rZyUmfW2NtaZDvEJjqQPH1kNidSNUGzWtf71HLti3mqWqTHwVpefTcLG5ix9onVRl)** <sub>Hartford Courant · 9:31 PM</sub>
+- **[Severe weather is forecast for the Midwest and East during the busy Christmas travel week. courant.com/2026/12/21/sever… — Hartford Courant (@hartfordcourant) Dec 22, 2026](https://x.com/hartfordcourant/status/2135198749982900315)** <sub>@hartfordcourant · 9:20 PM</sub>
+- **[What if the search isn’t for Bigfoot at all, but really a search within oneself — for a lost person, a lost purpose? Joseph Granda’s “The Sasqualogist” begins streaming this week on Apple TV and…](https://x.com/hartfordcourant/status/2135197297252134973)** <sub>@hartfordcourant · 9:14 PM</sub>
+  <br>What if the search isn’t for Bigfoot at all, but really a search within oneself — for a lost person, a lost purpose? Joseph Granda’s “The Sasqualogist” begins streaming this week on Apple TV and Prime Video. courant.com/2026/12/21/the-s… — Hartford Courant (@hartfordcourant) Dec 22, 2026
+- **[The baby is due early next year. courant.com/2026/12/21/aja-w… — Hartford Courant (@hartfordcourant) Dec 22, 2026](https://x.com/hartfordcourant/status/2135194155282313541)** <sub>@hartfordcourant · 9:02 PM</sub>
+- **[From presents that make everyday life a little easier to fun diversions from daily stresses, there are plenty of gifts for older men.](https://m.facebook.com/hartfordcourant/posts/pfbid0D6FqRmFr7TtCcgfQESchEUPznro1bpkTQHqtEUcbYAxkZ45Tuj2EvrPhGKtosRgil)** <sub>Hartford Courant · 9:01 PM</sub>
 - **[Antonelli presented Leo with an autographed helmet. courant.com/2026/12/21/pope-… — Hartford Courant (@hartfordcourant) Dec 22, 2026](https://x.com/hartfordcourant/status/2135191625089335669)** <sub>@hartfordcourant · 8:52 PM</sub>
 - **[Experts question whether Nvidia’s sweeping reforms can prevent China from accessing its advanced AI technology. courant.com/2026/12/21/nvidi… — Hartford Courant (@hartfordcourant) Dec 22, 2026](https://x.com/hartfordcourant/status/2135188763571581345)** <sub>@hartfordcourant · 8:40 PM</sub>
 - **[In Opinion \| Historically speaking, Democrats are a little late to the party.](https://m.facebook.com/hartfordcourant/posts/pfbid02VyYRZs4mNVPeyN4jTEavk6ZZ5FBSPz6SDAz5oMR7nZFPZMzeuAyy8ifFowpQw5bsl)** <sub>Hartford Courant · 8:31 PM</sub>
@@ -4083,10 +4105,3 @@ Last 30 days · 2808 items · updated Dec 21, 2026 8:58 PM EST
   <br>📡 24/7 Connecticut Incident Operations Livestream This livestream provides a real-time situational awareness dashboard built from live public data sources. 🚓 Police and fire scanner audio from multiple jurisdictions 🌧️ Weather radar and storm monitoring ✈️ Aircraft tracking and aviation activity 🚗…
 - **[English pirate Edward Teach — better known as “Blackbeard” — was killed in a battle with British naval forces near Ocracoke Island, North Carolina.](https://x.com/hartfordcourant/status/2124443293865934902)** <sub>@hartfordcourant · 5:02 AM</sub>
   <br>English pirate Edward Teach — better known as “Blackbeard” — was killed in a battle with British naval forces near Ocracoke Island, North Carolina. courant.com/2026/11/22/today… — Hartford Courant (@hartfordcourant) Nov 22, 2026
-
-## Saturday, November 21
-
-- **[This CT high school soccer team exited the state tournament in the first round last year, this year it finished unbeaten and rallied to win a state title.](https://x.com/hartfordcourant/status/2124342361920544888)** <sub>@hartfordcourant · 10:21 PM</sub>
-  <br>This CT high school soccer team exited the state tournament in the first round last year, this year it finished unbeaten and rallied to win a state title. courant.com/2026/11/21/class… — Hartford Courant (@hartfordcourant) Nov 22, 2026
-- **[An estimated 83 million TV viewers tuned in to the CBS primetime soap opera “Dallas” to find out “who shot J.R.”](https://m.facebook.com/hartfordcourant/posts/pfbid02DwVXdmo7dZRhn9H5nKYGpArtSRrmgnQx1PPb2geMyeLedTGQiKD8pDaRD7x3QvT1l)** <sub>Hartford Courant · 10:01 PM</sub>
-- **[In Opinion \| I hope Democrats also investigate Musk’s ties to China and to the recently ousted Nvidia Chief Executive Jensen Huang.](https://m.facebook.com/hartfordcourant/posts/pfbid0DXgiDaXJqaUexwAhTePRjqYzmnePjB4Ap2b99xtdQEBXvR9aYpKHjSuDEcVEN6RFl)** <sub>Hartford Courant · 9:00 PM</sub>
