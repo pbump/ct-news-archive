@@ -1,12 +1,25 @@
 # CT News
 
-Last 30 days · 2953 items · updated Dec 25, 2026 12:47 AM EST
+Last 30 days · 2956 items · updated Dec 25, 2026 7:39 AM EST
   
 **[Open the searchable viewer →](https://pbump.github.io/ct-news-archive/)**
 
 
 ## Friday, December 25
 
+- **[Authorities said investigators seized about nine kilograms of cocaine which was mailed from Puerto Rico to locations in and around Hartford.](https://x.com/hartfordcourant/status/2136419241666413011)** <sub>@hartfordcourant · 6:10 AM</sub>
+  <br>Authorities said investigators seized about nine kilograms of cocaine which was mailed from Puerto Rico to locations in and around Hartford. courant.com/2026/12/25/two-c… — Hartford Courant (@hartfordcourant) Dec 25, 2026
+- **[Whether you’re staying in or enjoying a casual party, welcome the new year feeling your best by adding a little sparkle to your time-tested favorite looks. {og:title} {article:title}](https://x.com/hartfordcourant/status/2136410126311408100)** <sub>@hartfordcourant · 5:34 AM</sub>
+  <br>Whether you’re staying in or enjoying a casual party, welcome the new year feeling your best by adding a little sparkle to your time-tested favorite looks. {og:title} {article:title} courant.com/2026/12/24/casua… — Hartford Courant (@hartfordcourant) Dec 25, 2026
+- **[Cherry said Career Resources also works with people before their release to begin preparing them for employment. courant.com/2026/12/25/bridg… — Hartford Courant (@hartfordcourant) Dec 25, 2026](https://x.com/hartfordcourant/status/2136405109592510971)** <sub>@hartfordcourant · 5:14 AM</sub>
+- **[Ousted Romanian President Nicolae Ceausescu and his wife Elena were executed after a summary trial amid a populist uprising that drove them from power.](https://x.com/hartfordcourant/status/2136402181141979634)** <sub>@hartfordcourant · 5:02 AM</sub>
+  <br>Ousted Romanian President Nicolae Ceausescu and his wife Elena were executed after a summary trial amid a populist uprising that drove them from power. courant.com/2026/12/25/today… — Hartford Courant (@hartfordcourant) Dec 25, 2026
+- **[The Real Estate Divide That Inspired GTA VI: From Miami Beach to Florida’s Poorest Towns](https://www.realtor.com/news/trends/gta-vi-leonida-florida-real-estate-inspiration/)** <sub>Julie Gerstein · 5:00 AM</sub>
+  <br>The latest installment of Rockstar Games' mega-hit Grand Theft Auto video game series came out last month, but real-world research for the project began more than a decade ago—at a nightclub. Rockstar developer Rob Nelson told The Guardian that the team behind GTA VI first began researching the…
+- **[The Buyer Who Wanted the House—and the Family Christmas Tree: The Surprising Reality of Holiday Open Houses](https://www.realtor.com/news/trends/christmas-day-open-house-holiday-showings/)** <sub>Anna D'Amico · 4:52 AM</sub>
+  <br>When Thomas House hosted an open house one December in Atlanta , the home was fully decked for the holidays. At the center of it all stood a beautifully decorated Christmas tree that captured the “warmth and charm of the home.” The majestic Christmas tree did its job a little too well. “We received…
+- **[I’m 32 and Own 4 Homes in Indiana—but I Still Rent My Apartment in Boston](https://www.realtor.com/news/first-person/priced-out-boston-170k-indiana-rental-property-first-deal/)** <sub>Brooke Morton · 4:48 AM</sub>
+  <br>Thinking about investing in real estate, but not sure what to buy? Welcome to My First Deal , where real people spill about how they chose what to invest in, how they found the property, and how that deal is performing. After being priced out of buying a primary residence in Massachusetts ,…
 - **[🔴 CTPOLICELIVE - Connecticut Live 24/7 CTPOLICELIVE is an independent news source covering breaking news, police, fire...](https://m.facebook.com/CTPOLICELIVE/videos/1737610761409124/)** <sub>CTPOLICELIVE · 12:05 AM</sub>
   <br>🔴 CTPOLICELIVE - Connecticut Live 24/7 CTPOLICELIVE is an independent news source covering breaking news, police, fire and emergency incidents across Connecticut. 📡 Our 24/7 livestream features live scanner audio, traffic cameras, weather radar, aircraft tracking and regional camera feeds. ℹ️ Radio…
 
@@ -4266,11 +4279,3 @@ Last 30 days · 2953 items · updated Dec 25, 2026 12:47 AM EST
 - **[Questions about Nvidia’s corporate governance have added to concerns in the AI sector. courant.com/2026/11/25/ai-nv… — Hartford Courant (@hartfordcourant) Nov 25, 2026](https://x.com/hartfordcourant/status/2125598988938178949)** <sub>@hartfordcourant · 9:34 AM</sub>
 - **[Police said the victim, identified as a man in his 30s, was transported to an area hospital.](https://m.facebook.com/hartfordcourant/posts/pfbid0mFSWgfM5WfjQhM8ghGEKaPiZfi9MaipEhBNWoR1TotRt88ZXVopwxL2pGe4LdFEol)** <sub>Hartford Courant · 9:31 AM</sub>
 - **[The attack brought the Russia-Ukraine war to a new battleground. courant.com/2026/11/25/libya… — Hartford Courant (@hartfordcourant) Nov 25, 2026](https://x.com/hartfordcourant/status/2125596431033545102)** <sub>@hartfordcourant · 9:24 AM</sub>
-- **[Working Attic Fire Reported at Prospect Home 📍 21 Brighton Road, Prospect, CT 📅 Wednesday, November 25, 2026](https://m.facebook.com/CTPOLICELIVE/posts/pfbid031G5A6j51v6BHrxQrS9v2ydLGXJpSPQFnZohCEcghGcLLx4SiTbfWcn6ahdoPMmKml)** <sub>CTPOLICELIVE · 3:27 AM</sub>
-  <br>Working Attic Fire Reported at Prospect Home 📍 21 Brighton Road, Prospect, CT 📅 Wednesday, November 25, 2026 - 3:25 a.m. 📻 Key Details -- Working structure fire at 21 Brighton Road -- Fire was reported in the attic of the residence -- Crews are operating at the scene #ProspectCT #Connecticut
-- **[📡 24/7 Connecticut Incident Operations Livestream This livestream provides a real-time situational awareness dashboard...](https://m.facebook.com/CTPOLICELIVE/videos/1832625394529383/)** <sub>CTPOLICELIVE · 2:31 AM</sub>
-  <br>📡 24/7 Connecticut Incident Operations Livestream This livestream provides a real-time situational awareness dashboard built from live public data sources. 🚓 Police and fire scanner audio from multiple jurisdictions 🌧️ Weather radar and storm monitoring ✈️ Aircraft tracking and aviation activity 🚗…
-- **[Woman Pepper-Sprays McDonald's Employees After Dispute - Hartford 📍 McDonald's, 1303 Albany Avenue, Hartford, CT 📅 We...](https://www.facebook.com/reel/2264131444445850/)** <sub>CTPOLICELIVE · 2:29 AM</sub>
-  <br>Woman Pepper-Sprays McDonald's Employees After Dispute - Hartford 📍 McDonald's, 1303 Albany Avenue, Hartford, CT 📅 Wednesday, November 25, 2026 - 2:00 a.m. 📻 Key Details -- Police responded after a customer reportedly argued with employees and pepper spray was used -- An ambulance was requested to…
-- **[Woman Pepper-Sprays McDonald's Employees After Dispute - Hartford 📍 McDonald's, 1303 Albany Avenue, Hartford, CT 📅 We...](https://m.facebook.com/CTPOLICELIVE/posts/pfbid0L9T98hDkVDMss4fyiR991Y9Gc3R3H8ptp2G4GyR1cKrcd4sahD7jd2iiFzGDJuRMl)** <sub>CTPOLICELIVE · 2:20 AM</sub>
-  <br>Woman Pepper-Sprays McDonald's Employees After Dispute - Hartford 📍 McDonald's, 1303 Albany Avenue, Hartford, CT 📅 Wednesday, November 25, 2026 - 2:00 a.m. 📻 Key Details -- Police responded after a customer reportedly argued with employees and pepper spray was used -- An ambulance was requested to…
