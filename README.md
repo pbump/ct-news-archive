@@ -1,9 +1,14 @@
 # CT News
 
-Last 30 days · 2874 items · updated Dec 25, 2026 10:04 PM EST
+Last 30 days · 2863 items · updated Dec 26, 2026 4:44 AM EST
   
 **[Open the searchable viewer →](https://pbump.github.io/ct-news-archive/)**
 
+
+## Saturday, December 26
+
+- **[🔴 CTPOLICELIVE - Connecticut Live 24/7 CTPOLICELIVE is an independent news source covering breaking news, police, fire...](https://m.facebook.com/CTPOLICELIVE/videos/1839212757193890/)** <sub>CTPOLICELIVE · 1:03 AM</sub>
+  <br>🔴 CTPOLICELIVE - Connecticut Live 24/7 CTPOLICELIVE is an independent news source covering breaking news, police, fire and emergency incidents across Connecticut. 📡 Our 24/7 livestream features live scanner audio, traffic cameras, weather radar, aircraft tracking and regional camera feeds. ℹ️ Radio…
 
 ## Friday, December 25
 
@@ -4154,24 +4159,3 @@ Last 30 days · 2874 items · updated Dec 25, 2026 10:04 PM EST
 - **[The 2026 GMC Sierra 1500 Denali Ultimate 4×4 is a beautiful truck inside and out. courant.com/2026/11/26/2026-… — Hartford Courant (@hartfordcourant) Nov 26, 2026](https://x.com/hartfordcourant/status/2125893226531828147)** <sub>@hartfordcourant · 5:03 AM</sub>
 - **[Why the Northeast Could Lead a Factory-Built Housing Boom](https://www.realtor.com/news/trends/why-the-northeast-could-lead-a-factory-built-housing-boom/)** <sub>Julie Gerstein · 5:00 AM</sub>
   <br>Most Americans picture sun-drenched mobile home parks across the South and Southeast when they think of manufactured housing , but more manufactured housing may soon start popping up across the Northeast and West. A new economic research report from Realtor.com® senior economist Joel Berner takes…
-- **[‘We Got an Abandoned Mobile Home for Free–and Spent $14K Transforming It’](https://www.realtor.com/news/first-person/free-abandoned-mobile-home-oregon-renovations-transformation/)** <sub>Andrea Cavallier · 4:44 AM</sub>
-  <br>An Oregon family transformed a mobile home that had sat abandoned for nearly five years into a home for a loved one–all without paying a dime for the property itself . But getting the home for free was only the beginning. What followed was months of demolition , electrical and plumbing work,…
-- **[‘Selling Sunset’ Alum Emma Hernan Reveals How Her West Hollywood Kitchen Launched Her Food Empire](https://www.realtor.com/news/celebrity-real-estate/inside-selling-sunset-alum-emma-hernans-west-hollywood-home/)** <sub>Karli Mullane · 4:32 AM</sub>
-  <br>Before she ever became a luxury real estate agent at The Oppenheim Group or appeared on the Netflix hit “ Selling Sunset ,” serial entrepreneur Emma Hernan had hired Jason Oppenheim to help her buy a home in West Hollywood , where she has since launched several successful businesses. The 1940-built…
-- **[Man Held on $750K Bond in January Home Invasion and Shooting - Willimantic 📍 933 Main Street, Willimantic, CT 📅 Sunda...](https://m.facebook.com/CTPOLICELIVE/posts/pfbid0wQjojVY4qQLSLWWnmcYRm3AApLg8ZVZsmJKf3rKhKQxBapuyscvcYCD5C3mjkKqUl)** <sub>CTPOLICELIVE · 12:18 AM</sub>
-  <br>Man Held on $750K Bond in January Home Invasion and Shooting - Willimantic 📍 933 Main Street, Willimantic, CT 📅 Sunday, January 4, 2026 - Around 6:10 p.m. / Arrested November 25, 2026 📻 Key Details -- Willimantic Police investigated a shooting that occurred during an altercation inside an apartment…
-- **[Man Charged With Murder After Body Discovered at Brush Fire - Meriden 📍 Hicks Avenue area, Meriden, CT 📅 Thursday, Oc...](https://m.facebook.com/CTPOLICELIVE/posts/pfbid02PpdTmYqruwkn7w94bbw1juWL7F6Y8WPwa13q6fZrv8tyonJoDZM84DAScvP6u7syl)** <sub>CTPOLICELIVE · 12:05 AM</sub>
-  <br>Man Charged With Murder After Body Discovered at Brush Fire - Meriden 📍 Hicks Avenue area, Meriden, CT 📅 Thursday, October 8, 2026 - Early Morning / Arrested November 25, 2026 📻 Key Details -- Meriden firefighters responded to a reported brush fire in the area of Hicks Avenue -- After extinguishing…
-- **[📡 24/7 Connecticut Incident Operations Livestream This livestream provides a real-time situational awareness dashboard...](https://m.facebook.com/CTPOLICELIVE/videos/1138963598712513/)** <sub>CTPOLICELIVE · 12:01 AM</sub>
-  <br>📡 24/7 Connecticut Incident Operations Livestream This livestream provides a real-time situational awareness dashboard built from live public data sources. 🚓 Police and fire scanner audio from multiple jurisdictions 🌧️ Weather radar and storm monitoring ✈️ Aircraft tracking and aviation activity 🚗…
-- **[Happy Thanksgiving](https://www.facebook.com/groups/BreakingNow/posts/2454779118594589/)** <sub>Bruce Fontaine · 12:00 AM</sub>
-
-## Wednesday, November 25
-
-- **[The company announced Wednesday that the disruption might affect other routes as well. courant.com/2026/11/25/euros… — Hartford Courant (@hartfordcourant) Nov 26, 2026](https://x.com/hartfordcourant/status/2125797017376944208)** <sub>@hartfordcourant · 10:41 PM</sub>
-- **[The decades-old supply in Iowa was crystallizing, posing the risk of spontaneous detonation. courant.com/2026/11/25/lead-… — Hartford Courant (@hartfordcourant) Nov 26, 2026](https://x.com/hartfordcourant/status/2125794498819068214)** <sub>@hartfordcourant · 10:31 PM</sub>
-- **[Kidults are motivated by nostalgia, fandom, creativity, or stress relief or just a general desire to have fun. courant.com/2026/11/25/toy-r… — Hartford Courant (@hartfordcourant) Nov 26, 2026](https://x.com/hartfordcourant/status/2125792434076459339)** <sub>@hartfordcourant · 10:23 PM</sub>
-- **[Armed Robbery South Windsor](https://www.facebook.com/groups/BreakingNow/posts/2454833718589129/)** <sub>Doug Oberly · 10:20 PM</sub>
-- **[The TSA expected to screen about 17.6 million passengers between Tuesday and Monday. courant.com/2026/11/25/us-tr… — Hartford Courant (@hartfordcourant) Nov 26, 2026](https://x.com/hartfordcourant/status/2125789973135708443)** <sub>@hartfordcourant · 10:13 PM</sub>
-- **[OOA High School Shooting Chelsea](https://www.facebook.com/groups/BreakingNow/posts/2454825448589956/)** <sub>Doug Oberly · 10:08 PM</sub>
-  <br>OOA High School Shooting Chelsea MA #chelseama #BreakingNow Chelsea High School 299 Everett Ave Football Field - 20's male shot - CPR in Progress. This shooting is a fatal. (See comments) Large crowd with rival high school playing football game Incident happened around 8PM Posted 10:05PM
