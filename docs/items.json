@@ -1,9 +1,108 @@
 {
  "feed_title": "CT News",
  "feed_link": "https://rss.app",
- "updated": "2026-12-26T15:55:29.125218+00:00",
+ "updated": "2026-12-26T19:50:15.838622+00:00",
  "retention_days": 30,
  "items": [
+  {
+   "id": "https://www.facebook.com/groups/BreakingNow/posts/2489829125089588/",
+   "title": "5 Car Accident I-84 East in Hartford",
+   "link": "https://www.facebook.com/groups/BreakingNow/posts/2489829125089588/",
+   "summary": "",
+   "author": "Marcus Anthony Rice",
+   "image": "https://scontent.famd13-1.fna.fbcdn.net/v/t39.30808-6/980759030_10166748917730820_7337595287006570809_n.jpg?stp=dst-jpg_tt6&cstp=mx1150x1200&ctp=p180x540&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=zARpK4Z-BWEQ7kNvwGOnHBT&_nc_oc=AdoCJz0D-sty2SCOYWwd0La-_XCCWbGXTnq4yWPNVyAohrJcxPN2VXX9fOiQnWpqZ3U&_nc_zt=23&_nc_ht=scontent.famd13-1.fna&_nc_gid=URyHVu5tE8vzVx7JRybdeQ&_nc_ss=7b389&oh=00_AQVG7DKoJFnfTA-9L2s9Gp3a1RjNF28A0PKSVWFet6sqiQ&oe=6B35E3C2",
+   "published": "2026-12-26T19:34:51+00:00",
+   "first_seen": "2026-12-26T19:50:15.838622+00:00",
+   "date": "2026-12-26T19:34:51+00:00"
+  },
+  {
+   "id": "https://x.com/hartfordcourant/status/2136905393427153132",
+   "title": "Dan Hurley has the UConn men’s basketball team recentering around its principles – mostly focused on defense – as it looks to stay afloat in the early part of Big East play.",
+   "link": "https://x.com/hartfordcourant/status/2136905393427153132",
+   "summary": "Dan Hurley has the UConn men’s basketball team recentering around its principles – mostly focused on defense – as it looks to stay afloat in the early part of Big East play. courant.com/2026/12/26/uconn… — Hartford Courant (@hartfordcourant) Dec 26, 2026",
+   "author": "@hartfordcourant",
+   "image": "https://pbs.twimg.com/card_img/2136904895999414272/QILGJcZD?format=jpg&name=420x420_2",
+   "published": "2026-12-26T19:22:00+00:00",
+   "first_seen": "2026-12-26T19:50:15.838622+00:00",
+   "date": "2026-12-26T19:22:00+00:00"
+  },
+  {
+   "id": "https://m.facebook.com/hartfordcourant/posts/pfbid02Yfw9njKjfvgPgFPAwtPbPcDwBnVzbf6z85ENk5KD7oi2aiQko97epVJ7aZuS2PFSl",
+   "title": "In Opinion | Gov. Ned Lamont nominated Cirello to the Superior Court in February 2021.",
+   "link": "https://m.facebook.com/hartfordcourant/posts/pfbid02Yfw9njKjfvgPgFPAwtPbPcDwBnVzbf6z85ENk5KD7oi2aiQko97epVJ7aZuS2PFSl",
+   "summary": "",
+   "author": "Hartford Courant",
+   "image": "https://scontent.fhio3-1.fna.fbcdn.net/v/t39.30808-6/971256740_1610295241128311_3338972585149585020_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=rGQrtzVbTRIQ7kNvwE0M4ur&_nc_oc=Adpmcd9S-8F-5iI4ZpOXAaJ--YhY5ZjXVMU2iDbjQPzHVR0dn9VMlHz815m7pEkMdyti73DYziTbtuLGkFx6n8Y2&_nc_zt=23&_nc_ht=scontent.fhio3-1.fna&_nc_gid=gSIznLUa9OR6QqlRgBWcSA&_nc_ss=7c389&oh=00_AQU-Cfmdz5O7gMBJgqrwGb_eiu1a9hT-bHVeglbhh4nK3g&oe=6B35DE0D",
+   "published": "2026-12-26T19:01:40+00:00",
+   "first_seen": "2026-12-26T19:50:15.838622+00:00",
+   "date": "2026-12-26T19:01:40+00:00"
+  },
+  {
+   "id": "https://m.facebook.com/hartfordcourant/posts/pfbid0xg9PpKwk828MW6dsbpNTqiXXrmYJQqEvxwSvPErLEYLQRx5RKaqRtm1JNuUiUEdMl",
+   "title": "“People are finding us, and they love the new place. I’m so happy.”",
+   "link": "https://m.facebook.com/hartfordcourant/posts/pfbid0xg9PpKwk828MW6dsbpNTqiXXrmYJQqEvxwSvPErLEYLQRx5RKaqRtm1JNuUiUEdMl",
+   "summary": "",
+   "author": "Hartford Courant",
+   "image": "https://scontent.fhio3-1.fna.fbcdn.net/v/t39.30808-6/980680712_1610249434466225_7386225224168542146_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=E3-KThypHKkQ7kNvwGmOziR&_nc_oc=AdqZh507H-jDsvdvGh4LRXDWJti6LXotmQial61DD2SrvC7bfu0mreYCH0HLYEe2aJ9clwEVBMQRdqo18rvuE1t1&_nc_zt=23&_nc_ht=scontent.fhio3-1.fna&_nc_gid=gSIznLUa9OR6QqlRgBWcSA&_nc_ss=7c389&oh=00_AQVIFOFNIQTQSOj0JeVb81NpswBj6xleSv6WTk98fM6eqQ&oe=6B35F084",
+   "published": "2026-12-26T18:02:02+00:00",
+   "first_seen": "2026-12-26T19:50:15.838622+00:00",
+   "date": "2026-12-26T18:02:02+00:00"
+  },
+  {
+   "id": "https://m.facebook.com/hartfordcourant/posts/pfbid023nS3NAYJnZ7qgnZVnSBk83jLPjS1pmVKX94BUYNJxfYDPgSAwNzyiN6dnoVKNxMdl",
+   "title": "In the last few years since the pandemic hit, interior design trends have been slowly heading more toward color, individualism and self-expression.",
+   "link": "https://m.facebook.com/hartfordcourant/posts/pfbid023nS3NAYJnZ7qgnZVnSBk83jLPjS1pmVKX94BUYNJxfYDPgSAwNzyiN6dnoVKNxMdl",
+   "summary": "",
+   "author": "Hartford Courant",
+   "image": "https://scontent.fhio3-1.fna.fbcdn.net/v/t39.30808-6/981467349_1610199707804531_8312772979844322526_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=ml__im5jDGkQ7kNvwGQDimM&_nc_oc=AdrdJsHqwfl3rnqOQmk7Jd4_Zs71P1MS0wEyKg7onmWYp3j8Ux29P7m2pugiQ3fOXteDXHdYu6Tn9H5bz2Y3ceRH&_nc_zt=23&_nc_ht=scontent.fhio3-1.fna&_nc_gid=gSIznLUa9OR6QqlRgBWcSA&_nc_ss=7c389&oh=00_AQXi4eziYM0G_fmdiIvu7GudXSD9rWnrNs8mHVOo-H6fvg&oe=6B35D238",
+   "published": "2026-12-26T17:02:50+00:00",
+   "first_seen": "2026-12-26T19:50:15.838622+00:00",
+   "date": "2026-12-26T17:02:50+00:00"
+  },
+  {
+   "id": "https://m.facebook.com/CTPOLICELIVE/videos/30227463253524836/",
+   "title": "🔴 CTPOLICELIVE - Connecticut Live 24/7 CTPOLICELIVE is an independent news source covering breaking news, police, fire...",
+   "link": "https://m.facebook.com/CTPOLICELIVE/videos/30227463253524836/",
+   "summary": "🔴 CTPOLICELIVE - Connecticut Live 24/7 CTPOLICELIVE is an independent news source covering breaking news, police, fire and emergency incidents across Connecticut. 📡 Our 24/7 livestream features live scanner audio, traffic cameras, weather radar, aircraft tracking and regional camera feeds. ℹ️ Radio…",
+   "author": "CTPOLICELIVE",
+   "image": "https://scontent-dfw6-1.xx.fbcdn.net/v/t15.5256-10/980791017_29992507580378629_2806063848972426845_n.jpg?stp=dst-jpg_p565x565_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=1a6f08&_nc_ohc=-zvuO7u_3BsQ7kNvwEuyZbs&_nc_oc=AdouqexeiVxRh_lzu0gS72Hx86WFWbTDtl-Eksqcjsh2U_P9NlYLORMEOnnn0z9yeNnty9RKj_Fu7MG8_4UndJcM&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&_nc_gid=NWihvH2M7JftJEcj4TdMSQ&_nc_ss=7c389&oh=00_AQVYV1uJ6bRfV0fG-fEoyVpVeUrPXYoNq43ZmE7PkeKHnw&oe=6B35DD80",
+   "published": "2026-12-26T16:53:34+00:00",
+   "first_seen": "2026-12-26T19:50:15.838622+00:00",
+   "date": "2026-12-26T16:53:34+00:00"
+  },
+  {
+   "id": "https://m.facebook.com/theconnecticutscoop/posts/pfbid0C7gskC9CFiq5GobFDsjCUpwn88Hfo17dudARF7Hn1SZRQVCAhkYEExTVyjjNiNtwl",
+   "title": "🚨New Darien & Branford Scoop!🚨 🎉Fresh Monkee is coming soon to Branford and Darien! 🐵The CT-based smoothie chain wi...",
+   "link": "https://m.facebook.com/theconnecticutscoop/posts/pfbid0C7gskC9CFiq5GobFDsjCUpwn88Hfo17dudARF7Hn1SZRQVCAhkYEExTVyjjNiNtwl",
+   "summary": "🚨New Darien & Branford Scoop!🚨 🎉Fresh Monkee is coming soon to Branford and Darien! 🐵The CT-based smoothie chain will expand its local footprint with new locations in Branford & Darien in 2027. Renovations are underway on both new store spaces. 📍The new Branford shop will be located at 972 West…",
+   "author": "The Connecticut Scoop",
+   "image": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.30808-6/961468881_1252188540717595_8876139903265179461_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e21142&_nc_ohc=D2NttN2WVzEQ7kNvwFc5cOA&_nc_oc=AdpU6IdvAXYRhKhhvXYsclt8aCH7zeFABMvyEi2zTa0snn8aDSRz-MWYcwkzDsuqBn7IA7BQl1FLEoCydvtBHcWD&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&_nc_gid=tG4advnQ9W1RUtnPn4cErQ&_nc_ss=7c389&oh=00_AQXqETpFXEnm2ekIBmh9XVzXuYzUBr5aQyF1kEJh4SayAQ&oe=6B35CA2D",
+   "published": "2026-12-26T16:44:48+00:00",
+   "first_seen": "2026-12-26T19:50:15.838622+00:00",
+   "date": "2026-12-26T16:44:48+00:00"
+  },
+  {
+   "id": "https://m.facebook.com/hartfordcourant/posts/pfbid02kADzqyKdpLo4tULob7NKDeBq6N8JKu941AM2Sg3y4nJTgo6mMh3aA4ZcHnbHwKtEl",
+   "title": "NEW YORK — Coming to play the Knicks in The Garden on Christmas Day is a big deal. The Spurs, in their second trip in th...",
+   "link": "https://m.facebook.com/hartfordcourant/posts/pfbid02kADzqyKdpLo4tULob7NKDeBq6N8JKu941AM2Sg3y4nJTgo6mMh3aA4ZcHnbHwKtEl",
+   "summary": "NEW YORK — Coming to play the Knicks in The Garden on Christmas Day is a big deal. The Spurs, in their second trip in three years, brought “The Big Navidad” with them. That’s what teammates were calling former UConn…",
+   "author": "Hartford Courant",
+   "image": "https://scontent.fhio3-1.fna.fbcdn.net/v/t39.30808-6/984633004_1610145367809965_49984586322896435_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=fLQ5NpVnq_0Q7kNvwEk7Wrz&_nc_oc=AdrmuFn_Gqen6Z7gS_yTiu5gBKWFs7ku8lb4tASr44UtlkV9hojWJRNymJFrXQGoN54HDi8_87inoOrs4OjdNvLH&_nc_zt=23&_nc_ht=scontent.fhio3-1.fna&_nc_gid=gSIznLUa9OR6QqlRgBWcSA&_nc_ss=7c389&oh=00_AQVsEBPKVlf2AYu559Au4HXjpCWOPUxUjfHzs_hIakak2Q&oe=6B35D2B6",
+   "published": "2026-12-26T16:02:11+00:00",
+   "first_seen": "2026-12-26T19:50:15.838622+00:00",
+   "date": "2026-12-26T16:02:11+00:00"
+  },
+  {
+   "id": "https://www.realtor.com/news/unique-homes/historic-philadelphia-mansion-unoccupied-for-sale/",
+   "title": "Historic 6-Acre Philadelphia Estate Built for Steel Magnate Hits Market for $2.5 Million After Sitting Unoccupied for Decades",
+   "link": "https://www.realtor.com/news/unique-homes/historic-philadelphia-mansion-unoccupied-for-sale/",
+   "summary": "A historic mansion in Philadelphia , which has not been used as a private residence since World War II, is up for grabs for $2.495 million. Perched on a rare 6.4-acre parcel of land in the city, the 16,581-square-foot home needs significant work before it can be considered move-in ready, especially…",
+   "author": "Hannah Chambers",
+   "image": "https://na.rdcpix.com/07d58d31d89d7f7294392f2f7d76f071w-c1808133179srd_q80.jpg",
+   "published": "2026-12-26T16:02:00+00:00",
+   "first_seen": "2026-12-26T19:50:15.838622+00:00",
+   "date": "2026-12-26T16:02:00+00:00"
+  },
   {
    "id": "https://x.com/hartfordcourant/status/2136849815677845674",
    "title": "Workers said managers pressured them to lie when reporting resident harm. courant.com/2026/12/26/pacs-… — Hartford Courant (@hartfordcourant) Dec 26, 2026",
@@ -21,7 +120,7 @@
    "link": "https://m.facebook.com/hartfordcourant/posts/pfbid0235ohXY93bKxXKcQLx7VMjiJxUSUkYBcEPXtY39fxyEydBLQ9PAJf7otqGstCdRvZl",
    "summary": "",
    "author": "Hartford Courant",
-   "image": "https://scontent-den2-1.xx.fbcdn.net/v/t39.30808-6/980796637_1610119097812592_2836109174704467936_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=xIYfas_xPQ4Q7kNvwH_ctH3&_nc_oc=Adp07uU8idL09ruOgD0_IzaQ4WSs_Gf2VByuSXHTO8pfczrK_AWRq1n1YOhZhzfa6IwojEg1EldaIcme__OKG93t&_nc_zt=23&_nc_ht=scontent-den2-1.xx&_nc_gid=lZzAFI5H9SBhUUlazHD3wg&_nc_ss=79389&oh=00_AQWnOAp_PjFr5Pofzic4U-j-1A5saNldf6Hiucwfx4LaeA&oe=6B35A28A",
+   "image": "https://scontent.fhio3-1.fna.fbcdn.net/v/t39.30808-6/980796637_1610119097812592_2836109174704467936_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=xIYfas_xPQ4Q7kNvwE5gMiM&_nc_oc=AdrPDsYOAf1ePUugatbXZmtLbx5LIY89Fx_Gp6SPGcPgCA1lvV47izYbfxo5SzXRmkL2YDNz5wUDGlEYcBV1lDej&_nc_zt=23&_nc_ht=scontent.fhio3-1.fna&_nc_gid=gSIznLUa9OR6QqlRgBWcSA&_nc_ss=7c389&oh=00_AQWDG73OyaC7cRSoUv-690ANbE_TUrxu2QU_CH91KwQjpA&oe=6B35DACA",
    "published": "2026-12-26T15:32:02+00:00",
    "first_seen": "2026-12-26T15:55:29.125218+00:00",
    "date": "2026-12-26T15:32:02+00:00"
@@ -65,7 +164,7 @@
    "link": "https://m.facebook.com/hartfordcourant/posts/pfbid025GVP1sGiLjANGTZknRirh7N67Xa4Pm7xd9T83y1enRMBxchm1vdEfGQGKqCHE3YAl",
    "summary": "",
    "author": "Hartford Courant",
-   "image": "https://scontent-den2-1.xx.fbcdn.net/v/t39.30808-6/981435919_1610091731148662_785504637271700823_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=X_7itcEGfDIQ7kNvwG7_sfK&_nc_oc=AdoiXcro47fnHBGnW8756geruAXEITRfRmO-10J5G3r6l6hToIG7kQSbroJtGM5AHRi2DjoF5b5zMI87r0EVHRow&_nc_zt=23&_nc_ht=scontent-den2-1.xx&_nc_gid=lZzAFI5H9SBhUUlazHD3wg&_nc_ss=79389&oh=00_AQWB3X2Lybzp80KI0I6-P9JPwXS0-9HdmacQ9h-BqUxkYA&oe=6B35C5A4",
+   "image": "https://scontent-lax7-1.xx.fbcdn.net/v/t39.30808-6/981435919_1610091731148662_785504637271700823_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=X_7itcEGfDIQ7kNvwFcKhP1&_nc_oc=AdpNyqcEc2ynYQPXaFi9r-T_I35bfAliWMea6VlYz9-wJFZzBNliJ2RjxLWZTAWm_r5QQiwWrxL0PJnRxU9pP6FU&_nc_zt=23&_nc_ht=scontent-lax7-1.xx&_nc_gid=6i9w98I4L0TXxl87YPgV2g&_nc_ss=7c389&oh=00_AQUhiKxCa-Zh044-gLhX0R3GlF227V4E-f77L7FN8LtC4Q&oe=6B35C5A4",
    "published": "2026-12-26T15:03:05+00:00",
    "first_seen": "2026-12-26T15:55:29.125218+00:00",
    "date": "2026-12-26T15:03:05+00:00"
@@ -83,11 +182,11 @@
   },
   {
    "id": "https://www.facebook.com/groups/BreakingNow/posts/2489528138453020/",
-   "title": "2nd Alarm Fire Salem",
+   "title": "2nd Alarm Fire Salem #SalemCT #BreakingNow 2nd Alarm Fire - Fire through the roof 338 Rattlesnake Ledge 8:45AM Photo credit: Anonymous",
    "link": "https://www.facebook.com/groups/BreakingNow/posts/2489528138453020/",
    "summary": "",
    "author": "Doug Oberly",
-   "image": null,
+   "image": "https://scontent.famd13-1.fna.fbcdn.net/v/t39.30808-6/968327871_10242961380597728_6407734025567431131_n.jpg?stp=dst-jpg_tt6&cstp=mx1079x1235&ctp=s590x590&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=6e5uCdXsF-EQ7kNvwGOH9S2&_nc_oc=AdoOrMxZP3nIPOhC6JpcnH6hGRAogJBWFe8uoWaEUR0I0FvKOWru8fX_fBtgHEcghJc&_nc_zt=23&_nc_ht=scontent.famd13-1.fna&_nc_gid=svzml6nxMfIA_tdRJV6mBg&_nc_ss=7e389&oh=00_AQX7_yKheMbihqhm4DpT8Od-aMfN8oyIQKa4IFaqHOXKNg&oe=6B35D4BA",
    "published": "2026-12-26T13:50:36+00:00",
    "first_seen": "2026-12-26T15:55:29.125218+00:00",
    "date": "2026-12-26T13:50:36+00:00"
@@ -263,7 +362,7 @@
    "link": "https://m.facebook.com/CTPOLICELIVE/videos/1839212757193890/",
    "summary": "🔴 CTPOLICELIVE - Connecticut Live 24/7 CTPOLICELIVE is an independent news source covering breaking news, police, fire and emergency incidents across Connecticut. 📡 Our 24/7 livestream features live scanner audio, traffic cameras, weather radar, aircraft tracking and regional camera feeds. ℹ️ Radio…",
    "author": "CTPOLICELIVE",
-   "image": "https://scontent-lga3-1.xx.fbcdn.net/v/t15.5256-10/980790889_4538229839822496_6860893065821362248_n.jpg?stp=dst-jpg_p565x565_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3a9e82&_nc_ohc=qLrw4NZ9VCsQ7kNvwHPpwbs&_nc_oc=AdoqXxULxl15H5CQ1XnSdv3HUcVxArFUervz-iT9EBIygO2gZFdo8Nu39Ac9IZIYDL0&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&_nc_gid=1BEKiBc_bhsT_KvfpaU8Jg&_nc_ss=7c389&oh=00_AQU1vcZ0Mijkd23xGvQvszI2vZRSt3VEA0H8Eq7FWfup0w&oe=6B35BC3E",
+   "image": "https://scontent-dfw6-2.xx.fbcdn.net/v/t15.5256-10/980790889_4538229839822496_6860893065821362248_n.jpg?stp=dst-jpg_p565x565_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3a9e82&_nc_ohc=qLrw4NZ9VCsQ7kNvwGTcK-8&_nc_oc=Ado1EUCk-YsB3qXNyZ-a4Hy9PZJ5OkQL-TUBLE2vbXmYpTZUVaZVTMZYlmOCqQsoOjLcpt192Ub1bZNt3ipFq_FH&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&_nc_gid=NWihvH2M7JftJEcj4TdMSQ&_nc_ss=7c389&oh=00_AQXd1jXObHZAJ9N9909-Ty-uZdMd18J4uG85KvVWBPi3Sg&oe=6B35F47E",
    "published": "2026-12-26T06:03:09+00:00",
    "first_seen": "2026-12-26T09:44:54.476093+00:00",
    "date": "2026-12-26T06:03:09+00:00"
@@ -285,7 +384,7 @@
    "link": "https://m.facebook.com/CTPOLICELIVE/posts/pfbid02zazV2LpdJd5u2yqVjNNmfu79XkMegZ5zANb7Lq4nwuqBEW6Fmwtar9nGUnETBVTWl",
    "summary": "Stratford Woman Accused of Waving Gun During Route 8 Road Rage Incident - Shelton 📍 Route 8 Northbound, Shelton, CT 📅 Friday, December 18, 2026 - 8:41 AM 📻 Key Details -- On December 18, State Police received a 911 call reporting a road rage incident near Exit 11 on Route 8 northbound in Shelton --…",
    "author": "CTPOLICELIVE",
-   "image": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-6/938277588_1664856942352118_593344080365332398_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=cny_OuM_iQYQ7kNvwGqnWCY&_nc_oc=AdowaxXHQx2WvGgWvnp3SZDu1NT9TtOz9_f0u0piHyZvP9g3vWGWOVzmDPtjNetQUno&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&_nc_gid=1BEKiBc_bhsT_KvfpaU8Jg&_nc_ss=7c389&oh=00_AQX3Buwg4i0-0UcMTznUIkLTkpQOd-wxSXvZKdv2yZ6AWg&oe=6B35BD4E",
+   "image": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.30808-6/938277588_1664856942352118_593344080365332398_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=y9-yPR0XeTEQ7kNvwF_u5Ef&_nc_oc=AdoH0qUHfQJxUFfStSpvCx0Z7_7hYFuVFmKxU3rSH0rwK9JQlCHBI_MvIhKfO46AHRRGH-MSGM1HOgYc0KcVFgBU&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&_nc_gid=NWihvH2M7JftJEcj4TdMSQ&_nc_ss=7c389&oh=00_AQXH9_oKrE_QTIWq6NyXKFseFUmUQKK8fgMMawtI1dXg4w&oe=6B35F58E",
    "published": "2026-12-25T23:45:10+00:00",
    "first_seen": "2026-12-26T03:04:28.575473+00:00",
    "date": "2026-12-25T23:45:10+00:00"
@@ -296,7 +395,7 @@
    "link": "https://m.facebook.com/CTPOLICELIVE/videos/1609127137941576/",
    "summary": "🔴 CTPOLICELIVE - Connecticut Live 24/7 CTPOLICELIVE is an independent news source covering breaking news, police, fire and emergency incidents across Connecticut. 📡 Our 24/7 livestream features live scanner audio, traffic cameras, weather radar, aircraft tracking and regional camera feeds. ℹ️ Radio…",
    "author": "CTPOLICELIVE",
-   "image": "https://scontent-lga3-1.xx.fbcdn.net/v/t15.5256-10/982531980_1775374067308136_4891506968603244629_n.jpg?stp=dst-jpg_p565x565_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3a9e82&_nc_ohc=n6wmG29rzDEQ7kNvwGCUnC0&_nc_oc=AdrFJTsQiUd_D3IrHlO0_zeBMn9TkTkeN5FrnRF4186K318B3PTcw_2gky_1oxqfVsI&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&_nc_gid=1BEKiBc_bhsT_KvfpaU8Jg&_nc_ss=7c389&oh=00_AQWawzJaqhjkifWbXhJLRzYRmDkQUBr_zREXtxCf2SPKhA&oe=6B35AE1C",
+   "image": "https://scontent-dfw5-2.xx.fbcdn.net/v/t15.5256-10/982531980_1775374067308136_4891506968603244629_n.jpg?stp=dst-jpg_p565x565_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3a9e82&_nc_ohc=n6wmG29rzDEQ7kNvwEwVjob&_nc_oc=Adp-ZfrNvC3prSt4wfAH_xgj0-gyYxwlhQU8F3zXTO_xBqmu0jG4KpapiXWb0KSImD4TJi4G0P6hH0C4g022oyAi&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&_nc_gid=NWihvH2M7JftJEcj4TdMSQ&_nc_ss=7c389&oh=00_AQUWmjEK8Vp8XymkX3HVUcYMqZTHg4rgKubiinR7TAkHUQ&oe=6B35E65C",
    "published": "2026-12-25T22:03:44+00:00",
    "first_seen": "2026-12-25T23:16:23.935094+00:00",
    "date": "2026-12-25T22:03:44+00:00"
@@ -307,7 +406,7 @@
    "link": "https://m.facebook.com/hartfordcourant/posts/pfbid023tmQ8gg8o2Sxsjo2DSWep2hkPGTqYNM7gEDwCYTgmJxiU5TFaqWfrSUVtxsgSFNNl",
    "summary": "",
    "author": "Hartford Courant",
-   "image": "https://scontent-den2-1.xx.fbcdn.net/v/t39.30808-6/981575300_1609374217887080_3428597588430385037_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=KNtiDiF0j8EQ7kNvwE7z0Rc&_nc_oc=AdqrBL7W2aG1lmMVxBIa1DolHJfuddAg62TpsuP1zlxGovZEYhmRNyam-qUpWphEY5Xy5tX1YXgtuml1JRRMXMzn&_nc_zt=23&_nc_ht=scontent-den2-1.xx&_nc_gid=lZzAFI5H9SBhUUlazHD3wg&_nc_ss=79389&oh=00_AQVwVZfmaLdcAQymPcN75W16a_htKtk-1ywnzScZyqmJlg&oe=6B35B39E",
+   "image": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.30808-6/981575300_1609374217887080_3428597588430385037_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=KNtiDiF0j8EQ7kNvwFe0mG5&_nc_oc=AdqT10TZYZiBVKvgXOAR1gdUrSFMAtsQ1RHGyTkrdOQ3nhQTDVhF-XCzuOfxWglXSxx8LvpAX1h63UsFLsbe8BhQ&_nc_zt=23&_nc_ht=scontent-lax3-2.xx&_nc_gid=4lGJxhjNeCxuJpMYL1cEgQ&_nc_ss=7c389&oh=00_AQXUUjQtXB9sw0dk8xJS4eX6Prn94l3iyfH-exwMSS2BAA&oe=6B35B39E",
    "published": "2026-12-25T22:01:34+00:00",
    "first_seen": "2026-12-25T23:16:23.935094+00:00",
    "date": "2026-12-25T22:01:34+00:00"
@@ -318,7 +417,7 @@
    "link": "https://www.facebook.com/reel/2107568706761432/",
    "summary": "Man Without Pants Prompts Police Response at Mini Market - New Haven 📍 Dixwell Mini Market - 284 Dixwell Avenue, New Haven, CT 📅 Friday, December 25, 2026 - 4:28 PM 📻 Key Details -- New Haven Police responded to a report of a Black male wearing a brown hoodie and no pants inside the convenience…",
    "author": "CTPOLICELIVE",
-   "image": "https://scontent-lga3-2.xx.fbcdn.net/v/t15.5256-10/982373932_1909529953619765_1596163764759226884_n.jpg?stp=dst-jpg_p565x565_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=1a6f08&_nc_ohc=mPZC9QTmQP0Q7kNvwH2WuYI&_nc_oc=AdpaqveQz43zbUbC9_IKW-lFSp5FdHvy66EuUqoeoBS8f44U6LisFcfKROg2QikxWoM&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&_nc_gid=1BEKiBc_bhsT_KvfpaU8Jg&_nc_ss=7c389&oh=00_AQVaKjLLLcdtVOYJewQ3CZO9TDSjrUxJBlEBemrLQnVMUw&oe=6B35BE1E",
+   "image": "https://scontent-dfw6-1.xx.fbcdn.net/v/t15.5256-10/982373932_1909529953619765_1596163764759226884_n.jpg?stp=dst-jpg_p565x565_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=1a6f08&_nc_ohc=mPZC9QTmQP0Q7kNvwHBDYU3&_nc_oc=AdpwY7cf8zvN1LTo1kRrctcVlaRAs1p5Xz1Q_fXDbtzeDTq3c9BbZVwG7VcQKP68IjSGoFQ8Nwew6jIMg0pMaeaE&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&_nc_gid=NWihvH2M7JftJEcj4TdMSQ&_nc_ss=7c389&oh=00_AQV79QdzYpxOXfNzOvOZBkbcBScbfBGQX0x-j2mtbzwCPg&oe=6B35F65E",
    "published": "2026-12-25T21:47:35+00:00",
    "first_seen": "2026-12-25T23:16:23.935094+00:00",
    "date": "2026-12-25T21:47:35+00:00"
@@ -329,7 +428,7 @@
    "link": "https://m.facebook.com/CTPOLICELIVE/posts/pfbid02b2mqaCj9Er1PXqJcazo4oMmVscnvRZZickgTjP98H1vHhf4zU5PKSY1W8ngfyQwal",
    "summary": "Man Without Pants Prompts Police Response at Mini Market - New Haven 📍 Dixwell Mini Market - 284 Dixwell Avenue, New Haven, CT 📅 Friday, December 25, 2026 - 4:28 PM 📻 Key Details -- New Haven Police responded to a report of a Black male wearing a brown hoodie and no pants inside the convenience…",
    "author": "CTPOLICELIVE",
-   "image": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/981466867_1664777789026700_4237010543382383719_n.jpg?stp=dst-jpg_p590x590_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=X2iaTYujrh8Q7kNvwGmg0aH&_nc_oc=Adr7H2knqhISLkEMn3PlrAM2SlCT4FLhLekeVgHx2TUIhjMYj_7AU9RfaFqHn9Oy4kQ&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&_nc_gid=1BEKiBc_bhsT_KvfpaU8Jg&_nc_ss=7c389&oh=00_AQWUG_e4zHbnANMuErxkFB8hFqRvKemyjQDC19II55Joig&oe=6B35C7C8",
+   "image": "https://scontent-mia3-1.xx.fbcdn.net/v/t39.30808-6/981466867_1664777789026700_4237010543382383719_n.jpg?stp=dst-jpg_p590x590_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=X2iaTYujrh8Q7kNvwEV2wFC&_nc_oc=Adpayqicy5SLtxwOOYDJglTKciM021cce5TyNNz8aXWEWIZghzn_7cDKRacu9aLom6-x11E144n7LCfbOG7R_Om1&_nc_zt=23&_nc_ht=scontent-mia3-1.xx&_nc_gid=Ngn5q0oxOb6a1zqopPoe0w&_nc_ss=7c389&oh=00_AQVe1rmQfW2tPMtTtnjaM8U7kzUNrMUOcxwRoLu6a22kdA&oe=6B35C7C8",
    "published": "2026-12-25T21:44:09+00:00",
    "first_seen": "2026-12-25T23:16:23.935094+00:00",
    "date": "2026-12-25T21:44:09+00:00"
@@ -428,7 +527,7 @@
    "link": "https://m.facebook.com/hartfordcourant/posts/pfbid02cZnCZNqTrzcBBfk8cTLmhnqncrrXymgJEf85n62CVQkhsQNtCPDcxf6w5Z34hEz4l",
    "summary": "",
    "author": "Hartford Courant",
-   "image": "https://scontent-den2-1.xx.fbcdn.net/v/t39.30808-6/981637005_1609168284574340_5969389943086881863_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=5dwO6IBU1m4Q7kNvwHb398h&_nc_oc=AdoVUFZzyNOiDAgSDPFF0eZDtRE9o_9zWtUTbKWX83-6MuWhiy7baMEpUjyO6byObvToYZC7BHrZbK8zb-Tlm-0d&_nc_zt=23&_nc_ht=scontent-den2-1.xx&_nc_gid=lZzAFI5H9SBhUUlazHD3wg&_nc_ss=79389&oh=00_AQVzwBbkxmp-QROlG0zWaBILzAFZKagASR3Xb2nq36bptQ&oe=6B35B976",
+   "image": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.30808-6/981637005_1609168284574340_5969389943086881863_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=5dwO6IBU1m4Q7kNvwH2u8Cm&_nc_oc=Ado1lNnED7_f4DE6B_c3kIm717HYmoYc5l-NXiDrVHiFSJl397h2fbBCBvtxgUiifRsB9pOgQ8pQnT4o-keB66Pa&_nc_zt=23&_nc_ht=scontent-lax3-2.xx&_nc_gid=x85L1TkRPUeuFZSsEodtCw&_nc_ss=7c389&oh=00_AQUYPKYGoxzK1-PMZhLLibF45dbJqW2fzwr1zk0AEvIpIw&oe=6B35B976",
    "published": "2026-12-25T17:02:31+00:00",
    "first_seen": "2026-12-25T18:58:39.275211+00:00",
    "date": "2026-12-25T17:02:31+00:00"
@@ -31243,138 +31342,6 @@
    "published": "2026-11-26T19:54:00+00:00",
    "first_seen": "2026-11-27T02:33:56.705821+00:00",
    "date": "2026-11-26T19:54:00+00:00"
-  },
-  {
-   "id": "https://m.facebook.com/CTPOLICELIVE/videos/1604778571416747/",
-   "title": "📡 24/7 Connecticut Incident Operations Livestream This livestream provides a real-time situational awareness dashboard...",
-   "link": "https://m.facebook.com/CTPOLICELIVE/videos/1604778571416747/",
-   "summary": "📡 24/7 Connecticut Incident Operations Livestream This livestream provides a real-time situational awareness dashboard built from live public data sources. 🚓 Police and fire scanner audio from multiple jurisdictions 🌧️ Weather radar and storm monitoring ✈️ Aircraft tracking and aviation activity 🚗…",
-   "author": "CTPOLICELIVE",
-   "image": "https://scontent-ord5-2.xx.fbcdn.net/v/t15.5256-10/904442797_1845189383466474_5368878702402764493_n.jpg?stp=dst-jpg_p565x565_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3a9e82&_nc_ohc=V5bU1bHo6RcQ7kNvwFtvSvl&_nc_oc=AdojTioT_m1fXO9pKJqyByCMGQ3PgNXJHHoMsKLIdipFNH1pCPR1pTES3VAroGohD4Jny-hZk8iMHrZBFvDKLwXd&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=SMcOuqjMN_GJoG_MUmraTg&_nc_ss=7c389&oh=00_AQV2-pcUOKMwydXrIQQ-A60Lh-PHjuX9OKoXgh0CUpNYTw&oe=6B0F2FD1",
-   "published": "2026-11-26T19:36:56+00:00",
-   "first_seen": "2026-11-27T02:33:56.705821+00:00",
-   "date": "2026-11-26T19:36:56+00:00"
-  },
-  {
-   "id": "https://m.facebook.com/hartfordcourant/posts/pfbid06PZdEUQXVvVP2kkMEcE5FxV19iWjHYsE5P5zz44muL6mtuvEaruHTt9ebC6Gw8J8l",
-   "title": "“Santa photos, festive events and memorable moments” have arrived at Westfarms, according to a statement.",
-   "link": "https://m.facebook.com/hartfordcourant/posts/pfbid06PZdEUQXVvVP2kkMEcE5FxV19iWjHYsE5P5zz44muL6mtuvEaruHTt9ebC6Gw8J8l",
-   "summary": "",
-   "author": "Hartford Courant",
-   "image": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/928673182_1576494504508385_2466131082851068612_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=a2GVsB6H3owQ7kNvwHBWd4h&_nc_oc=Adrh9vg5NpEs1bfrMh8y61YpR8Yd6cNuonPwRDBQhL9LOMYYNtr_d_wACIOCiOjpz7Y5J6S_uBEHkGGW1wBJq8kh&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=OoN_zYkvaMYgE-vkR6gUgQ&_nc_ss=7c389&oh=00_AQWWE0S8ftGUH0BI0WQID_e4FI0DX2NjmZNwbD8Vv_B_qQ&oe=6B0F2E51",
-   "published": "2026-11-26T18:01:19+00:00",
-   "first_seen": "2026-11-26T19:55:54.391629+00:00",
-   "date": "2026-11-26T18:01:19+00:00"
-  },
-  {
-   "id": "https://x.com/hartfordcourant/status/2126006462543532134",
-   "title": "Tyson, “dedicated 22 years of his life to law enforcement and public service,” the Yale Public Safety Facebook post states.",
-   "link": "https://x.com/hartfordcourant/status/2126006462543532134",
-   "summary": "Tyson, “dedicated 22 years of his life to law enforcement and public service,” the Yale Public Safety Facebook post states. courant.com/2026/11/26/yale-… — Hartford Courant (@hartfordcourant) Nov 26, 2026",
-   "author": "@hartfordcourant",
-   "image": "https://pbs.twimg.com/card_img/2126006465806643202/9KYiHJZx?format=jpg&name=800x419",
-   "published": "2026-11-26T17:33:00+00:00",
-   "first_seen": "2026-11-26T19:55:54.391629+00:00",
-   "date": "2026-11-26T17:33:00+00:00"
-  },
-  {
-   "id": "https://m.facebook.com/hartfordcourant/posts/pfbid0DEekYcGAtYUq2J22UzsMrB9qyk9S12e8gHVZxdMGceoCkVNNz1U96umQErmXWF6Dl",
-   "title": "A coastal flood advisory and a flood warning are in effect for southern Fairfield and New Haven counties until early Friday.",
-   "link": "https://m.facebook.com/hartfordcourant/posts/pfbid0DEekYcGAtYUq2J22UzsMrB9qyk9S12e8gHVZxdMGceoCkVNNz1U96umQErmXWF6Dl",
-   "summary": "",
-   "author": "Hartford Courant",
-   "image": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/933949313_1576444041180098_5841056153229982359_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=tretsqu0PakQ7kNvwGII5A6&_nc_oc=AdqUwOorKf0OYJZZrlBKtNCtPFCVrC22qraAPAdx641N2Zyqryide0FnF7Qgo_Mjs_cu_txGaYe4J29A8dm6xixf&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=OoN_zYkvaMYgE-vkR6gUgQ&_nc_ss=7c389&oh=00_AQUSqonGndA9u-iatYzaXGRfeYhESLuY-OmEAgZN-yyWrQ&oe=6B0F2BF7",
-   "published": "2026-11-26T17:01:47+00:00",
-   "first_seen": "2026-11-26T19:55:54.391629+00:00",
-   "date": "2026-11-26T17:01:47+00:00"
-  },
-  {
-   "id": "https://x.com/hartfordcourant/status/2125993885931389284",
-   "title": "LOS ANGELES — Paralympian Ezra Frech overcame one final obstacle on his way to making “Dancing With the Stars” history and taking home the show’s Len Goodman Mirrorball trophy: his own prosthetic…",
-   "link": "https://x.com/hartfordcourant/status/2125993885931389284",
-   "summary": "LOS ANGELES — Paralympian Ezra Frech overcame one final obstacle on his way to making “Dancing With the Stars” history and taking home the show’s Len Goodman Mirrorball trophy: his own prosthetic leg. “Things… courant.com/2026/11/26/dwts-… — Hartford Courant (@hartfordcourant) Nov 26, 2026",
-   "author": "@hartfordcourant",
-   "image": "https://pbs.twimg.com/card_img/2125993889307734017/PxkATTRb?format=jpg&name=800x419",
-   "published": "2026-11-26T16:43:00+00:00",
-   "first_seen": "2026-11-26T19:55:54.391629+00:00",
-   "date": "2026-11-26T16:43:00+00:00"
-  },
-  {
-   "id": "https://x.com/hartfordcourant/status/2125990642211835921",
-   "title": "Two runners who made their Manchester Road Race debuts Thursday were the winners of the 90th annual Thanksgiving Day race.",
-   "link": "https://x.com/hartfordcourant/status/2125990642211835921",
-   "summary": "Two runners who made their Manchester Road Race debuts Thursday were the winners of the 90th annual Thanksgiving Day race. courant.com/2026/11/26/briti… — Hartford Courant (@hartfordcourant) Nov 26, 2026",
-   "author": "@hartfordcourant",
-   "image": "https://pbs.twimg.com/card_img/2125990091227058177/IozXifwF?format=jpg&name=800x419",
-   "published": "2026-11-26T16:30:00+00:00",
-   "first_seen": "2026-11-26T19:55:54.391629+00:00",
-   "date": "2026-11-26T16:30:00+00:00"
-  },
-  {
-   "id": "https://m.facebook.com/hartfordcourant/posts/pfbid02cQoqCb11zQeqQykT8BjMxZ1jFb6xytZp7AmkCDHHn6NrB7YYUuNJ7EjwgTGvy9eWl",
-   "title": "Two runners who made their Manchester Road Race debuts Thursday were the winners of the 90th annual Thanksgiving Day race.",
-   "link": "https://m.facebook.com/hartfordcourant/posts/pfbid02cQoqCb11zQeqQykT8BjMxZ1jFb6xytZp7AmkCDHHn6NrB7YYUuNJ7EjwgTGvy9eWl",
-   "summary": "",
-   "author": "Hartford Courant",
-   "image": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/926851818_1576414294516406_8539702075638378384_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=DMo82tgI6fYQ7kNvwHWFfoT&_nc_oc=AdoOVN8bjY7HnxDhDc9x_t8_KDwtr4YuOSXeotLLK4OQrW_ul1CQvXTOgB-KhfE8-16J5VJHUEgaDZCqpY0N9ESh&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=OoN_zYkvaMYgE-vkR6gUgQ&_nc_ss=7c389&oh=00_AQXuFA4oqPapU3ySDcrVUBtpiwT60bXVlnoVeO9-RhVmmw&oe=6B0F19B8",
-   "published": "2026-11-26T16:29:34+00:00",
-   "first_seen": "2026-11-26T19:55:54.391629+00:00",
-   "date": "2026-11-26T16:29:34+00:00"
-  },
-  {
-   "id": "https://x.com/hartfordcourant/status/2125988747674087541",
-   "title": "The safety of the state’s legal weed remains a crapshoot. courant.com/2026/11/26/calif… — Hartford Courant (@hartfordcourant) Nov 26, 2026",
-   "link": "https://x.com/hartfordcourant/status/2125988747674087541",
-   "summary": "",
-   "author": "@hartfordcourant",
-   "image": "https://pbs.twimg.com/card_img/2125988767500533761/_qmU8tI_?format=jpg&name=800x419",
-   "published": "2026-11-26T16:23:00+00:00",
-   "first_seen": "2026-11-26T19:55:54.391629+00:00",
-   "date": "2026-11-26T16:23:00+00:00"
-  },
-  {
-   "id": "https://x.com/hartfordcourant/status/2125986613712834974",
-   "title": "U.S. consumer spending stalled in October after surging earlier in the year, suggesting households took a breather heading into the holiday season. Inflation-adjusted personal spending was little…",
-   "link": "https://x.com/hartfordcourant/status/2125986613712834974",
-   "summary": "U.S. consumer spending stalled in October after surging earlier in the year, suggesting households took a breather heading into the holiday season. Inflation-adjusted personal spending was little changed from a month earlier, according to… courant.com/2026/11/26/us-co… — Hartford Courant…",
-   "author": "@hartfordcourant",
-   "image": "https://pbs.twimg.com/card_img/2125986620339826689/t0xYums1?format=jpg&name=800x419",
-   "published": "2026-11-26T16:14:00+00:00",
-   "first_seen": "2026-11-26T19:55:54.391629+00:00",
-   "date": "2026-11-26T16:14:00+00:00"
-  },
-  {
-   "id": "https://www.facebook.com/groups/BreakingNow/posts/2455485091857325/",
-   "title": "OOA 3rd Alarm Fire Weymouth MA",
-   "link": "https://www.facebook.com/groups/BreakingNow/posts/2455485091857325/",
-   "summary": "",
-   "author": "Doug Oberly",
-   "image": null,
-   "published": "2026-11-26T16:02:03+00:00",
-   "first_seen": "2026-11-26T19:55:54.391629+00:00",
-   "date": "2026-11-26T16:02:03+00:00"
-  },
-  {
-   "id": "https://x.com/hartfordcourant/status/2125983641670959106",
-   "title": "Despite police intervention and the lack of permits, interest in these street fights is growing. courant.com/2026/11/26/colom… — Hartford Courant (@hartfordcourant) Nov 26, 2026",
-   "link": "https://x.com/hartfordcourant/status/2125983641670959106",
-   "summary": "",
-   "author": "@hartfordcourant",
-   "image": "https://pbs.twimg.com/card_img/2125983643734577153/6RgZfjLJ?format=jpg&name=800x419",
-   "published": "2026-11-26T16:02:00+00:00",
-   "first_seen": "2026-11-26T19:55:54.391629+00:00",
-   "date": "2026-11-26T16:02:00+00:00"
-  },
-  {
-   "id": "https://m.facebook.com/hartfordcourant/posts/pfbid02t3Murw4CPX3t4uanBZMsrykZeFBnCyxdACfCqULm4D8ehMKd5ReGa8Zm74KE8Fq1l",
-   "title": "Solo Ball was in tears seeing his UConn jersey hung in his locker after months of recovery led to him making his season debut Wednesday night against Duke.",
-   "link": "https://m.facebook.com/hartfordcourant/posts/pfbid02t3Murw4CPX3t4uanBZMsrykZeFBnCyxdACfCqULm4D8ehMKd5ReGa8Zm74KE8Fq1l",
-   "summary": "",
-   "author": "Hartford Courant",
-   "image": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.30808-6/930213042_1576387007852468_4206466320701159842_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=PtnQ55BA7l8Q7kNvwGJk3U6&_nc_oc=Adp_4bC0y8CaxgPxScA_eVL3c5qYhiYuyZgGJ9X1q0nHIUqm4pBhJWGKf8CEm-st_Nd0qacnudlz1KihI_L5baSe&_nc_zt=23&_nc_ht=scontent-lax3-2.xx&_nc_gid=HSAGc6gMhp08mBcyNYSjdg&_nc_ss=7c389&oh=00_AQUE76w2FgI4hcDB3piAPOvmLv0Bdndz4--ZoGBn69xVqQ&oe=6B0ECCCA",
-   "published": "2026-11-26T16:01:43+00:00",
-   "first_seen": "2026-11-26T19:55:54.391629+00:00",
-   "date": "2026-11-26T16:01:43+00:00"
   }
  ]
 }
