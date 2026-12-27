@@ -1,12 +1,20 @@
 # CT News
 
-Last 30 days · 2868 items · updated Dec 26, 2026 9:28 PM EST
+Last 30 days · 2866 items · updated Dec 27, 2026 4:09 AM EST
   
 **[Open the searchable viewer →](https://pbump.github.io/ct-news-archive/)**
 
 
 ## Saturday, December 26
 
+- **[Structure Fire Reported on Thamesview Road - Norwich 📍 17 Thamesview Road, Norwich, CT 📅 Saturday, December 26, 2026 -...](https://m.facebook.com/CTPOLICELIVE/posts/pfbid0QDh3rBDbetsD4tC7FZ9ULgUfpgSFxM25x4TLEy3gWArFTeE6nq64BLrG8JPbVntFl)** <sub>CTPOLICELIVE · 10:09 PM</sub>
+  <br>Structure Fire Reported on Thamesview Road - Norwich 📍 17 Thamesview Road, Norwich, CT 📅 Saturday, December 26, 2026 - 10:05 PM 📻 Key Details -- Fire crews are responding to numerous calls reporting a structure fire at the corner of Thamesview Road and Waldo Road #NorwichCT #Connecticut
+- **[Kwanzaa was first celebrated. The seven-day cultural holiday was created to help African Americans reconnect with their African heritage.](https://m.facebook.com/hartfordcourant/posts/pfbid0nUmmvt48zpXaLZgqn5EuAjzp3DaxkirjCmQp9ZTq19u78YvbiE9X4Fik6hktnipzl)** <sub>Hartford Courant · 10:01 PM</sub>
+- **[Police Investigate Strange Noises From Taco Bell Bathroom Stall - Groton 📍 Taco Bell - Groton, CT 📅 Saturday, Decemb...](https://www.facebook.com/reel/1010527558482132/)** <sub>CTPOLICELIVE · 9:36 PM</sub>
+  <br>Police Investigate Strange Noises From Taco Bell Bathroom Stall - Groton 📍 Taco Bell - Groton, CT 📅 Saturday, December 26, 2026 - 9:19 p.m. 📻 Key Details -- A Taco Bell manager contacted Groton Police after reporting two men inside the same bathroom stall and strange noises coming from within --…
+- **[Police Investigate Strange Noises From Taco Bell Bathroom Stall - Groton 📍 Taco Bell - Groton, CT 📅 Saturday, Decembe...](https://m.facebook.com/CTPOLICELIVE/posts/pfbid02yv1EETfHZ7ye1uYn3uaggPcxtJjrDRSjKoQf6cteXTqm5CZrdiv4MUdERibL3mZPl)** <sub>CTPOLICELIVE · 9:32 PM</sub>
+  <br>Police Investigate Strange Noises From Taco Bell Bathroom Stall - Groton 📍 Taco Bell - Groton, CT 📅 Saturday, December 26, 2026 - 9:19 p.m. 📻 Key Details -- A Taco Bell manager contacted Groton Police after reporting two men inside the same bathroom stall and strange noises coming from within --…
+- **[In Opinion \| Trump’s may prove much worse.](https://m.facebook.com/hartfordcourant/posts/pfbid0uQmv2uEYL17reNoAnQjXAa8mGfgigNajaVKY1EpPPWPJHAhHETTA3P8Dpj3y5ZqSl)** <sub>Hartford Courant · 9:01 PM</sub>
 - **[🔴 CTPOLICELIVE - Connecticut Live 24/7 CTPOLICELIVE is an independent news source covering breaking news, police, fire...](https://m.facebook.com/CTPOLICELIVE/videos/1448018767185507/)** <sub>CTPOLICELIVE · 8:04 PM</sub>
   <br>🔴 CTPOLICELIVE - Connecticut Live 24/7 CTPOLICELIVE is an independent news source covering breaking news, police, fire and emergency incidents across Connecticut. 📡 Our 24/7 livestream features live scanner audio, traffic cameras, weather radar, aircraft tracking and regional camera feeds. ℹ️ Radio…
 - **[The Warren Group LLC provides real estate and transaction data from across Connecticut.](https://m.facebook.com/hartfordcourant/posts/pfbid02CUYfpv35ykAaCzh2T4Bn5TmR4odvqANPSbdsSxoU72UCf1J5G41qF7SZHiKwsxK9l)** <sub>Hartford Courant · 8:01 PM</sub>
@@ -4151,15 +4159,3 @@ Last 30 days · 2868 items · updated Dec 26, 2026 9:28 PM EST
   <br>Thinking about investing in real estate, but not sure what to buy? Welcome to "My First Deal," where real people spill about how they chose what to invest in, how they found the property, and how that deal is performing. If you have a story to share about your investor journey, email…
 - **[From Honky-Tonks to High-End Estates: Inside Nashville’s Lasting Luxury Boom](https://www.realtor.com/news/trends/nashville-pandemic-gains-luxury-housing-market-report-november-2026/)** <sub>Kiri Blakeley · 4:43 AM</sub>
   <br>Many metros gave up most or even all of their COVID-19 pandemic-era housing market gains, but some kept on trucking, including Nashville, TN . "Nashville is one of the pandemic boomtowns that kept its boom," writes Realtor.com® senior economist Anthony Smith in his Nashville Luxury Market Highlight…
-- **[Why This Winter Could Be a Hidden Opportunity for Homebuyers—Plus a New Rate Discount From Chase](https://www.realtor.com/news/trends/chase-mortgage-rate-discount-winter-housing-forecast/)** <sub>Tristan Navera · 4:00 AM</sub>
-  <br>The housing market remains tough this winter—but prepared buyers will be presented with opportunities. "Preparation is everything," says Erik Schmitt , head of consumer direct sales at Chase Home Lending, which is part of JPMorgan Chase's commercial bank. The outlook for 2027 appears tough. The…
-- **[📡 24/7 Connecticut Incident Operations Livestream This livestream provides a real-time situational awareness dashboard...](https://m.facebook.com/CTPOLICELIVE/videos/3006267766438959/)** <sub>CTPOLICELIVE · 1:24 AM</sub>
-  <br>📡 24/7 Connecticut Incident Operations Livestream This livestream provides a real-time situational awareness dashboard built from live public data sources. 🚓 Police and fire scanner audio from multiple jurisdictions 🌧️ Weather radar and storm monitoring ✈️ Aircraft tracking and aviation activity 🚗…
-- **[Man Shot After Reported Accidental Discharge in Hartford](https://www.facebook.com/groups/BreakingNow/posts/2456096711796163/)** <sub>Marcus Anthony Rice · 12:41 AM</sub>
-- **[MVA with Extrication Bloomfield](https://www.facebook.com/groups/BreakingNow/posts/2456072855131882/)** <sub>Doug Oberly · 12:07 AM</sub>
-
-## Thursday, November 26
-
-- **[The 2026 GMC Sierra 1500 Denali Ultimate 4×4 is a beautiful truck inside and out.](https://m.facebook.com/hartfordcourant/posts/pfbid02QVj8FLgH7EvpTmzzMC3xe1fgCZ6id1JTeEx1yWkuzGBovtyiESb67xPSWHRgWrZRl)** <sub>Hartford Courant · 11:00 PM</sub>
-- **[Tree Fallen onto a House in Coventry, Occupant Trapped](https://www.facebook.com/groups/BreakingNow/posts/2455971935141974/)** <sub>Marcus Anthony Rice · 9:47 PM</sub>
-- **[Walk-in Shooting Victim at CCMC in Hartford](https://www.facebook.com/groups/BreakingNow/posts/2455961345143033/)** <sub>Marcus Anthony Rice · 9:34 PM</sub>
