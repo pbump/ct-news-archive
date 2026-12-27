@@ -1,14 +1,23 @@
 # CT News
 
-Last 30 days · 2865 items · updated Dec 26, 2026 6:06 PM EST
+Last 30 days · 2868 items · updated Dec 26, 2026 9:28 PM EST
   
 **[Open the searchable viewer →](https://pbump.github.io/ct-news-archive/)**
 
 
 ## Saturday, December 26
 
-- **[🚨New Bristol Scoop!🚨 🎉A new ice cream shop is coming to Downtown Hartford! 🍨Bristol Scoops is coming soon to Downto...](https://m.facebook.com/theconnecticutscoop/posts/pfbid02iSxDskGVvmy3R4rWQCjcTyWPBHdmmCP4ahSp1G6ouPrv8GrmS93tXGU6w7Pqqinel)** <sub>The Connecticut Scoop · 5:42 PM</sub>
-  <br>🚨New Bristol Scoop!🚨 🎉A new ice cream shop is coming to Downtown Hartford! 🍨Bristol Scoops is coming soon to Downtown Hartford! The new ice cream shop will be located at 242 Trumbull Street in Hartford according to state business filings; right across from PeoplesBank Arena. They are anticipated to…
+- **[🔴 CTPOLICELIVE - Connecticut Live 24/7 CTPOLICELIVE is an independent news source covering breaking news, police, fire...](https://m.facebook.com/CTPOLICELIVE/videos/1448018767185507/)** <sub>CTPOLICELIVE · 8:04 PM</sub>
+  <br>🔴 CTPOLICELIVE - Connecticut Live 24/7 CTPOLICELIVE is an independent news source covering breaking news, police, fire and emergency incidents across Connecticut. 📡 Our 24/7 livestream features live scanner audio, traffic cameras, weather radar, aircraft tracking and regional camera feeds. ℹ️ Radio…
+- **[The Warren Group LLC provides real estate and transaction data from across Connecticut.](https://m.facebook.com/hartfordcourant/posts/pfbid02CUYfpv35ykAaCzh2T4Bn5TmR4odvqANPSbdsSxoU72UCf1J5G41qF7SZHiKwsxK9l)** <sub>Hartford Courant · 8:01 PM</sub>
+- **[🚨New Christmas Scoop!🚨 ‼️Time is running out to visit CT’s Spirit Christmas stores in Manchester & Milford! 🎉The stor...](https://m.facebook.com/theconnecticutscoop/posts/pfbid0td8FTRPr7KQHSMpXTxKM9Tf71gTj1n6yMVBJNwMuyuF6wqiRco6u5yGUaQmPRD79l)** <sub>The Connecticut Scoop · 7:58 PM</sub>
+  <br>🚨New Christmas Scoop!🚨 ‼️Time is running out to visit CT’s Spirit Christmas stores in Manchester & Milford! 🎉The stores are now on-sale with everything now up to 50% off. The last day of business for the season will be December 30th, or earlier depending on remaining stock. 📍The stores are located…
+- **[A change of plans could expose an option we hadn’t bothered to consider. Mercury in Capricorn forms an awkward quincunx with Uranus in Gemini at 2:39 am EST, making rigid explanations and unexpected…](https://x.com/hartfordcourant/status/2136978900752204132)** <sub>@hartfordcourant · 7:14 PM</sub>
+  <br>A change of plans could expose an option we hadn’t bothered to consider. Mercury in Capricorn forms an awkward quincunx with Uranus in Gemini at 2:39 am EST, making rigid explanations and unexpected information difficult to reconcile.… courant.com/2026/12/26/daily… — Hartford Courant…
+- **[“We need to make sure people are protected from the potential harms of technologies,” said Rep. Gary Turco, D-Newington, the incoming House co-chair of the committee.](https://m.facebook.com/hartfordcourant/posts/pfbid02tYyU1GB9ZHVcqVnML3HffNUnzswWiircGSL78dKk17BB3CKjWANRBbCTpk5joHLel)** <sub>Hartford Courant · 7:01 PM</sub>
+- **[The Courant’s arts picks for Dec. 27 through Jan. 2 include a drag show, party-happy local bands and especially stand-up comedy.](https://m.facebook.com/hartfordcourant/posts/pfbid02WEQ2EqYifYmk1C58oVJRyjZJ7AnhXeUC2yTRsSynyJZcH3d5SFKg5PGChQXahaENl)** <sub>Hartford Courant · 6:01 PM</sub>
+- **[🚨New ‘Hartford’ Scoop!🚨 🎉A new ice cream shop is coming to Downtown Hartford! 🍨Bristol Scoops is coming soon to Dow...](https://m.facebook.com/theconnecticutscoop/posts/pfbid02iSxDskGVvmy3R4rWQCjcTyWPBHdmmCP4ahSp1G6ouPrv8GrmS93tXGU6w7Pqqinel)** <sub>The Connecticut Scoop · 5:42 PM</sub>
+  <br>🚨New ‘Hartford’ Scoop!🚨 🎉A new ice cream shop is coming to Downtown Hartford! 🍨Bristol Scoops is coming soon to Downtown Hartford! The new ice cream shop will be located at 242 Trumbull Street in Hartford according to state business filings; right across from PeoplesBank Arena. They are anticipated…
 - **[Here are 10 things to watch in this the Patriots’ Week 16 matchup with the Jets. courant.com/2026/12/26/10-qu… — Hartford Courant (@hartfordcourant) Dec 26, 2026](https://x.com/hartfordcourant/status/2136953453997858937)** <sub>@hartfordcourant · 5:33 PM</sub>
 - **[The online auction is open to the public at municibid.com and ends Jan. 11.](https://m.facebook.com/hartfordcourant/posts/pfbid0v6CZE4hBUD1sH2mkgcnEhQTRx8y9xDF35PpcQxG4GQyzAhLHvuTt1Vht4P1Z9hAGl)** <sub>Hartford Courant · 5:01 PM</sub>
 - **[Man Walks Into Hartford Hospital With Multiple Stab Wounds 📍 Hartford Hospital - Hartford, CT 📅 Saturday, December 26,...](https://www.facebook.com/reel/1170988462193740/)** <sub>CTPOLICELIVE · 4:59 PM</sub>
@@ -4154,9 +4163,3 @@ Last 30 days · 2865 items · updated Dec 26, 2026 6:06 PM EST
 - **[The 2026 GMC Sierra 1500 Denali Ultimate 4×4 is a beautiful truck inside and out.](https://m.facebook.com/hartfordcourant/posts/pfbid02QVj8FLgH7EvpTmzzMC3xe1fgCZ6id1JTeEx1yWkuzGBovtyiESb67xPSWHRgWrZRl)** <sub>Hartford Courant · 11:00 PM</sub>
 - **[Tree Fallen onto a House in Coventry, Occupant Trapped](https://www.facebook.com/groups/BreakingNow/posts/2455971935141974/)** <sub>Marcus Anthony Rice · 9:47 PM</sub>
 - **[Walk-in Shooting Victim at CCMC in Hartford](https://www.facebook.com/groups/BreakingNow/posts/2455961345143033/)** <sub>Marcus Anthony Rice · 9:34 PM</sub>
-- **[The conversation could get easier once we stop searching for the perfect words. The Moon in Cancer trines Mercury in Scorpio at 9:30 AM EST, helping us connect feelings with thoughtful expression. A…](https://x.com/hartfordcourant/status/2126109509672157639)** <sub>@hartfordcourant · 7:23 PM</sub>
-  <br>The conversation could get easier once we stop searching for the perfect words. The Moon in Cancer trines Mercury in Scorpio at 9:30 AM EST, helping us connect feelings with thoughtful expression. A familiar story may reveal something new,… courant.com/2026/11/26/daily… — Hartford Courant…
-- **[On Nov. 26, 1864, English mathematician Charles Dodgson presented the illustrated manuscript “Alice’s Adventures Under G...](https://m.facebook.com/hartfordcourant/posts/pfbid02H8AnZttcYKL6VA761cJ614kSAqA391EJGYnQGvzA3mjhV5qndJtfKe2D8Spk2hdTl)** <sub>Hartford Courant · 7:01 PM</sub>
-  <br>On Nov. 26, 1864, English mathematician Charles Dodgson presented the illustrated manuscript “Alice’s Adventures Under Ground” to his friend Alice Pleasance Liddell, 12, a book later published under the pen name Lewis Carroll as “Alice’s Adventures in Wonderland.”
-- **[Washington, DC, Struggles with Low Starter Home Availability Compared to Other Cities](https://www.realtor.com/advice/hyperlocal/washington-dc-low-starter-home-availability/)** <sub>The Realtor.com Team · 7:01 PM</sub>
-  <br>For many Americans, the dream of owning a home has felt increasingly out of reach. A recent metro-by-metro analysis of starter home options by Realtor.com® highlights this challenge, as rising prices and climbing mortgage rates compound the difficulties for would-be buyers. Furthermore, research…
