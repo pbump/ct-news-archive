@@ -1,13 +1,30 @@
 # CT News
 
-Last 30 days · 2836 items · updated Dec 27, 2026 7:12 PM EST
+Last 30 days · 2841 items · updated Dec 28, 2026 1:13 AM EST
   
 **[Open the searchable viewer →](https://pbump.github.io/ct-news-archive/)**
 
 
 ## Sunday, December 27
 
+- **[Acura Stolen at Gunpoint Later Recovered Unoccupied - Stamford 📍 Irving Avenue, Stamford, CT 📅 Sunday, December 27, 2...](https://www.facebook.com/reel/1195288416228714/)** <sub>CTPOLICELIVE · 10:55 PM</sub>
+  <br>Acura Stolen at Gunpoint Later Recovered Unoccupied - Stamford 📍 Irving Avenue, Stamford, CT 📅 Sunday, December 27, 2026 - Around 9:50 PM 📻 Key Details -- Stamford Police reported that three suspects stole a silver Acura at gunpoint in the Irving Avenue area -- The suspects' direction of travel was…
+- **[Acura Stolen at Gunpoint Later Recovered Unoccupied - Stamford 📍 Irving Avenue, Stamford, CT 📅 Sunday, December 27, 2...](https://m.facebook.com/CTPOLICELIVE/posts/pfbid02DhRZGSrpVaDBtYBonCRtTaMiMXWyqtBmXcHksXPXjXzjwLto4jphWhEuQtXz3fuvl)** <sub>CTPOLICELIVE · 10:49 PM</sub>
+  <br>Acura Stolen at Gunpoint Later Recovered Unoccupied - Stamford 📍 Irving Avenue, Stamford, CT 📅 Sunday, December 27, 2026 - Around 9:50 PM 📻 Key Details -- Stamford Police reported that three suspects stole a silver Acura at gunpoint in the Irving Avenue area -- The suspects' direction of travel was…
+- **[Dwayne Johnson and his “Jumanji” crew were no match for the superhero extravaganza “Avengers: Doomsday” at movie theaters over the Christmas holiday.](https://m.facebook.com/hartfordcourant/posts/pfbid05e1KmV8gLn3afiFL19GPNgrwB9yrVAz1owvZFMH3wcw4pfHnML2NvW2ca9cjSFEol)** <sub>Hartford Courant · 8:31 PM</sub>
+- **[🚨The Weekly Scoop!🚨 👀Check out our top stories from the last week! • •... 🐔Slim Chickens bringing first CT location...](https://m.facebook.com/theconnecticutscoop/posts/pfbid0318LUCDMFGEDk2sCha4faZs2SJZfEJDLChRToVgKDbKfTRonKK7tGAYw81Nmer9Ptl)** <sub>The Connecticut Scoop · 8:06 PM</sub>
+  <br>🚨The Weekly Scoop!🚨 👀Check out our top stories from the last week! • • 🐔Slim Chickens bringing first CT location to North Haven! 🔗 https://www.facebook.com/share/p/1A1fMdeYo7/ • • 🫐Saybrook Swell opening new location in East Lyme in 2027 🔗 https://www.facebook.com/share/p/1HVAr1CpzH/ • • 🐔BIRDCODE…
+- **[🔴 CTPOLICELIVE - Connecticut Live 24/7 CTPOLICELIVE is an independent news source covering breaking news, police, fire...](https://m.facebook.com/CTPOLICELIVE/videos/2453245452192245/)** <sub>CTPOLICELIVE · 8:04 PM</sub>
+  <br>🔴 CTPOLICELIVE - Connecticut Live 24/7 CTPOLICELIVE is an independent news source covering breaking news, police, fire and emergency incidents across Connecticut. 📡 Our 24/7 livestream features live scanner audio, traffic cameras, weather radar, aircraft tracking and regional camera feeds. ℹ️ Radio…
+- **[Two New Jersey Men Arrested in ATM Card Theft Scheme - Newtown 📍 Bank of America ATM - 6 Queen Street, Newtown, CT 📅 S...](https://m.facebook.com/CTPOLICELIVE/posts/pfbid02VZC6gYsq4LbWSvWMvNxcrC5vR4nEzKdn1R4D8r4bffuHTg6mE3Z15Nz7oQTQcWcCl)** <sub>CTPOLICELIVE · 7:46 PM</sub>
+  <br>Two New Jersey Men Arrested in ATM Card Theft Scheme - Newtown 📍 Bank of America ATM - 6 Queen Street, Newtown, CT 📅 Sunday, December 27, 2026 - 11:31 AM 📻 Key Details -- Newtown Police arrested two New Jersey men Sunday following an investigation into multiple debit card thefts and fraudulent…
+- **[The incoming Congress will feature more openly nonreligious members than ever before, an analysis of biographical data by CQ Roll Call shows.](https://m.facebook.com/hartfordcourant/posts/pfbid02iNNEfhrAcY6x6htfZVeGUBRRLmHjuGgdUiAymRsp3RkXeuEUYsury18axigQCGVrl)** <sub>Hartford Courant · 7:31 PM</sub>
+- **[Something we’ve been meaning to handle could suddenly seem worth getting up for. The Moon in Virgo trines the Sun in Capricorn at 4:28 am EST, helping practical choices line up with our priorities.…](https://x.com/hartfordcourant/status/2137341262369869844)** <sub>@hartfordcourant · 7:14 PM</sub>
+  <br>Something we’ve been meaning to handle could suddenly seem worth getting up for. The Moon in Virgo trines the Sun in Capricorn at 4:28 am EST, helping practical choices line up with our priorities. When the Moon meets Mars at 9:13 am… courant.com/2026/12/27/daily… — Hartford Courant…
+- **[🚨New South Windsor Scoop!🚨 ‼️Nomads Adventure Quest has announced it will be closing its doors in January. 👾The larg...](https://m.facebook.com/TheManchesterScoop/posts/pfbid0ypewNzDbLTwqHch4qk4KKR83AmMg8a11mcaATZmPUPSAkSxh35kBdG7KUbX6Qushl)** <sub>The Manchester Scoop · 6:55 PM</sub>
+  <br>🚨New South Windsor Scoop!🚨 ‼️Nomads Adventure Quest has announced it will be closing its doors in January. 👾The large-scale indoor entertainment complex will permanently close with its last day of normal operations on January 27th, 2027. Nomads is located at 100 Bidwell Road in South Windsor.…
 - **[Keep shooting, Nets head coach Jordi Fernández said. courant.com/2026/12/27/nets-… — Hartford Courant (@hartfordcourant) Dec 27, 2026](https://x.com/hartfordcourant/status/2137333459244712096)** <sub>@hartfordcourant · 6:43 PM</sub>
+- **[A federal judge ordered the release of a man held in medical quarantine at the Appleton Detention Facility in western Minnesota, after calling his arrest unlawful.](https://m.facebook.com/hartfordcourant/posts/pfbid0CmNDgaoeDpaEtrGkGVUgPpGcHWqgxzGjcYCLBmqcBNkwZwbCH6LJ1FYKggiQixCvl)** <sub>Hartford Courant · 6:31 PM</sub>
 - **[🚨New Multi-Town Scoop!🚨 🎉Magnolia Bakery will be opening at least 3 Connecticut locations in 2027! 🍰The famous bake...](https://m.facebook.com/theconnecticutscoop/posts/pfbid02fZeGrVesWCzcxkED5hCsR4NKZADQmEFtatC5JxFWDoiWdgJbDW4Lg1522k5m4zjul)** <sub>The Connecticut Scoop · 6:31 PM</sub>
   <br>🚨New Multi-Town Scoop!🚨 🎉Magnolia Bakery will be opening at least 3 Connecticut locations in 2027! 🍰The famous bakery chain will open new locations in Darien, Greenwich, and South Windsor this spring, part of a major expansion of the brand outside of New York City. 📍The new locations will be:…
 - **[Campbell, in his sixth season coaching Detroit, owns a 2-2 head-to-head record against Harbaugh. courant.com/2026/12/27/john-… — Hartford Courant (@hartfordcourant) Dec 27, 2026](https://x.com/hartfordcourant/status/2137327936353026360)** <sub>@hartfordcourant · 6:21 PM</sub>
@@ -4108,13 +4125,3 @@ Last 30 days · 2836 items · updated Dec 27, 2026 7:12 PM EST
 - **[Halfback Ernie Davis of Syracuse University became the first Black college football player to be named winner of the Heisman Trophy.](https://x.com/hartfordcourant/status/2126617611370684630)** <sub>@hartfordcourant · 5:02 AM</sub>
   <br>Halfback Ernie Davis of Syracuse University became the first Black college football player to be named winner of the Heisman Trophy. courant.com/2026/11/28/today… — Hartford Courant (@hartfordcourant) Nov 28, 2026
 - **[3 Alarm Response for High-Rise Fire in Stamford](https://www.facebook.com/groups/BreakingNow/posts/2457411288331372/)** <sub>Marcus Anthony Rice · 4:42 AM</sub>
-- **[Stabbing Victim Hebron](https://www.facebook.com/groups/BreakingNow/posts/2457205141685320/)** <sub>Doug Oberly · 12:10 AM</sub>
-
-## Friday, November 27
-
-- **[Working Fire Manchester](https://www.facebook.com/groups/BreakingNow/posts/2457039341701900/)** <sub>Doug Oberly · 8:24 PM</sub>
-- **[Being appreciated can feel wonderful and unexpectedly exposing. Venus in Libra sextiles Jupiter in Leo at 7:04 AM EST, supporting generosity, enjoyable company, and invitations worth considering. Let…](https://x.com/hartfordcourant/status/2126477198169084093)** <sub>@hartfordcourant · 7:44 PM</sub>
-  <br>Being appreciated can feel wonderful and unexpectedly exposing. Venus in Libra sextiles Jupiter in Leo at 7:04 AM EST, supporting generosity, enjoyable company, and invitations worth considering. Let the pleasant moments register instead of… courant.com/2026/11/27/daily… — Hartford Courant…
-- **[Questions remain about how and when the federal government communicated its plans. courant.com/2026/11/27/iowa-… — Hartford Courant (@hartfordcourant) Nov 28, 2026](https://x.com/hartfordcourant/status/2126474162290000106)** <sub>@hartfordcourant · 7:32 PM</sub>
-- **[Swedish inventor Alfred Nobel signed his will establishing the Nobel Prizes, bequeathing most of his fortune for annual...](https://m.facebook.com/hartfordcourant/posts/pfbid02wHe5FZrkjcWbJmH7pxAQwDM87T3TavehiJoPZhoM6DBbbDaREXzTm7ZFckLZpa2Vl)** <sub>Hartford Courant · 7:31 PM</sub>
-  <br>Swedish inventor Alfred Nobel signed his will establishing the Nobel Prizes, bequeathing most of his fortune for annual prizes honoring outstanding achievements in peace, physics, chemistry, literature, and physiology or medicine.
