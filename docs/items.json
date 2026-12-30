@@ -1,16 +1,93 @@
 {
  "feed_title": "CT News",
  "feed_link": "https://rss.app",
- "updated": "2026-12-30T02:25:32.823228+00:00",
+ "updated": "2026-12-30T09:40:17.663196+00:00",
  "retention_days": 30,
  "items": [
+  {
+   "id": "https://www.realtor.com/news/unique-homes/arkansas-home-limestone-bluff-under-400k-most-popular/",
+   "title": "84-Acre Arkansas Home Built Into the Side of a Limestone Bluff Available for Under $400K",
+   "link": "https://www.realtor.com/news/unique-homes/arkansas-home-limestone-bluff-under-400k-most-popular/",
+   "summary": "If you have ever wanted to live in a cave-inspired home or a mountaineer's paradise, here's your chance. Built in 2007, a two-bedroom concrete dwelling was constructed into the side of a limestone bluff in Jasper, AR . Located on 84.32 acres near the Buffalo National River, with Brasel Creek and a…",
+   "author": "Kellie Speed",
+   "image": "https://na.rdcpix.com/bfed86c0d3402ab9f99bf19cf807c945w-c557584998srd_q80.jpg",
+   "published": "2026-12-30T09:28:00+00:00",
+   "first_seen": "2026-12-30T09:40:17.663196+00:00",
+   "date": "2026-12-30T09:28:00+00:00"
+  },
+  {
+   "id": "https://m.facebook.com/hartfordcourant/posts/pfbid0X7WabrDow1w6jUEi5HJNYzWNQ9UuHNiex9iQziibpz2gSy8hTGYiJp5ZfgPqr9vil",
+   "title": "Thomas Becket, the archbishop of Canterbury, was killed inside Canterbury Cathedral by knights loyal to King Henry II.",
+   "link": "https://m.facebook.com/hartfordcourant/posts/pfbid0X7WabrDow1w6jUEi5HJNYzWNQ9UuHNiex9iQziibpz2gSy8hTGYiJp5ZfgPqr9vil",
+   "summary": "",
+   "author": "Hartford Courant",
+   "image": "https://scontent-mia5-2.xx.fbcdn.net/v/t39.30808-6/935259539_1613998704091298_7125802297446656562_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=ftUbtl8rpR0Q7kNvwH351vn&_nc_oc=AdoO45nxtoUzcBTAxiDOh6YM2fbCfNDwevNw_jOwVQxSttnRxeDWB8A79aeormImcKZ3YW7gV0UkfBibmUBRqZoC&_nc_zt=23&_nc_ht=scontent-mia5-2.xx&_nc_gid=Ia7uB6JsBzlXtKF9g-mqBw&_nc_ss=7c389&oh=00_AQYa3iMtXSK5MehgjEcwKQ_5-LdX8CYeL4a02re2BRcz-Q&oe=6B3AA3AE",
+   "published": "2026-12-30T04:01:26+00:00",
+   "first_seen": "2026-12-30T09:40:17.663196+00:00",
+   "date": "2026-12-30T04:01:26+00:00"
+  },
+  {
+   "id": "https://m.facebook.com/hartfordcourant/posts/pfbid0zhz5bwryBxtK1DtuNBMGjkzKuJveJHFc33XaibhtDmXHnPsFbeXRLCBsZ6r4GHfSl",
+   "title": "Police said the other driver was transported by ambulance to Hartford Hospital after sustaining injuries in the collision.",
+   "link": "https://m.facebook.com/hartfordcourant/posts/pfbid0zhz5bwryBxtK1DtuNBMGjkzKuJveJHFc33XaibhtDmXHnPsFbeXRLCBsZ6r4GHfSl",
+   "summary": "",
+   "author": "Hartford Courant",
+   "image": "https://scontent-mia3-2.xx.fbcdn.net/v/t39.30808-6/987816188_1613978790759956_5926278758624396471_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=0bENhGPAGQwQ7kNvwEryczP&_nc_oc=AdqvxWsPt0mEzD3zrOs1IJ59vaJs074ZspH_IXzMZq2Paxz4Aym6gkNqtehfS8i0aJJnlxqUCeKj9vAlx0DfZB1W&_nc_zt=23&_nc_ht=scontent-mia3-2.xx&_nc_gid=Ia7uB6JsBzlXtKF9g-mqBw&_nc_ss=7c389&oh=00_AQY2jQV51OVg09HRfejpPBBMRXUv2U_Q0-58wbhMXG59Rw&oe=6B3A96AA",
+   "published": "2026-12-30T03:30:57+00:00",
+   "first_seen": "2026-12-30T09:40:17.663196+00:00",
+   "date": "2026-12-30T03:30:57+00:00"
+  },
+  {
+   "id": "https://m.facebook.com/hartfordcourant/posts/pfbid02bBd4C2hVUdFSWJq4bnEVzAzbRF22yGCzpyEGTbPJdHgiv1mv56HKLYmVbbCHZnUAl",
+   "title": "Whether you’re a techie, a beauty junkie, or even more practical-minded, we’ve put together a list of some of the best products to treat yourself to.",
+   "link": "https://m.facebook.com/hartfordcourant/posts/pfbid02bBd4C2hVUdFSWJq4bnEVzAzbRF22yGCzpyEGTbPJdHgiv1mv56HKLYmVbbCHZnUAl",
+   "summary": "",
+   "author": "Hartford Courant",
+   "image": "https://scontent-mia5-1.xx.fbcdn.net/v/t39.30808-6/983076538_1613937210764114_4458657411229653440_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=hh6gK9zIep4Q7kNvwHcFPzE&_nc_oc=AdoSwV_KvrsiO39MgreZWBNUovDXdTZF_aJ6J29OVOdA6ER9KwFiynsDbWbcMLSNLNPJ7HJ2Ow0Ia3tcs4NWDht0&_nc_zt=23&_nc_ht=scontent-mia5-1.xx&_nc_gid=Ia7uB6JsBzlXtKF9g-mqBw&_nc_ss=7c389&oh=00_AQYTPqTMFlxb_tl7t678HrpmAyuxOOsJ6Kx6ayby3KYmRw&oe=6B3A8AE0",
+   "published": "2026-12-30T02:31:12+00:00",
+   "first_seen": "2026-12-30T09:40:17.663196+00:00",
+   "date": "2026-12-30T02:31:12+00:00"
+  },
+  {
+   "id": "https://m.facebook.com/CTPOLICELIVE/videos/1727997712195958/",
+   "title": "🔴 CTPOLICELIVE - Connecticut Live 24/7 CTPOLICELIVE is an independent news source covering breaking news, police, fire...",
+   "link": "https://m.facebook.com/CTPOLICELIVE/videos/1727997712195958/",
+   "summary": "🔴 CTPOLICELIVE - Connecticut Live 24/7 CTPOLICELIVE is an independent news source covering breaking news, police, fire and emergency incidents across Connecticut. 📡 Our 24/7 livestream features live scanner audio, traffic cameras, weather radar, aircraft tracking and regional camera feeds. ℹ️ Radio…",
+   "author": "CTPOLICELIVE",
+   "image": "https://scontent-sjc6-1.xx.fbcdn.net/v/t15.5256-10/981936548_2229632931259676_8818760341449166619_n.jpg?stp=dst-jpg_p565x565_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=1a6f08&_nc_ohc=_GRyxboXgGMQ7kNvwG33kvn&_nc_oc=Adpmp9EFQAeZdXqYwqd6UKnhziasa2qRuvzNwIimkRlFHmtUjKye_JkcYPJL16Dagcux75KqCxLsfpGwgMO2h0gf&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&_nc_gid=hzUD1u-92vWT90x1hAazSg&_nc_ss=7c389&oh=00_AQa_BHgmXH0Refsoyg4D-9LRWJRAszQbUguEGE-8Z5SI9A&oe=6B3AA0CC",
+   "published": "2026-12-30T02:20:10+00:00",
+   "first_seen": "2026-12-30T09:40:17.663196+00:00",
+   "date": "2026-12-30T02:20:10+00:00"
+  },
+  {
+   "id": "https://www.facebook.com/reel/968391876239463/",
+   "title": "Man Reportedly Threatens to Blow Up Woman’s Car at Motel 6 - Groton 📍 Motel 6 - 404 Bridge Street, Groton, CT 📅 Tuesd...",
+   "link": "https://www.facebook.com/reel/968391876239463/",
+   "summary": "Man Reportedly Threatens to Blow Up Woman’s Car at Motel 6 - Groton 📍 Motel 6 - 404 Bridge Street, Groton, CT 📅 Tuesday, December 29, 2026 - 8:59 PM 📻 Key Details -- Police were dispatched to Motel 6 after a woman reported that a man in a neighboring room was threatening to blow up her car -- The…",
+   "author": "CTPOLICELIVE",
+   "image": "https://scontent-sjc6-1.xx.fbcdn.net/v/t15.5256-10/983372311_1533059892039607_1460631598410042085_n.jpg?stp=dst-jpg_p565x565_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=1a6f08&_nc_ohc=1hwcky4FoPkQ7kNvwEacgFp&_nc_oc=Adp5CDdSHpQd0N11sS21qXhGI95SHb6HfLOki5HP30VNLrky2iQzhXl6MvMRJMCwoEKjQXT2fOu8XzUtPQIpX3W9&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&_nc_gid=hzUD1u-92vWT90x1hAazSg&_nc_ss=7c389&oh=00_AQbWrgpDHlNyuv6JOSNYg79dstHy2B6JyCsWnJIjwaIVPw&oe=6B3A8B88",
+   "published": "2026-12-30T02:15:36+00:00",
+   "first_seen": "2026-12-30T09:40:17.663196+00:00",
+   "date": "2026-12-30T02:15:36+00:00"
+  },
+  {
+   "id": "https://m.facebook.com/CTPOLICELIVE/posts/pfbid0HoitKbWX9QZ7nUeh1HisrYzWZXbGz2qLXRgXGveBG2vwrpneo2NArzyzT8imMxpWl",
+   "title": "Man Reportedly Threatens to Blow Up Woman’s Car at Motel 6 - Groton 📍 Motel 6 - 404 Bridge Street, Groton, CT 📅 Tuesda...",
+   "link": "https://m.facebook.com/CTPOLICELIVE/posts/pfbid0HoitKbWX9QZ7nUeh1HisrYzWZXbGz2qLXRgXGveBG2vwrpneo2NArzyzT8imMxpWl",
+   "summary": "Man Reportedly Threatens to Blow Up Woman’s Car at Motel 6 - Groton 📍 Motel 6 - 404 Bridge Street, Groton, CT 📅 Tuesday, December 29, 2026 - 8:59 PM 📻 Key Details -- Police were dispatched to Motel 6 after a woman reported that a man in a neighboring room was threatening to blow up her car -- The…",
+   "author": "CTPOLICELIVE",
+   "image": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/989817328_1669719688532510_3675152722639809219_n.jpg?stp=dst-jpg_p565x565_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=Vuz2Xb6Bk2YQ7kNvwFOtpo4&_nc_oc=AdoB4zADsy3e7in4Soqrevj5psEYKaopiOtx6ZDYFW2N7PmJ4i9i6lH1ZMuxKlhr5f1MH8gNWPRskboKyX1NmzY2&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&_nc_gid=hzUD1u-92vWT90x1hAazSg&_nc_ss=7c389&oh=00_AQaItsToeFGxyNCfD7mE4ufj1UrekuGSxYqJVVRgQEjrFQ&oe=6B3A9EC1",
+   "published": "2026-12-30T02:12:19+00:00",
+   "first_seen": "2026-12-30T09:40:17.663196+00:00",
+   "date": "2026-12-30T02:12:19+00:00"
+  },
   {
    "id": "https://m.facebook.com/hartfordcourant/posts/pfbid02fMdb3uYxuN4eyqev4G5R1Le4t5QTbo9MUiwkHyd2C9v2hQndFp7wZZtpPWdVQbhNl",
    "title": "In Opinion | Lamont has emphasized the program’s potential to support students attending public schools.",
    "link": "https://m.facebook.com/hartfordcourant/posts/pfbid02fMdb3uYxuN4eyqev4G5R1Le4t5QTbo9MUiwkHyd2C9v2hQndFp7wZZtpPWdVQbhNl",
    "summary": "",
    "author": "Hartford Courant",
-   "image": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.30808-6/981940468_1613917190766116_7236304758752197225_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=EcPj1iocdnsQ7kNvwFx7Ehv&_nc_oc=AdpY4crZCzfAfsMNzTco05TLkIMBwVjVDv_c8AsRfkdMMjNtYmesjNCF_RScKXaYY9PTW7j30gZXin8-b1EdjB50&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=YQZPOeODlLRSYB5JU36l9g&_nc_ss=7c389&oh=00_AQZI1hd511QKAdijZZIB4OeKwPAGkO3C1T6a2HSy1UKVJQ&oe=6B3A470B",
+   "image": "https://scontent-mia3-3.xx.fbcdn.net/v/t39.30808-6/981940468_1613917190766116_7236304758752197225_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=EcPj1iocdnsQ7kNvwFf9wzQ&_nc_oc=AdpNUvFHD4yi4EAcfoJztd8fc6EQQbimOHdXLAfva-zwoEGZRvYgMhonOHF6AVLrJpYVbFzn2W9JOXA97p7XFO4E&_nc_zt=23&_nc_ht=scontent-mia3-3.xx&_nc_gid=Ia7uB6JsBzlXtKF9g-mqBw&_nc_ss=7c389&oh=00_AQYQscn2MhdtmsJY8D0NNa_2yZztTfspTPJQKOZ9II8YmQ&oe=6B3AB78B",
    "published": "2026-12-30T02:01:31+00:00",
    "first_seen": "2026-12-30T02:25:32.823228+00:00",
    "date": "2026-12-30T02:01:31+00:00"
@@ -32,7 +109,7 @@
    "link": "https://m.facebook.com/hartfordcourant/posts/pfbid032aeY2NvZV4TJvbhFUnLnR5i4cUnSFRGb6dijzGDkhxNvh4b876pRRGtdY4rG5wGPl",
    "summary": "UConn women’s basketball coach Geno Auriemma said he believes parts of the Protect College Sports Act will change in the near future, as the bill is expected to be signed into law by President Donald Trump on Monday.",
    "author": "Hartford Courant",
-   "image": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.30808-6/983873041_1613897254101443_1899506996347881105_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=LTGfHLy72EEQ7kNvwHPh4vS&_nc_oc=AdpURXJb_XWBl7ZGobuGqcGeX1LIWxMPw7EtwmNeulL2gg8jGlb7Q2z-By49IoJSmiM4-1UMx29F6WUzm636zquF&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=YQZPOeODlLRSYB5JU36l9g&_nc_ss=7c389&oh=00_AQZbjrxyTmnTf1NFbkqOOE0NicUhGt_9_K_1w6DPcMs56w&oe=6B3A40FC",
+   "image": "https://scontent-mia5-2.xx.fbcdn.net/v/t39.30808-6/983873041_1613897254101443_1899506996347881105_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=LTGfHLy72EEQ7kNvwFeRQhM&_nc_oc=Adq0MzqeP6HqYqua7GyMlPtiqTQSDnHmF4ymPcgzz50AWsbYgQQxQDLUqZyKDpjQnQaWyzBN0yxLohG3er-YVtLE&_nc_zt=23&_nc_ht=scontent-mia5-2.xx&_nc_gid=Ia7uB6JsBzlXtKF9g-mqBw&_nc_ss=7c389&oh=00_AQaL4MrKzL9gCwie5MX-9M0IotJtnw1sZANrl6fGiRNROA&oe=6B3AB17C",
    "published": "2026-12-30T01:31:17+00:00",
    "first_seen": "2026-12-30T02:25:32.823228+00:00",
    "date": "2026-12-30T01:31:17+00:00"
@@ -43,7 +120,7 @@
    "link": "https://m.facebook.com/hartfordcourant/posts/pfbid02gshnNk3GSFsEjAdXEANpKXHvFTtXBeNtk1J9jfG1gi9TK3C23rhEHLZYtwrt4Udl",
    "summary": "",
    "author": "Hartford Courant",
-   "image": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.30808-6/981435750_1613864500771385_2185902939647054768_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=8-TLwMRBDXEQ7kNvwEyDs9U&_nc_oc=AdpchQiElaLb887boV7H2YkaArG_i7_ZjEpxw4jO7EwxOWM7EW2_88jJVNLDCeY65mMd0PZ4q3i7PZrTWOClMs4i&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=YQZPOeODlLRSYB5JU36l9g&_nc_ss=7c389&oh=00_AQbyex3ry0IblmhNKPGYuTLWf5DAREqRBulSjekez_gTSQ&oe=6B3A37B2",
+   "image": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/981435750_1613864500771385_2185902939647054768_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=8-TLwMRBDXEQ7kNvwE9NelE&_nc_oc=AdpWzerjdWIrujtAFL0eqADC3a-fKAju8KrxYJyczaGBsVPWxZchE2fcfBUkgwilektmjzTLYJIlvuFW1HKDLRfh&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=tKLI7MHLcXDk-HHo--9cYQ&_nc_ss=7c389&oh=00_AQZomh0mKPNA5EQ9AZFwKBLoRjl2VDIm_9G8NbuZSx8gkg&oe=6B3A37B2",
    "published": "2026-12-30T00:39:24+00:00",
    "first_seen": "2026-12-30T02:25:32.823228+00:00",
    "date": "2026-12-30T00:39:24+00:00"
@@ -65,7 +142,7 @@
    "link": "https://m.facebook.com/hartfordcourant/posts/pfbid0rX93AkGtdwETFEBLh8GAKt4yBiaF4L4DSQR8uCfbAtmUWR6vk7KRhiE7GjRcsps7l",
    "summary": "",
    "author": "Hartford Courant",
-   "image": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.30808-6/983592164_1613860030771832_859368171094659284_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=ZgqOAbSgZ6kQ7kNvwEF8FWK&_nc_oc=Adp96lL03BcX-MlKVn-5AiX_Hp-OVgqNGGe0w7p7qZMExrafw42Lhyjox3qLn7EcXPeLdF8SHpgIoHHmCh8S83Pa&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=YQZPOeODlLRSYB5JU36l9g&_nc_ss=7c389&oh=00_AQYD7q3uuUJagA4rkuIiMiDE2aUtnOP5xXrQyaP1ft65kA&oe=6B3A31CF",
+   "image": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/983592164_1613860030771832_859368171094659284_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=ZgqOAbSgZ6kQ7kNvwHALG_v&_nc_oc=AdqidgtqXb5kc_0lGPS4XBKxmn-S1IAocuqxmNNS3fuduor2DfRTKT_VcxGu0Kf0vvE_DM_ZlwFqsAyP1iai5G32&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=tKLI7MHLcXDk-HHo--9cYQ&_nc_ss=7c389&oh=00_AQbnRfNqlbcPVmIQYazNOmBSj9YdmQnemXNw3kkohwj9NA&oe=6B3A31CF",
    "published": "2026-12-30T00:31:58+00:00",
    "first_seen": "2026-12-30T02:25:32.823228+00:00",
    "date": "2026-12-30T00:31:58+00:00"
@@ -98,7 +175,7 @@
    "link": "https://www.facebook.com/reel/1740315484552490/",
    "summary": "Red and Green Lasers Reported During Possible Vehicle Break-In Attempts - Hartford 📍 Stanwood Street / Grant Street, Hartford, CT 📅 Tuesday, December 29, 2026 - 6:30 PM 📻 Key Details -- Hartford Police received two calls about a white Lincoln occupied by three individuals at the intersection of…",
    "author": "CTPOLICELIVE",
-   "image": "https://scontent-lax3-2.xx.fbcdn.net/v/t15.5256-10/982491797_1567905145160142_8674654617532168110_n.jpg?stp=dst-jpg_p565x565_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=1a6f08&_nc_ohc=bB-Q-Meh4usQ7kNvwHrRAcE&_nc_oc=Ado7aDZCsee3oGv5k_mzl3A24GCGYTXV5q1iGG69lcuUNnhr_TLLNjlywhVFta6mnU84NWSG0WUlj264wDwWfN2Z&_nc_zt=23&_nc_ht=scontent-lax3-2.xx&_nc_gid=Sfc_kOpyDj9zcJiCbPyBYg&_nc_ss=7f389&oh=00_AQZnDl9Y0lHPGNaRbDyIOfMyXx7Y7kSCYntfv3iSuYwE5Q&oe=6B3A24E1",
+   "image": "https://scontent-sjc6-1.xx.fbcdn.net/v/t15.5256-10/982491797_1567905145160142_8674654617532168110_n.jpg?stp=dst-jpg_p565x565_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=1a6f08&_nc_ohc=bB-Q-Meh4usQ7kNvwHLvJgL&_nc_oc=Adr_DHjC8QEVvcFu2PH7roGH1Wn2-0VncJp4lC2HHM64yTJdyjaIZksW-nsf4ZQXucIwxdZDzvDSAYBvK2NjSOfg&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&_nc_gid=hzUD1u-92vWT90x1hAazSg&_nc_ss=7c389&oh=00_AQZOhaA7V13PviQ12rsauWomdNWo1xDWS3AUSVZBqFJNlg&oe=6B3A9561",
    "published": "2026-12-30T00:03:42+00:00",
    "first_seen": "2026-12-30T02:25:32.823228+00:00",
    "date": "2026-12-30T00:03:42+00:00"
@@ -120,7 +197,7 @@
    "link": "https://m.facebook.com/CTPOLICELIVE/posts/pfbid0d2RvcE691nqAoAwh71mPCHwSfiNEXVanjgzQgto1YePY2P7Sybj94EvxxngHjshfl",
    "summary": "Red and Green Lasers Reported During Possible Vehicle Break-In Attempts - Hartford 📍 Stanwood Street / Grant Street, Hartford, CT 📅 Tuesday, December 29, 2026 - 6:30 PM 📻 Key Details -- Hartford Police received two calls about a white Lincoln occupied by three individuals at the intersection of…",
    "author": "CTPOLICELIVE",
-   "image": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.30808-6/984567468_1669626611875151_4296462997543669041_n.jpg?stp=dst-jpg_p180x540_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=Sgncsfps0qQQ7kNvwHpeiS_&_nc_oc=Adrd7GIDEf8CstPXnST6jM6715C1jn1YWo6LS5T1Cqx2hiL_dscPMkiaaiF-Y6CSI2O1PaQUvSfe2uDsJ0ss6vS-&_nc_zt=23&_nc_ht=scontent-lax3-1.xx&_nc_gid=Sfc_kOpyDj9zcJiCbPyBYg&_nc_ss=7f389&oh=00_AQaQ-59KPh4DpxaU24MmQeyjf1fT1OcotL_yXYtvIQ5GWg&oe=6B3A4048",
+   "image": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/984567468_1669626611875151_4296462997543669041_n.jpg?stp=dst-jpg_p180x540_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=Sgncsfps0qQQ7kNvwFcrhLi&_nc_oc=AdrJOXgCAT3T2U7q9CvTwBCq19pgz-UzMtSL-B7a0nV47EKX8PwXsl3zcHElMV5oBIQaGugS_7JI6iele65Bh-Xj&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&_nc_gid=hzUD1u-92vWT90x1hAazSg&_nc_ss=7c389&oh=00_AQZjLWJe1zNq1JoysO_hPZAI1IdJN0Xkvk7DM3vzGf5v0Q&oe=6B3AB0C8",
    "published": "2026-12-30T00:00:10+00:00",
    "first_seen": "2026-12-30T02:25:32.823228+00:00",
    "date": "2026-12-30T00:00:10+00:00"
@@ -228,7 +305,7 @@
    "id": "https://www.realtor.com/news/trends/american-dream-homeownership-within-reach-survey-2026/",
    "title": "American Dream Still Centers on Homeownership—Yet Fewer Think It’s Within Reach",
    "link": "https://www.realtor.com/news/trends/american-dream-homeownership-within-reach-survey-2026/",
-   "summary": "At the close of a rollercoaster year in housing , most Americans still view homeownership as central to the American Dream , but fewer believe it's in the cards for them, especially given today's high-rate environment. A new survey conducted by Realtor.com® and Morning Consult finds that 72% of…",
+   "summary": "At the close of a rollercoaster year in housing , most Americans still view homeownership as central to the American Dream , but fewer believe it's in the cards for them, especially given today's high-rate environment . A new survey conducted by Realtor.com® and Morning Consult finds that 72% of…",
    "author": "Snejana Farberov",
    "image": "https://na.rdcpix.com/6a6579189ed9c8c06592d1da677d3ef3w-c3509246493srd_q80.jpg",
    "published": "2026-12-29T22:25:10+00:00",
@@ -32189,50 +32266,6 @@
    "published": "2026-11-30T09:48:00+00:00",
    "first_seen": "2026-11-30T12:25:12.099672+00:00",
    "date": "2026-11-30T09:48:00+00:00"
-  },
-  {
-   "id": "https://www.facebook.com/reel/1784862422569681/",
-   "title": "Stabbing Victim Walks to Hospital, Police Search for Crime Scene - Hartford 📍 Ashley Street, Hartford, CT 📅 Sunday, N...",
-   "link": "https://www.facebook.com/reel/1784862422569681/",
-   "summary": "Stabbing Victim Walks to Hospital, Police Search for Crime Scene - Hartford 📍 Ashley Street, Hartford, CT 📅 Sunday, November 29, 2026 - 10:40 p.m. 📻 Key Details -- Hartford Police received a report from a passerby near 173 Ashley Street that a man had been stabbed and was walking toward Saint…",
-   "author": "CTPOLICELIVE",
-   "image": "https://scontent-bos5-1.xx.fbcdn.net/v/t15.5256-10/938720311_1890237282170458_3284505455836274483_n.jpg?stp=dst-jpg_p565x565_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=1a6f08&_nc_ohc=H42ypxNxWvEQ7kNvwHgvYqU&_nc_oc=AdqTk3bGz7etHdAIsP40hcVKivLvSC5gehKmkBgYbxOBPeA8MKWT54q6GPBAkca1fsABbEK066taSBkvD2DmsGzL&_nc_zt=23&_nc_ht=scontent-bos5-1.xx&_nc_gid=qV25FPcIaHVU3aBNbtMZvQ&_nc_ss=7c389&oh=00_AQXnqGCT7LCFygtqAWAYvQx5IRK4ppHYPeegiEMDZp2b2g&oe=6B13430D",
-   "published": "2026-11-30T04:15:25+00:00",
-   "first_seen": "2026-11-30T12:25:12.099672+00:00",
-   "date": "2026-11-30T04:15:25+00:00"
-  },
-  {
-   "id": "https://m.facebook.com/CTPOLICELIVE/posts/pfbid02FDDMNvdzg8xQEXbgSjazg4EXuAJL9PWn7PjAWeEgLmDwoAsddZ8di2eDTVQdD625l",
-   "title": "Stabbing Victim Walks to Hospital, Police Search for Crime Scene - Hartford 📍 Ashley Street, Hartford, CT 📅 Sunday,...",
-   "link": "https://m.facebook.com/CTPOLICELIVE/posts/pfbid02FDDMNvdzg8xQEXbgSjazg4EXuAJL9PWn7PjAWeEgLmDwoAsddZ8di2eDTVQdD625l",
-   "summary": "Stabbing Victim Walks to Hospital, Police Search for Crime Scene - Hartford 📍 Ashley Street, Hartford, CT 📅 Sunday, November 29, 2026 - 10:40 p.m. 📻 Key Details -- Hartford Police received a report from a passerby near 173 Ashley Street that a man had been stabbed and was walking toward Saint…",
-   "author": "CTPOLICELIVE",
-   "image": "https://scontent-bos5-1.xx.fbcdn.net/v/t39.30808-6/933847010_1632994115538401_5538281601865283235_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=UA8ia1TQcgcQ7kNvwHUPHyp&_nc_oc=AdphK2gK9gM_W7OpNLWZwS-N96r3_5cWV2u7iNDj9pFcbyapjMomqD8yiHuA1i5t8i3xwf0Flb2PZRmJPavJkDR4&_nc_zt=23&_nc_ht=scontent-bos5-1.xx&_nc_gid=qV25FPcIaHVU3aBNbtMZvQ&_nc_ss=7c389&oh=00_AQUjKsArJem1w1tORQYFObu806MEYVZbzyLtWENYJiZoCA&oe=6B132C62",
-   "published": "2026-11-30T04:10:06+00:00",
-   "first_seen": "2026-11-30T12:25:12.099672+00:00",
-   "date": "2026-11-30T04:10:06+00:00"
-  },
-  {
-   "id": "https://m.facebook.com/hartfordcourant/posts/pfbid0aumfkTaJiHhZshNP55ecrz5ib99GBpRhKPQ1r91cx5saXnrq2n6Fm11W13m6ReiGl",
-   "title": "Moviegoing audiences helped themselves to leftovers after the Thanksgiving holiday, where “The Hunger Games: Sunrise on the Reaping” led the domestic charts.",
-   "link": "https://m.facebook.com/hartfordcourant/posts/pfbid0aumfkTaJiHhZshNP55ecrz5ib99GBpRhKPQ1r91cx5saXnrq2n6Fm11W13m6ReiGl",
-   "summary": "",
-   "author": "Hartford Courant",
-   "image": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.30808-6/932087817_1580179894139846_7899644624047890305_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=3P5sUooM7pEQ7kNvwEb0OpJ&_nc_oc=AdrWIdwQbT8CCRGyOQLGJWbIdqcqJH9avbGzHJ7VUsW27drE-Z4MmoYModzoefvaPQM&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&_nc_gid=i22tqDu_cfwmVvlRQpcXYA&_nc_ss=79389&oh=00_AQVTXCMEQs4IVodDgVeLnmr1II6MR9G-u-US2pO-WpVqhA&oe=6B1354C9",
-   "published": "2026-11-30T03:00:39+00:00",
-   "first_seen": "2026-11-30T12:25:12.099672+00:00",
-   "date": "2026-11-30T03:00:39+00:00"
-  },
-  {
-   "id": "https://x.com/hartfordcourant/status/2127228635794850251",
-   "title": "Best, worst and everything we learned from an important Patriots win over the Chargers. courant.com/2026/11/29/best-… — Hartford Courant (@hartfordcourant) Nov 30, 2026",
-   "link": "https://x.com/hartfordcourant/status/2127228635794850251",
-   "summary": "",
-   "author": "@hartfordcourant",
-   "image": "https://pbs.twimg.com/card_img/2127228639032881153/CHm9Y-9w?format=jpg&name=800x419",
-   "published": "2026-11-30T02:30:00+00:00",
-   "first_seen": "2026-11-30T02:50:25.357819+00:00",
-   "date": "2026-11-30T02:30:00+00:00"
   }
  ]
 }

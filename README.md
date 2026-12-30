@@ -1,12 +1,26 @@
 # CT News
 
-Last 30 days · 2930 items · updated Dec 29, 2026 9:25 PM EST
+Last 30 days · 2933 items · updated Dec 30, 2026 4:40 AM EST
   
 **[Open the searchable viewer →](https://pbump.github.io/ct-news-archive/)**
 
 
+## Wednesday, December 30
+
+- **[84-Acre Arkansas Home Built Into the Side of a Limestone Bluff Available for Under $400K](https://www.realtor.com/news/unique-homes/arkansas-home-limestone-bluff-under-400k-most-popular/)** <sub>Kellie Speed · 4:28 AM</sub>
+  <br>If you have ever wanted to live in a cave-inspired home or a mountaineer's paradise, here's your chance. Built in 2007, a two-bedroom concrete dwelling was constructed into the side of a limestone bluff in Jasper, AR . Located on 84.32 acres near the Buffalo National River, with Brasel Creek and a…
+
 ## Tuesday, December 29
 
+- **[Thomas Becket, the archbishop of Canterbury, was killed inside Canterbury Cathedral by knights loyal to King Henry II.](https://m.facebook.com/hartfordcourant/posts/pfbid0X7WabrDow1w6jUEi5HJNYzWNQ9UuHNiex9iQziibpz2gSy8hTGYiJp5ZfgPqr9vil)** <sub>Hartford Courant · 11:01 PM</sub>
+- **[Police said the other driver was transported by ambulance to Hartford Hospital after sustaining injuries in the collision.](https://m.facebook.com/hartfordcourant/posts/pfbid0zhz5bwryBxtK1DtuNBMGjkzKuJveJHFc33XaibhtDmXHnPsFbeXRLCBsZ6r4GHfSl)** <sub>Hartford Courant · 10:30 PM</sub>
+- **[Whether you’re a techie, a beauty junkie, or even more practical-minded, we’ve put together a list of some of the best products to treat yourself to.](https://m.facebook.com/hartfordcourant/posts/pfbid02bBd4C2hVUdFSWJq4bnEVzAzbRF22yGCzpyEGTbPJdHgiv1mv56HKLYmVbbCHZnUAl)** <sub>Hartford Courant · 9:31 PM</sub>
+- **[🔴 CTPOLICELIVE - Connecticut Live 24/7 CTPOLICELIVE is an independent news source covering breaking news, police, fire...](https://m.facebook.com/CTPOLICELIVE/videos/1727997712195958/)** <sub>CTPOLICELIVE · 9:20 PM</sub>
+  <br>🔴 CTPOLICELIVE - Connecticut Live 24/7 CTPOLICELIVE is an independent news source covering breaking news, police, fire and emergency incidents across Connecticut. 📡 Our 24/7 livestream features live scanner audio, traffic cameras, weather radar, aircraft tracking and regional camera feeds. ℹ️ Radio…
+- **[Man Reportedly Threatens to Blow Up Woman’s Car at Motel 6 - Groton 📍 Motel 6 - 404 Bridge Street, Groton, CT 📅 Tuesd...](https://www.facebook.com/reel/968391876239463/)** <sub>CTPOLICELIVE · 9:15 PM</sub>
+  <br>Man Reportedly Threatens to Blow Up Woman’s Car at Motel 6 - Groton 📍 Motel 6 - 404 Bridge Street, Groton, CT 📅 Tuesday, December 29, 2026 - 8:59 PM 📻 Key Details -- Police were dispatched to Motel 6 after a woman reported that a man in a neighboring room was threatening to blow up her car -- The…
+- **[Man Reportedly Threatens to Blow Up Woman’s Car at Motel 6 - Groton 📍 Motel 6 - 404 Bridge Street, Groton, CT 📅 Tuesda...](https://m.facebook.com/CTPOLICELIVE/posts/pfbid0HoitKbWX9QZ7nUeh1HisrYzWZXbGz2qLXRgXGveBG2vwrpneo2NArzyzT8imMxpWl)** <sub>CTPOLICELIVE · 9:12 PM</sub>
+  <br>Man Reportedly Threatens to Blow Up Woman’s Car at Motel 6 - Groton 📍 Motel 6 - 404 Bridge Street, Groton, CT 📅 Tuesday, December 29, 2026 - 8:59 PM 📻 Key Details -- Police were dispatched to Motel 6 after a woman reported that a man in a neighboring room was threatening to blow up her car -- The…
 - **[In Opinion \| Lamont has emphasized the program’s potential to support students attending public schools.](https://m.facebook.com/hartfordcourant/posts/pfbid02fMdb3uYxuN4eyqev4G5R1Le4t5QTbo9MUiwkHyd2C9v2hQndFp7wZZtpPWdVQbhNl)** <sub>Hartford Courant · 9:01 PM</sub>
 - **[By FATMA KHALED and KORAL SAEED At least 28 people were killed by a strike in Yemen, according to the Houthi-run health ministry, which blamed the strike on Saudi Arabia. In Gaza, a 10-year-old…](https://x.com/hartfordcourant/status/2138088704761635167)** <sub>@hartfordcourant · 8:44 PM</sub>
   <br>By FATMA KHALED and KORAL SAEED At least 28 people were killed by a strike in Yemen, according to the Houthi-run health ministry, which blamed the strike on Saudi Arabia. In Gaza, a 10-year-old Palestinian girl was killed by gunfire, health… courant.com/2026/12/29/yemen… — Hartford Courant…
@@ -36,7 +50,7 @@ Last 30 days · 2930 items · updated Dec 29, 2026 9:25 PM EST
 - **[Holmes is serving a 10-year sentence for fraud in Texas. courant.com/2026/12/29/eliza… — Hartford Courant (@hartfordcourant) Dec 29, 2026](https://x.com/hartfordcourant/status/2138040648552874423)** <sub>@hartfordcourant · 5:33 PM</sub>
 - **[At this point, police said foul play was not suspected.](https://m.facebook.com/hartfordcourant/posts/pfbid0389Fiq4QotVPz4wwBXfbconjNsopbghxx1g2RiW3hRe44itSb5KcLr852u6WP3ibAl)** <sub>Hartford Courant · 5:31 PM</sub>
 - **[American Dream Still Centers on Homeownership—Yet Fewer Think It’s Within Reach](https://www.realtor.com/news/trends/american-dream-homeownership-within-reach-survey-2026/)** <sub>Snejana Farberov · 5:25 PM</sub>
-  <br>At the close of a rollercoaster year in housing , most Americans still view homeownership as central to the American Dream , but fewer believe it's in the cards for them, especially given today's high-rate environment. A new survey conducted by Realtor.com® and Morning Consult finds that 72% of…
+  <br>At the close of a rollercoaster year in housing , most Americans still view homeownership as central to the American Dream , but fewer believe it's in the cards for them, especially given today's high-rate environment . A new survey conducted by Realtor.com® and Morning Consult finds that 72% of…
 - **[Five chief executive officers of tech and artificial intelligence firms, including OpenAI, Anthropic, Alphabet Inc., Meta Platforms Inc. and SpaceX, will testify before a US House committee hearing…](https://x.com/hartfordcourant/status/2138038373461700663)** <sub>@hartfordcourant · 5:24 PM</sub>
   <br>Five chief executive officers of tech and artificial intelligence firms, including OpenAI, Anthropic, Alphabet Inc., Meta Platforms Inc. and SpaceX, will testify before a US House committee hearing on Feb. 9 about the safety of their… courant.com/2026/12/29/musk-… — Hartford Courant…
 - **[Police said the other driver was transported by ambulance to Hartford Hospital after sustaining injuries in the collision.](https://x.com/hartfordcourant/status/2138035010984620477)** <sub>@hartfordcourant · 5:10 PM</sub>
@@ -4219,12 +4233,3 @@ Last 30 days · 2930 items · updated Dec 29, 2026 9:25 PM EST
 - **[“Jeopardy!” fans saw Ken Jennings end his 74-game winning streak as he lost to real estate agent Nancy Zerg. courant.com/2026/11/30/today… — Hartford Courant (@hartfordcourant) Nov 30, 2026](https://x.com/hartfordcourant/status/2127341939666067784)** <sub>@hartfordcourant · 5:00 AM</sub>
 - **[Retired and Own a Home? Your Year-End Required Withdrawals Could Make or Break Your Finances](https://www.realtor.com/advice/finance/required-minimum-distribution-year-end-mistake/)** <sub>Dina Sartore-Bodo · 4:48 AM</sub>
   <br>Juggling finances in retirement can be tricky. Living on a fixed income means making careful money moves without a steady paycheck. If you’ve planned appropriately, you likely have several pools of money to draw from, including Social Security and retirement accounts you’ve been funding for years.…
-
-## Sunday, November 29
-
-- **[Stabbing Victim Walks to Hospital, Police Search for Crime Scene - Hartford 📍 Ashley Street, Hartford, CT 📅 Sunday, N...](https://www.facebook.com/reel/1784862422569681/)** <sub>CTPOLICELIVE · 11:15 PM</sub>
-  <br>Stabbing Victim Walks to Hospital, Police Search for Crime Scene - Hartford 📍 Ashley Street, Hartford, CT 📅 Sunday, November 29, 2026 - 10:40 p.m. 📻 Key Details -- Hartford Police received a report from a passerby near 173 Ashley Street that a man had been stabbed and was walking toward Saint…
-- **[Stabbing Victim Walks to Hospital, Police Search for Crime Scene - Hartford 📍 Ashley Street, Hartford, CT 📅 Sunday,...](https://m.facebook.com/CTPOLICELIVE/posts/pfbid02FDDMNvdzg8xQEXbgSjazg4EXuAJL9PWn7PjAWeEgLmDwoAsddZ8di2eDTVQdD625l)** <sub>CTPOLICELIVE · 11:10 PM</sub>
-  <br>Stabbing Victim Walks to Hospital, Police Search for Crime Scene - Hartford 📍 Ashley Street, Hartford, CT 📅 Sunday, November 29, 2026 - 10:40 p.m. 📻 Key Details -- Hartford Police received a report from a passerby near 173 Ashley Street that a man had been stabbed and was walking toward Saint…
-- **[Moviegoing audiences helped themselves to leftovers after the Thanksgiving holiday, where “The Hunger Games: Sunrise on the Reaping” led the domestic charts.](https://m.facebook.com/hartfordcourant/posts/pfbid0aumfkTaJiHhZshNP55ecrz5ib99GBpRhKPQ1r91cx5saXnrq2n6Fm11W13m6ReiGl)** <sub>Hartford Courant · 10:00 PM</sub>
-- **[Best, worst and everything we learned from an important Patriots win over the Chargers. courant.com/2026/11/29/best-… — Hartford Courant (@hartfordcourant) Nov 30, 2026](https://x.com/hartfordcourant/status/2127228635794850251)** <sub>@hartfordcourant · 9:30 PM</sub>
