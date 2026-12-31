@@ -1,12 +1,34 @@
 # CT News
 
-Last 30 days · 2989 items · updated Dec 30, 2026 10:07 PM EST
+Last 30 days · 3000 items · updated Dec 31, 2026 5:36 AM EST
   
 **[Open the searchable viewer →](https://pbump.github.io/ct-news-archive/)**
 
 
+## Thursday, December 31
+
+- **[Snapchat, like Meta, will be required to implement new safety protocols to protect teens. courant.com/2026/12/31/ct-to… — Hartford Courant (@hartfordcourant) Dec 31, 2026](https://x.com/hartfordcourant/status/2138584535159714093)** <sub>@hartfordcourant · 5:34 AM</sub>
+- **[The non-profit organization that’s been advancing new housing for low-income seniors in West Hartford since the late 1960s is embarking on a new project that could add nearly 50 more homes.](https://x.com/hartfordcourant/status/2138581070501052698)** <sub>@hartfordcourant · 5:20 AM</sub>
+  <br>The non-profit organization that’s been advancing new housing for low-income seniors in West Hartford since the late 1960s is embarking on a new project that could add nearly 50 more homes. courant.com/2026/12/31/with-… — Hartford Courant (@hartfordcourant) Dec 31, 2026
+- **[First Day Hikes are held annually for people to connect with nature and discover the beauty of Connecticut’s state parks and forests during the winter months.](https://x.com/hartfordcourant/status/2138578773217800436)** <sub>@hartfordcourant · 5:11 AM</sub>
+  <br>First Day Hikes are held annually for people to connect with nature and discover the beauty of Connecticut’s state parks and forests during the winter months. courant.com/2026/12/31/start… — Hartford Courant (@hartfordcourant) Dec 31, 2026
+- **[Fed Signals More Rate Hikes in 2027, Teeing Up Fresh Clashes With Trump](https://www.realtor.com/news/real-estate-news/federal-reserve-interest-rate-forecast-2027/)** <sub>Keith Griffith · 5:00 AM</sub>
+  <br>The Federal Reserve appears to be steering toward further interest rate hikes in 2027, but Wall Street analysts and experts are sharply divided on the ultimate path of monetary policy over the next year. For Fed watchers, 2026 offered a humbling lesson about the limitations of forecasting. A year…
+- **[Packed with plenty of power and stature, the Cadillac CT5-V Blackwing is here for a grueling week in Grasso’s Garage as we punish the American sedan to see what it really is all about and can it live…](https://x.com/hartfordcourant/status/2138575897791758759)** <sub>@hartfordcourant · 5:00 AM</sub>
+  <br>Packed with plenty of power and stature, the Cadillac CT5-V Blackwing is here for a grueling week in Grasso’s Garage as we punish the American sedan to see what it really is all about and can it live up to the nameplate? courant.com/2026/12/31/2026-… — Hartford Courant (@hartfordcourant) Dec 31,…
+- **[Inside HGTV Icon Sabrina Soto’s ‘California Casual’ Ranch Home](https://www.realtor.com/news/celebrity-real-estate/hgtv-sabrina-soto-california-ranch-home-celebrity-sanctuary/)** <sub>Karli Mullane · 4:47 AM</sub>
+  <br>Interior designer Sabrina Soto believes home sets the tone for life outside its doors, so the HGTV star has set up her Los Angeles abode to feel like a grounding force. Soto, 50, gave the 1933-built ranch-style property in Studio City, CA , a “California casual” makeover when she bought and moved…
+- **[🔴 CTPOLICELIVE - Connecticut Live 24/7 CTPOLICELIVE is an independent news source covering breaking news, police, fire...](https://m.facebook.com/CTPOLICELIVE/videos/1580800920780683/)** <sub>CTPOLICELIVE · 2:17 AM</sub>
+  <br>🔴 CTPOLICELIVE - Connecticut Live 24/7 CTPOLICELIVE is an independent news source covering breaking news, police, fire and emergency incidents across Connecticut. 📡 Our 24/7 livestream features live scanner audio, traffic cameras, weather radar, aircraft tracking and regional camera feeds. ℹ️ Radio…
+- **[Car Crosses Rt 8 in](https://www.facebook.com/groups/BreakingNow/posts/2495144917891342/)** <sub>Marcus Anthony Rice · 12:15 AM</sub>
+  <br>Car Crosses Rt 8 in Shelton, Rolls Over Down an Embankment
+- **[Out With a Whimper: 2026 Ends With Historic Home Unaffordability](https://www.realtor.com/news/trends/home-affordability-attom-report-q4-2026/)** <sub>Anna D'Amico · 12:01 AM</sub>
+  <br>Even as asking prices dropped slowly toward the end of 2026, new data shows that during the fourth quarter, homes were less affordable than historical averages in 99% of counties analyzed. In 544 out of the 552 counties included in the data, major monthly expenses for median-priced, single-family…
+
 ## Wednesday, December 30
 
+- **[Working Fire in Danbury](https://www.facebook.com/groups/BreakingNow/posts/2495078031231364/)** <sub>Marcus Anthony Rice · 10:44 PM</sub>
+- **[Serbian mystic Grigori Rasputin was killed by Russian conservatives who opposed his influence on the autocracy led by Emperor Nicholas II and Empress Alexandra.](https://m.facebook.com/hartfordcourant/posts/pfbid02xaaSSBPgNwGfR7MY36H8SkEj2FYbqm3YZD2Xn3jqZA2FKFz9DSRv9fqisxcDS8bhl)** <sub>Hartford Courant · 10:01 PM</sub>
 - **[Man Stabbed on Chapel Street, Suspect Flees - New Haven 📍 784 Chapel Street, New Haven, CT 📅 Wednesday, December 30,...](https://www.facebook.com/reel/1095099080270176/)** <sub>CTPOLICELIVE · 9:51 PM</sub>
   <br>Man Stabbed on Chapel Street, Suspect Flees - New Haven 📍 784 Chapel Street, New Haven, CT 📅 Wednesday, December 30, 2026 - 9:33 PM 📻 Key Details -- New Haven Police responded after a caller inside a store reported that a man had been stabbed in his left side and the suspect had fled -- An officer…
 - **[Man Stabbed on Chapel Street, Suspect Flees - New Haven 📍 784 Chapel Street, New Haven, CT 📅 Wednesday, December 30, 2...](https://m.facebook.com/CTPOLICELIVE/posts/pfbid0hXZ1mGwURZEwVQ2Us3yhf867aiypYjaqZMNnWnRbeWsc5SQBB56M8cyaLNejXWQFl)** <sub>CTPOLICELIVE · 9:47 PM</sub>
